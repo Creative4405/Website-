@@ -1,0 +1,104 @@
+{
+  "snapshot": "C:/Users/admin/.codex/tmp/fcg-process-timeline-20261022/before.zip",
+  "modifiedExisting": [
+    {
+      "file": "assets/homepage-bundle.css",
+      "kind": "modified",
+      "beforeSha256": "0bf3499cc57b3e3a1ad25da8fe8ea26979547848227b6595503b473b9b007a84",
+      "afterSha256": "c50f756c73e0f0fc246000bf59bd23398313acfb9e95ab0b51f027d5eb6ffe35",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/homepage-bundle.optimized.css",
+      "kind": "modified",
+      "beforeSha256": "4634a2e7fa4d710beeacb4f98d91ecc873cfdc6bc208958a6080f8836f3ca2f7",
+      "afterSha256": "1506390c59160461d8f9c33b201a1b4f4e8e30b873a1596ab0f2eab9c96cca95",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/homepage2.css",
+      "kind": "modified",
+      "beforeSha256": "b73266e2aa2c0b4aa5e9c280f30da7ec3ef75bd4d0eb0addf3f454476e3db911",
+      "afterSha256": "4fb98ddcb7cc1b1cc131269f2d8cdb14fd36fd3268c2c6f910e39f7d02d7c766",
+      "publicUpdate": true
+    },
+    {
+      "file": "index.html",
+      "kind": "modified",
+      "beforeSha256": "ece62c43ad261ea3f129b97959e661f3e7fb988352f29011651411b02b47aebe",
+      "afterSha256": "d9a04acd6902177baa60c9dfd0cd8897efaf323201468bc1cf726d6b2aa2dd3d",
+      "publicUpdate": true
+    },
+    {
+      "file": "package.json",
+      "kind": "modified",
+      "beforeSha256": "f23fa7f59f0cf68a2f89ee73834eef060b84bc0738aa6fce4bd4075b034f76b0",
+      "afterSha256": "c92c502069576113bdf667ae335269172c920e8580563ab1f476f965c607aff3",
+      "publicUpdate": false
+    },
+    {
+      "file": "scripts/homepage2.mjs",
+      "kind": "modified",
+      "beforeSha256": "54cf1d608251209ef90d4c8f2b4e9dc2fdb99776ef788e2b96ca1979356c3486",
+      "afterSha256": "614f133d67b56500a2dad5ac10c2290ad743c2ea14357db8e8c5c2295fb3483a",
+      "publicUpdate": false
+    },
+    {
+      "file": "src/seo-state.json",
+      "kind": "modified",
+      "beforeSha256": "67d2a9e4fabebeff43aa53ea17090149082e92edc02b2d261b6f5c5751d77e0b",
+      "afterSha256": "eafcd9bdc1287202753fc706e6d35d07dc78985421186073e52a8dd0496d1f93",
+      "publicUpdate": false
+    }
+  ],
+  "created": [
+    {
+      "file": "assets/performance/styles-c7532f6709a9f146.css",
+      "kind": "new",
+      "afterSha256": "c7532f6709a9f14666317a28f82a393ca9b7255efb576c6e3197a048050d0236",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/performance/styles-cd3b34c592d7a938.css",
+      "kind": "new",
+      "afterSha256": "cd3b34c592d7a938147778ed966152047b2734cf6dd954a2e0d1a0c7cfdd14f0",
+      "publicUpdate": false
+    },
+    {
+      "file": "docs/process-timeline-release-2026-10-22.md",
+      "kind": "new",
+      "afterSha256": "ba085c0e298e90cd79fe58dafe53d1406f113e7fd430955df3812c630905186e",
+      "publicUpdate": false
+    },
+    {
+      "file": "scripts/package-process-timeline.py",
+      "kind": "new",
+      "afterSha256": "7b1b42451e155ac66974c7d6dacfcb7cd26171bfaa053452092cbf9a4d8c1fb4",
+      "publicUpdate": false
+    },
+    {
+      "file": "scripts/process-timeline.mjs",
+      "kind": "new",
+      "afterSha256": "d48c713889cd17afd16054de2874060929f22e37030593ce6bc3cce1e873834f",
+      "publicUpdate": false
+    },
+    {
+      "file": "scripts/test-process-timeline-package.mjs",
+      "kind": "new",
+      "afterSha256": "064900d1da601bbd079214d883eb81a99e50f475a0b7069730a462c96cea9ef5",
+      "publicUpdate": false
+    },
+    {
+      "file": "scripts/test-process-timeline.mjs",
+      "kind": "new",
+      "afterSha256": "e0215be7892921cb15270ec33de0f1364642bf691fb88c3fe2898cf9c2427561",
+      "publicUpdate": false
+    }
+  ],
+  "generatedDocumentation": [
+    "FCG_HOW_WE_WORK_TIMELINE_REPORT.md",
+    "docs/process-timeline-changed-files-2026-10-22.json"
+  ],
+  "deletions": [],
+  "note": "Only seven pre-existing files changed; other originals remain byte-identical. Intermediate build hashes are retained locally and excluded from the public ZIP unless already in the declared base."
+}

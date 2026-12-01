@@ -1,0 +1,13 @@
+{
+  "protectedFilesUnchanged": 106,
+  "removedAnchorDestinations": [],
+  "pricingAndApprovedSoftwareUnchanged": {
+    "chatbot/estimator-pricing.json": true,
+    "src/homepage-featured-packages.json": true,
+    "src/support-software.json": true
+  },
+  "privateSettingsEdited": false,
+  "hostingConfigurationEdited": false,
+  "authorisedProductionTestSubmissions": 5,
+  "syntheticPngUploads": 2
+}

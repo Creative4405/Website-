@@ -1,0 +1,356 @@
+{
+  "projects": [
+    {
+      "id": "cm-alarm-security",
+      "slug": "cm-alarm-security",
+      "title": "CM Alarm Security — Professional Security Solutions Website",
+      "client": "CM Alarm Security",
+      "industry": "Security solutions",
+      "category": "Security Websites",
+      "categories": [
+        "Website Development",
+        "Security Websites"
+      ],
+      "description": "A professional security solutions website designed to present CM Alarm Security’s services through a clear, modern and trustworthy digital experience.",
+      "websiteUrl": "https://cmalarmsecurity.co.za/",
+      "thumbnail": "/assets/projects/cm-alarm-security-800.webp",
+      "heroScreenshot": "/assets/projects/cm-alarm-security-1600.webp",
+      "galleryImages": [
+        {
+          "src": "/assets/projects/cm-alarm-security-1600.webp",
+          "alt": "CM Alarm Security desktop homepage with lime green typography and residential security imagery",
+          "label": "Desktop · Homepage",
+          "kind": "desktop"
+        },
+        {
+          "src": "/assets/projects/cm-alarm-security-mobile.webp",
+          "alt": "CM Alarm Security homepage at a 390 pixel mobile viewport",
+          "label": "Mobile · Homepage",
+          "kind": "mobile"
+        }
+      ],
+      "features": [
+        "Dedicated CCTV, alarm and access control pages",
+        "Intercom and gate automation services",
+        "Quote request pathways",
+        "Responsive service navigation"
+      ],
+      "servicesDelivered": [
+        "Website design",
+        "Responsive development",
+        "Service page design",
+        "Brand implementation"
+      ],
+      "highlights": [
+        "Responsive design",
+        "Service navigation",
+        "Quote requests"
+      ],
+      "overview": "CM Alarm Security’s website brings its security services into a focused business presentation. Visitors can explore CCTV surveillance, alarm systems, access control, intercoms and gate automation, then take a clear next step towards an enquiry.",
+      "objectives": [
+        "Present the security offering clearly to home and business customers.",
+        "Give each service a distinct, easy-to-find place within the website.",
+        "Make quote and contact options visible across screen sizes."
+      ],
+      "designApproach": "A dark visual foundation and vivid lime accents carry the company’s identity through the experience. Large, direct headlines establish the offer, while service navigation and prominent enquiry buttons keep the journey practical.",
+      "designNote": "A confident identity. A clear route to protection.",
+      "featured": true,
+      "displayOrder": 1,
+      "accent": "#b1f242",
+      "evidence": "User-approved desktop screenshot; local CM Alarm website source (src/data/services.ts) and static export. Mobile captured from the local export.",
+      "screenshotWidth": 1600,
+      "screenshotHeight": 793,
+      "homepageFeatured": true
+    },
+    {
+      "id": "muhluri-bee-holdings",
+      "slug": "muhluri-bee-holdings",
+      "title": "Muhluri Bee Holdings — Multi-Service Corporate Website",
+      "client": "Muhluri Bee Holdings",
+      "industry": "Transport, retail & car care",
+      "category": "Corporate Websites",
+      "categories": [
+        "Website Development",
+        "Corporate Websites"
+      ],
+      "description": "A modern corporate website bringing Muhluri Bee Holdings’ three service divisions together through elegant branding, structured navigation and an engaging digital experience.",
+      "websiteUrl": "https://muhluribeeholdings.co.za/",
+      "thumbnail": "/assets/projects/muhluri-bee-holdings-800.webp",
+      "heroScreenshot": "/assets/projects/muhluri-bee-holdings-1600.webp",
+      "galleryImages": [
+        {
+          "src": "/assets/projects/muhluri-bee-holdings-1600.webp",
+          "alt": "Muhluri Bee Holdings desktop homepage with gold brand mark and transport, retail and car care headline",
+          "label": "Desktop · Homepage",
+          "kind": "desktop"
+        },
+        {
+          "src": "/assets/projects/muhluri-bee-holdings-mobile.webp",
+          "alt": "Muhluri Bee Holdings homepage at a 390 pixel mobile viewport",
+          "label": "Mobile · Homepage",
+          "kind": "mobile"
+        }
+      ],
+      "features": [
+        "Transport Shuttle division page",
+        "Liquor Retail division page",
+        "Car Wash division page",
+        "Company and customer enquiry pages"
+      ],
+      "servicesDelivered": [
+        "Corporate website design",
+        "Responsive development",
+        "Division page design",
+        "Brand implementation"
+      ],
+      "highlights": [
+        "Corporate identity",
+        "Three service divisions",
+        "Customer enquiries"
+      ],
+      "overview": "Transport Shuttle, Liquor Retail and Car Wash sit under one company identity. The website introduces the business as a whole and gives visitors a direct route to the division that fits their needs.",
+      "objectives": [
+        "Bring three distinct service divisions into one coherent website.",
+        "Help customers find relevant service information quickly.",
+        "Create a consistent company presentation and clear enquiry journey."
+      ],
+      "designApproach": "Warm gold, charcoal and generous spacing create a composed corporate presentation. Expressive typography and the prominent brand mark introduce the company, while clear division links give structure to its varied services.",
+      "designNote": "Three everyday services. One considered identity.",
+      "featured": true,
+      "displayOrder": 2,
+      "accent": "#d9b66d",
+      "evidence": "User-approved desktop screenshot; current local Downloads/muhluri website/dist export inspected and used for matching mobile capture.",
+      "screenshotWidth": 1600,
+      "screenshotHeight": 860,
+      "homepageFeatured": true
+    },
+    {
+      "id": "fcg-cloud",
+      "slug": "fcg-cloud",
+      "title": "FCG Cloud Hosting Platform — Hosting, Email & Domains",
+      "client": "FCG Cloud Hosting Platform",
+      "industry": "Cloud hosting & business email",
+      "category": "Cloud Platforms",
+      "categories": [
+        "Website Development",
+        "Cloud Platforms"
+      ],
+      "description": "An in-house hosting, business email and domain platform bringing FCG Cloud’s services into one professional digital destination.",
+      "websiteUrl": "https://fcgcloud.co.za/",
+      "thumbnail": "/assets/projects/fcg-cloud-800.webp",
+      "heroScreenshot": "/assets/projects/fcg-cloud-1600.webp",
+      "galleryImages": [
+        {
+          "src": "/assets/projects/fcg-cloud-1600.webp",
+          "alt": "FCG Cloud desktop website showing hosting, email and domain services",
+          "label": "Desktop · Homepage",
+          "kind": "desktop"
+        }
+      ],
+      "features": [
+        "Hosting and business email package presentation",
+        "Domain and DNS service information",
+        "Client login access pathway",
+        "Service request and support pathways"
+      ],
+      "servicesDelivered": [
+        "Website design",
+        "UI/UX design",
+        "Responsive development",
+        "Brand implementation"
+      ],
+      "highlights": [
+        "In-house platform",
+        "Hosting packages",
+        "Business email"
+      ],
+      "overview": "FCG Cloud is Future Creative Group’s hosting and business email division. Its website introduces hosting, domain and email services, presents package options and directs visitors towards requests and account access.",
+      "objectives": [
+        "Bring hosting, email and domain information into one destination.",
+        "Present service packages in a clear, comparable format.",
+        "Connect prospective and existing customers with the right next step."
+      ],
+      "designApproach": "A technology-focused layout groups services and package information into distinct sections. Consistent brand styling and direct action labels help visitors move from exploring an offer to requesting assistance.",
+      "designNote": "A digital home for the services behind a business.",
+      "featured": false,
+      "displayOrder": 3,
+      "accent": "#77bbf5",
+      "evidence": "Existing FCG homepage project description and project-fcg-cloud-hosting-platform.png; public service content checked. No automated provisioning or performance results claimed.",
+      "screenshotWidth": 1600,
+      "screenshotHeight": 859,
+      "homepageFeatured": false
+    },
+    {
+      "id": "sk-view-supplier",
+      "slug": "sk-view-supplier",
+      "title": "SK View Supplier — E-Commerce Website",
+      "client": "SK View Supplier",
+      "industry": "Security & automation supply",
+      "category": "E-Commerce",
+      "categories": [
+        "Website Development",
+        "E-Commerce"
+      ],
+      "description": "A product-focused e-commerce website presenting security and automation products through a professional digital shopping experience.",
+      "websiteUrl": "https://sk-viewsupplier.co.za/",
+      "thumbnail": "/assets/projects/sk-view-supplier-800.webp",
+      "heroScreenshot": "/assets/projects/sk-view-supplier-1600.webp",
+      "galleryImages": [
+        {
+          "src": "/assets/projects/sk-view-supplier-1600.webp",
+          "alt": "Archived SK View Supplier desktop storefront presenting security and automation products",
+          "label": "Desktop · Archived storefront",
+          "kind": "desktop"
+        }
+      ],
+      "features": [
+        "Product-focused storefront",
+        "Mobile responsive interface",
+        "Customer enquiry pathways",
+        "Professional brand presentation"
+      ],
+      "servicesDelivered": [
+        "E-commerce website design",
+        "Responsive development",
+        "Product presentation"
+      ],
+      "highlights": [
+        "E-commerce",
+        "Product showcase",
+        "Customer enquiries"
+      ],
+      "overview": "The SK View Supplier website was designed around its product offering, giving security and automation products a clear online storefront. The presentation combines product discovery with routes for customer enquiries.",
+      "objectives": [
+        "Give the supplier’s products a professional online presentation.",
+        "Support product discovery through a focused storefront.",
+        "Make it easier for prospective customers to enquire."
+      ],
+      "designApproach": "Product imagery and clear visual grouping put the catalogue at the centre of the experience. Supporting brand elements frame the store without competing with the products visitors come to explore.",
+      "designNote": "Products take the lead. The brand holds it together.",
+      "featured": false,
+      "displayOrder": 4,
+      "accent": "#83c4bc",
+      "evidence": "Existing FCG homepage approved e-commerce description and project-sk-view-supplier.png. Live website returned a hosting suspension notice during review; no checkout or payment integration claims.",
+      "screenshotWidth": 1600,
+      "screenshotHeight": 900,
+      "homepageFeatured": true
+    },
+    {
+      "id": "xikalichani-brands",
+      "slug": "xikalichani-brands",
+      "title": "Xikalichani Brands — Branding, Wraps & Print Website",
+      "client": "Xikalichani Brands",
+      "industry": "Branding, wraps & print",
+      "category": "Corporate Websites",
+      "categories": [
+        "Website Development",
+        "Corporate Websites"
+      ],
+      "description": "A professional business website showcasing branding, wraps and print services with a clear path from discovery to enquiry.",
+      "websiteUrl": "https://www.xikalichanibrands.co.za/",
+      "thumbnail": "/assets/projects/xikalichani-brands-800.webp",
+      "heroScreenshot": "/assets/projects/xikalichani-brands-1600.webp",
+      "galleryImages": [
+        {
+          "src": "/assets/projects/xikalichani-brands-1600.webp",
+          "alt": "Xikalichani Brands desktop homepage showcasing branding, wrapping and print services",
+          "label": "Desktop · Homepage",
+          "kind": "desktop"
+        }
+      ],
+      "features": [
+        "Service-led website structure",
+        "Company and service presentation",
+        "Contact-driven user journey",
+        "Clean corporate styling"
+      ],
+      "servicesDelivered": [
+        "Business website design",
+        "Service presentation",
+        "Brand implementation"
+      ],
+      "highlights": [
+        "Business website",
+        "Service showcase",
+        "Enquiry pathways"
+      ],
+      "overview": "Xikalichani Brands’ website presents the company’s branding, wraps and print offering. Service information and an accessible contact journey give potential clients a place to understand the business and start a conversation.",
+      "objectives": [
+        "Establish a clear online home for the company’s services.",
+        "Present the brand and its offering professionally.",
+        "Help prospective clients reach the business."
+      ],
+      "designApproach": "The service-led structure makes the business offering the focus. Clear sections, brand imagery and straightforward contact routes support a professional first impression.",
+      "designNote": "A service-led website for a visually driven business.",
+      "featured": false,
+      "displayOrder": 5,
+      "accent": "#deaa85",
+      "evidence": "Existing FCG homepage approved project copy and project-xikalichani-brands.png.",
+      "screenshotWidth": 1600,
+      "screenshotHeight": 1012,
+      "homepageFeatured": true
+    },
+    {
+      "id": "ntsako-innovative",
+      "slug": "ntsako-innovative",
+      "title": "Ntsako Innovative — CCTV, Security & Digital Solutions Website",
+      "client": "Ntsako Innovative",
+      "industry": "Security, IT & digital solutions",
+      "category": "Security Websites",
+      "categories": [
+        "Website Development",
+        "Security Websites"
+      ],
+      "description": "A responsive website presenting CCTV installations, surveillance packages, access control, IT and networking services.",
+      "websiteUrl": "https://ntsakoinnovative.co.za/",
+      "thumbnail": "/assets/projects/ntsako-innovative-800.webp",
+      "heroScreenshot": "/assets/projects/ntsako-innovative-1600.webp",
+      "galleryImages": [
+        {
+          "src": "/assets/projects/ntsako-innovative-1600.webp",
+          "alt": "Ntsako Innovative Solutions desktop website showing CCTV, security and digital services",
+          "label": "Desktop · Homepage",
+          "kind": "desktop"
+        },
+        {
+          "src": "/assets/projects/ntsako-innovative-mobile.webp",
+          "alt": "Ntsako Innovative homepage captured at a 390 pixel mobile viewport",
+          "label": "Mobile ? Homepage",
+          "kind": "mobile"
+        }
+      ],
+      "features": [
+        "CCTV package presentation",
+        "Quote requests and WhatsApp contact",
+        "Access control, IT and networking sections",
+        "Company profile download"
+      ],
+      "servicesDelivered": [
+        "Website design",
+        "Responsive development",
+        "Service presentation",
+        "Enquiry pathways"
+      ],
+      "highlights": [
+        "Responsive design",
+        "CCTV packages",
+        "Quote requests"
+      ],
+      "overview": "Ntsako Innovative Solutions’ website brings security and digital services together. Visitors can explore CCTV packages, access control, IT and networking information, with quote and WhatsApp pathways supporting further enquiries.",
+      "objectives": [
+        "Organise security and digital services in one website.",
+        "Give CCTV packages a clear place in the customer journey.",
+        "Provide accessible quote, contact and company information."
+      ],
+      "designApproach": "Structured service sections make a broad offering easier to explore. Package information, company details and visible enquiry options give the presentation a practical, business-focused direction.",
+      "designNote": "Security and technology, brought into focus.",
+      "featured": false,
+      "displayOrder": 6,
+      "accent": "#7ec6e2",
+      "evidence": "Existing FCG homepage approved project copy and project-ntsako-innovative-solutions.png. Mobile captured from the public website on 2026-10-15.",
+      "screenshotWidth": 1600,
+      "screenshotHeight": 800,
+      "homepageFeatured": false
+    }
+  ]
+}

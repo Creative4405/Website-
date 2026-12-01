@@ -1,0 +1,105 @@
+{
+  "checkedAt": "2026-10-18T22:39:51.816265+00:00",
+  "mailbox": "sales@futurecreativegroup.co.za",
+  "readOnly": true,
+  "method": "IMAP TLS authentication; BODY.PEEK; only synthetic test correlation matches fetched. No mail marked read or changed.",
+  "testId": "FCG-LIVE-QA-20261019-MVEENLTC",
+  "messages": [
+    {
+      "folder": "INBOX",
+      "uid": "2838",
+      "subject": "NEW QUOTATION REQUEST | Other Services / Availability Enquiry | FCG Internal Release QA",
+      "messageId": "<HywujhhuhIqq230zVvrxqxoFtKnBYw3S3oeEkiapQ@www.futurecreativegroup.co.za>",
+      "date": "Sun, 18 Oct 2026 22:37:00 +0000",
+      "to": "sales@futurecreativegroup.co.za",
+      "deliveredTo": "sales@futurecreativegroup.co.za",
+      "from": "Future Creative Group <sales@futurecreativegroup.co.za>",
+      "references": [
+        "FCG-ENQ-2026-A412053640D1F9820D4F4EE7023DE709"
+      ],
+      "attachments": [],
+      "syntheticTestIdInBody": true,
+      "rawSha256": "dac4b0f6a64fff2e222bfab9226072f24a7c25a3a4514f396385dd453fc03fd9"
+    },
+    {
+      "folder": "INBOX",
+      "uid": "2839",
+      "subject": "NEW BOOKING REQUEST | Website Design & Development | FCG Internal Booking QA",
+      "messageId": "<6fW3CGXP6GUCI7N4FpLlxRPU7FvNxknZGkHokbON8@www.futurecreativegroup.co.za>",
+      "date": "Sun, 18 Oct 2026 22:37:02 +0000",
+      "to": "sales@futurecreativegroup.co.za",
+      "deliveredTo": "sales@futurecreativegroup.co.za",
+      "from": "Future Creative Group <sales@futurecreativegroup.co.za>",
+      "references": [
+        "FCG-BKG-2026-10B2672CD25D9786DA0FA587EA270876"
+      ],
+      "attachments": [],
+      "syntheticTestIdInBody": true,
+      "rawSha256": "d57955a705673fd73feb5e0ee4044935b0cd607988922ccbc4e4f0d70120eb5f"
+    },
+    {
+      "folder": "INBOX",
+      "uid": "2840",
+      "subject": "Future Creative Group - Booking Request Received",
+      "messageId": "<SSbPWuvQJoTzLQ5sl5KRv2sW1u6BxlFA34jn5GhgKo@www.futurecreativegroup.co.za>",
+      "date": "Sun, 18 Oct 2026 22:37:02 +0000",
+      "to": "sales@futurecreativegroup.co.za",
+      "deliveredTo": "sales@futurecreativegroup.co.za",
+      "from": "Future Creative Group <sales@futurecreativegroup.co.za>",
+      "references": [
+        "FCG-BKG-2026-10B2672CD25D9786DA0FA587EA270876"
+      ],
+      "attachments": [],
+      "syntheticTestIdInBody": false,
+      "rawSha256": "e4a5c07a7b0d0fd8234ad67906fb02c8541bb19c170a7ba29d3d939b155bf632"
+    },
+    {
+      "folder": "INBOX",
+      "uid": "2841",
+      "subject": "WEBSITE ESTIMATE ENQUIRY | FCG Internal website Estimator QA",
+      "messageId": "<lzoj9CKaJXqju3tZGeGdaZQWcnxQSZb3h0SMvJvGp8@www.futurecreativegroup.co.za>",
+      "date": "Sun, 18 Oct 2026 22:37:03 +0000",
+      "to": "sales@futurecreativegroup.co.za",
+      "deliveredTo": "sales@futurecreativegroup.co.za",
+      "from": "Future Creative Group <sales@futurecreativegroup.co.za>",
+      "references": [
+        "FCG-ENQ-2026-25D7B7D1814E5EECBEE6EEE132A728E7"
+      ],
+      "attachments": [],
+      "syntheticTestIdInBody": true,
+      "rawSha256": "b7ead3d7429a4011207a3ca4f0f21f306b69c11534b27cb6a89f291d679e8144"
+    },
+    {
+      "folder": "INBOX",
+      "uid": "2842",
+      "subject": "CCTV ESTIMATE ENQUIRY | FCG Internal cctv Estimator QA",
+      "messageId": "<0KYS7kXS0MGaAYVQxZp0lZZUWno5xxXuiapdWzkYSg@www.futurecreativegroup.co.za>",
+      "date": "Sun, 18 Oct 2026 22:37:05 +0000",
+      "to": "sales@futurecreativegroup.co.za",
+      "deliveredTo": "sales@futurecreativegroup.co.za",
+      "from": "Future Creative Group <sales@futurecreativegroup.co.za>",
+      "references": [
+        "FCG-ENQ-2026-456115E3F2A4A41952E5733499CAF721"
+      ],
+      "attachments": [],
+      "syntheticTestIdInBody": true,
+      "rawSha256": "6c6a8b3b70dd465f3e9072ed8282a3b3847451f3c72f930b2a873ec217f01f0a"
+    },
+    {
+      "folder": "INBOX",
+      "uid": "2843",
+      "subject": "Future Creative Group \u2014 Support Request Received",
+      "messageId": "<qd8kP3BusKczCrcY15DVyTuSeqgTRTHhRnfZ0yMNNk@www.futurecreativegroup.co.za>",
+      "date": "Sun, 18 Oct 2026 22:38:36 +0000",
+      "to": "sales@futurecreativegroup.co.za",
+      "deliveredTo": "sales@futurecreativegroup.co.za",
+      "from": "Future Creative Group <sales@futurecreativegroup.co.za>",
+      "references": [
+        "FCG-SUP-2026-AA5A056F9C5DEFEAEEEFA27AABB8741E"
+      ],
+      "attachments": [],
+      "syntheticTestIdInBody": false,
+      "rawSha256": "74098f6b87be0f3de39ef9b23b7f1dae2c7399c2d8bc0e08f38b821176b4bb45"
+    }
+  ]
+}

@@ -1,0 +1,476 @@
+{
+  "date": "2026-10-17",
+  "buildAndStaticChecks": "passed - 47 public pages, 45 canonical sitemap URLs, unchanged eight-section homepage",
+  "supportAPI": {
+    "checks": [
+      "Shared schema, multiple services, cleaning-company conversation extraction, missing-only questions, safe field allowlist and disabled uploads",
+      "13 categories, required/contact validation, explicit review confirmation, reference and duplicate stability, branded support and acknowledgement emails, private configurable recipient and sales fallback, screenshot/JPEG/WebP/PDF processing, spoof/script/archive/size/CSRF/spam rejection, upload quotas, session isolation, private storage, attachment removal/expiry/acceptance deletion, SMTP retry, acknowledgement failure and uncertain-send suppression"
+    ],
+    "smtpFixtureMessages": 10,
+    "liveSMTPSent": false,
+    "inboxReceiptVerified": false
+  },
+  "supportBrowser": {
+    "layouts": [
+      {
+        "width": 320,
+        "stage": "form"
+      },
+      {
+        "width": 390,
+        "stage": "form"
+      },
+      {
+        "width": 768,
+        "stage": "form"
+      },
+      {
+        "width": 1440,
+        "stage": "form"
+      },
+      {
+        "width": 1920,
+        "stage": "form"
+      },
+      {
+        "width": 320,
+        "stage": "review"
+      },
+      {
+        "width": 390,
+        "stage": "review"
+      },
+      {
+        "width": 768,
+        "stage": "review"
+      },
+      {
+        "width": 1440,
+        "stage": "review"
+      },
+      {
+        "width": 1920,
+        "stage": "review"
+      },
+      {
+        "device": "Pixel 7",
+        "stage": "file-selection"
+      },
+      {
+        "device": "iPhone 13",
+        "stage": "file-selection"
+      }
+    ],
+    "accessibility": [
+      "support-form-false",
+      "support-form-true",
+      "support-review-false",
+      "support-review-true",
+      "support-success"
+    ],
+    "errors": [],
+    "checks": [
+      "All support categories, validation, review/edit/cancel, basic and business submission, optional acknowledgement, private PNG/PDF upload and removal, unsupported/oversized files, reference display, safe SMTP retry and uncertain status-only handling",
+      "Five viewport widths, Android/iPhone emulation, keyboard order, light/dark form/review/success accessibility, client portal and approved download links",
+      "Assistant support quick link and issue/category routing; no automatic vendor download and no support payload on homepage; no-JS contact fallback"
+    ],
+    "smtpFixtureMessages": 5
+  },
+  "regression": {
+    "quotation": "passed API, SMTP fixture, browser and accessibility",
+    "booking": "passed API, SMTP fixture, browser and accessibility",
+    "estimators": {
+      "layouts": [
+        {
+          "kind": "website",
+          "width": 320,
+          "step": 0
+        },
+        {
+          "kind": "website",
+          "width": 320,
+          "step": 1
+        },
+        {
+          "kind": "website",
+          "width": 320,
+          "step": 2
+        },
+        {
+          "kind": "website",
+          "width": 320,
+          "step": 3
+        },
+        {
+          "kind": "website",
+          "width": 320,
+          "step": 4
+        },
+        {
+          "kind": "website",
+          "width": 320,
+          "step": 5
+        },
+        {
+          "kind": "website",
+          "width": 390,
+          "step": 0
+        },
+        {
+          "kind": "website",
+          "width": 390,
+          "step": 1
+        },
+        {
+          "kind": "website",
+          "width": 390,
+          "step": 2
+        },
+        {
+          "kind": "website",
+          "width": 390,
+          "step": 3
+        },
+        {
+          "kind": "website",
+          "width": 390,
+          "step": 4
+        },
+        {
+          "kind": "website",
+          "width": 390,
+          "step": 5
+        },
+        {
+          "kind": "website",
+          "width": 768,
+          "step": 0
+        },
+        {
+          "kind": "website",
+          "width": 768,
+          "step": 1
+        },
+        {
+          "kind": "website",
+          "width": 768,
+          "step": 2
+        },
+        {
+          "kind": "website",
+          "width": 768,
+          "step": 3
+        },
+        {
+          "kind": "website",
+          "width": 768,
+          "step": 4
+        },
+        {
+          "kind": "website",
+          "width": 768,
+          "step": 5
+        },
+        {
+          "kind": "website",
+          "width": 1440,
+          "step": 0
+        },
+        {
+          "kind": "website",
+          "width": 1440,
+          "step": 1
+        },
+        {
+          "kind": "website",
+          "width": 1440,
+          "step": 2
+        },
+        {
+          "kind": "website",
+          "width": 1440,
+          "step": 3
+        },
+        {
+          "kind": "website",
+          "width": 1440,
+          "step": 4
+        },
+        {
+          "kind": "website",
+          "width": 1440,
+          "step": 5
+        },
+        {
+          "kind": "website",
+          "width": 1920,
+          "step": 0
+        },
+        {
+          "kind": "website",
+          "width": 1920,
+          "step": 1
+        },
+        {
+          "kind": "website",
+          "width": 1920,
+          "step": 2
+        },
+        {
+          "kind": "website",
+          "width": 1920,
+          "step": 3
+        },
+        {
+          "kind": "website",
+          "width": 1920,
+          "step": 4
+        },
+        {
+          "kind": "website",
+          "width": 1920,
+          "step": 5
+        },
+        {
+          "kind": "cctv",
+          "width": 320,
+          "step": 0
+        },
+        {
+          "kind": "cctv",
+          "width": 320,
+          "step": 1
+        },
+        {
+          "kind": "cctv",
+          "width": 320,
+          "step": 2
+        },
+        {
+          "kind": "cctv",
+          "width": 320,
+          "step": 3
+        },
+        {
+          "kind": "cctv",
+          "width": 320,
+          "step": 4
+        },
+        {
+          "kind": "cctv",
+          "width": 320,
+          "step": 5
+        },
+        {
+          "kind": "cctv",
+          "width": 320,
+          "step": 6
+        },
+        {
+          "kind": "cctv",
+          "width": 320,
+          "step": 7
+        },
+        {
+          "kind": "cctv",
+          "width": 390,
+          "step": 0
+        },
+        {
+          "kind": "cctv",
+          "width": 390,
+          "step": 1
+        },
+        {
+          "kind": "cctv",
+          "width": 390,
+          "step": 2
+        },
+        {
+          "kind": "cctv",
+          "width": 390,
+          "step": 3
+        },
+        {
+          "kind": "cctv",
+          "width": 390,
+          "step": 4
+        },
+        {
+          "kind": "cctv",
+          "width": 390,
+          "step": 5
+        },
+        {
+          "kind": "cctv",
+          "width": 390,
+          "step": 6
+        },
+        {
+          "kind": "cctv",
+          "width": 390,
+          "step": 7
+        },
+        {
+          "kind": "cctv",
+          "width": 768,
+          "step": 0
+        },
+        {
+          "kind": "cctv",
+          "width": 768,
+          "step": 1
+        },
+        {
+          "kind": "cctv",
+          "width": 768,
+          "step": 2
+        },
+        {
+          "kind": "cctv",
+          "width": 768,
+          "step": 3
+        },
+        {
+          "kind": "cctv",
+          "width": 768,
+          "step": 4
+        },
+        {
+          "kind": "cctv",
+          "width": 768,
+          "step": 5
+        },
+        {
+          "kind": "cctv",
+          "width": 768,
+          "step": 6
+        },
+        {
+          "kind": "cctv",
+          "width": 768,
+          "step": 7
+        },
+        {
+          "kind": "cctv",
+          "width": 1440,
+          "step": 0
+        },
+        {
+          "kind": "cctv",
+          "width": 1440,
+          "step": 1
+        },
+        {
+          "kind": "cctv",
+          "width": 1440,
+          "step": 2
+        },
+        {
+          "kind": "cctv",
+          "width": 1440,
+          "step": 3
+        },
+        {
+          "kind": "cctv",
+          "width": 1440,
+          "step": 4
+        },
+        {
+          "kind": "cctv",
+          "width": 1440,
+          "step": 5
+        },
+        {
+          "kind": "cctv",
+          "width": 1440,
+          "step": 6
+        },
+        {
+          "kind": "cctv",
+          "width": 1440,
+          "step": 7
+        },
+        {
+          "kind": "cctv",
+          "width": 1920,
+          "step": 0
+        },
+        {
+          "kind": "cctv",
+          "width": 1920,
+          "step": 1
+        },
+        {
+          "kind": "cctv",
+          "width": 1920,
+          "step": 2
+        },
+        {
+          "kind": "cctv",
+          "width": 1920,
+          "step": 3
+        },
+        {
+          "kind": "cctv",
+          "width": 1920,
+          "step": 4
+        },
+        {
+          "kind": "cctv",
+          "width": 1920,
+          "step": 5
+        },
+        {
+          "kind": "cctv",
+          "width": 1920,
+          "step": 6
+        },
+        {
+          "kind": "cctv",
+          "width": 1920,
+          "step": 7
+        }
+      ],
+      "accessibility": [
+        "website-first-false",
+        "website-result-false",
+        "website-first-true",
+        "website-result-true",
+        "cctv-first-false",
+        "cctv-result-false",
+        "cctv-first-true",
+        "cctv-result-true",
+        "quotation-estimate",
+        "quotation-estimate-review"
+      ],
+      "errors": [],
+      "smtpFixtureMessages": 3,
+      "homepageEstimatorRequests": 0,
+      "editedContactsPreserved": true,
+      "websiteQuote": true,
+      "cctvQuote": true,
+      "siteAssessmentBooking": true,
+      "assistantLinks": true
+    },
+    "homepageLayouts": 65,
+    "homepageAccessibilityScans": 4,
+    "performance": "passed - lazy-loading, shared schema, failure recovery, Android/iPhone emulation",
+    "publicPageWidthChecks": 94,
+    "publicPageErrors": [],
+    "publicConsoleErrors": [],
+    "failedLocalRequests": [],
+    "externalApolloLocalhostWarnings": 2
+  },
+  "preservation": {
+    "protectedFilesChecked": 106,
+    "protectedFilesChanged": [],
+    "originalAnchorOccurrencesChecked": 4018,
+    "removedOriginalAnchors": [],
+    "rootHtaccessUnchanged": true
+  },
+  "liveDeploymentPerformed": false,
+  "liveSMTPSentByNewSupportTests": false,
+  "inboxReceiptVerified": false,
+  "anydeskCommercialLicenceConfirmed": false
+}

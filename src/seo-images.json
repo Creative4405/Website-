@@ -1,0 +1,535 @@
+{
+  "dimensions": {
+    "/assets/fcg-logo-trimmed.webp": [
+      478,
+      237
+    ],
+    "/assets/fanvil-products/fanvil-12sip-colour-screen-phone.png": [
+      900,
+      860
+    ],
+    "/assets/fanvil-products/fanvil-12sip-colour-screen-phone.webp": [
+      900,
+      860
+    ],
+    "/assets/fanvil-products/fanvil-20sip-gigabit-phone.png": [
+      900,
+      795
+    ],
+    "/assets/fanvil-products/fanvil-20sip-gigabit-phone.webp": [
+      900,
+      795
+    ],
+    "/assets/fanvil-products/fanvil-2sip-gigabit-poe-phone-r955.png": [
+      900,
+      812
+    ],
+    "/assets/fanvil-products/fanvil-2sip-gigabit-poe-phone-r955.webp": [
+      900,
+      812
+    ],
+    "/assets/fanvil-products/fanvil-2sip-gigabit-poe-phone.png": [
+      900,
+      856
+    ],
+    "/assets/fanvil-products/fanvil-2sip-gigabit-poe-phone.webp": [
+      900,
+      856
+    ],
+    "/assets/fanvil-products/fanvil-2sip-wifi-4-phone.png": [
+      900,
+      869
+    ],
+    "/assets/fanvil-products/fanvil-2sip-wifi-4-phone.webp": [
+      900,
+      869
+    ],
+    "/assets/fanvil-products/fanvil-4sip-dect-base-station.png": [
+      853,
+      900
+    ],
+    "/assets/fanvil-products/fanvil-4sip-dect-base-station.webp": [
+      853,
+      900
+    ],
+    "/assets/fanvil-products/fanvil-4sip-dect-handset.png": [
+      861,
+      900
+    ],
+    "/assets/fanvil-products/fanvil-4sip-dect-handset.webp": [
+      861,
+      900
+    ],
+    "/assets/fanvil-products/fanvil-4sip-wifi6-phone.png": [
+      900,
+      820
+    ],
+    "/assets/fanvil-products/fanvil-4sip-wifi6-phone.webp": [
+      900,
+      820
+    ],
+    "/assets/fanvil-products/fanvil-8sip-portable-wifi-phone.png": [
+      896,
+      900
+    ],
+    "/assets/fanvil-products/fanvil-8sip-portable-wifi-phone.webp": [
+      896,
+      900
+    ],
+    "/assets/fanvil-products/fanvil-rj9-headset.png": [
+      900,
+      820
+    ],
+    "/assets/fanvil-products/fanvil-rj9-headset.webp": [
+      900,
+      820
+    ],
+    "/assets/fanvil-products/fanvil-wall-mount.png": [
+      900,
+      763
+    ],
+    "/assets/fanvil-products/fanvil-wall-mount.webp": [
+      900,
+      763
+    ],
+    "/assets/projects/cm-alarm-security-1600.webp": [
+      1600,
+      793
+    ],
+    "/assets/projects/cm-alarm-security-800.webp": [
+      800,
+      397
+    ],
+    "/assets/projects/cm-alarm-security-mobile.webp": [
+      390,
+      844
+    ],
+    "/assets/projects/fcg-cloud-1600.webp": [
+      1600,
+      859
+    ],
+    "/assets/projects/fcg-cloud-800.webp": [
+      800,
+      430
+    ],
+    "/assets/projects/muhluri-bee-holdings-1600.webp": [
+      1600,
+      860
+    ],
+    "/assets/projects/muhluri-bee-holdings-800.webp": [
+      800,
+      430
+    ],
+    "/assets/projects/muhluri-bee-holdings-mobile.webp": [
+      390,
+      844
+    ],
+    "/assets/projects/ntsako-innovative-1600.webp": [
+      1600,
+      800
+    ],
+    "/assets/projects/ntsako-innovative-800.webp": [
+      800,
+      400
+    ],
+    "/assets/projects/ntsako-innovative-mobile.webp": [
+      390,
+      844
+    ],
+    "/assets/projects/sk-view-supplier-1600.webp": [
+      1600,
+      900
+    ],
+    "/assets/projects/sk-view-supplier-800.webp": [
+      800,
+      450
+    ],
+    "/assets/projects/xikalichani-brands-1600.webp": [
+      1600,
+      1012
+    ],
+    "/assets/projects/xikalichani-brands-800.webp": [
+      800,
+      506
+    ],
+    "/assets/fanvil-products/12sip-colour-screen-wifi6/angle-1.png": [
+      1000,
+      955
+    ],
+    "/assets/fanvil-products/12sip-colour-screen-wifi6/angle-1.webp": [
+      1000,
+      955
+    ],
+    "/assets/fanvil-products/12sip-colour-screen-wifi6/angle-2.png": [
+      1000,
+      895
+    ],
+    "/assets/fanvil-products/12sip-colour-screen-wifi6/angle-2.webp": [
+      1000,
+      895
+    ],
+    "/assets/fanvil-products/12sip-colour-screen-wifi6/angle-3.png": [
+      1000,
+      919
+    ],
+    "/assets/fanvil-products/12sip-colour-screen-wifi6/angle-3.webp": [
+      1000,
+      919
+    ],
+    "/assets/fanvil-products/12sip-colour-screen-wifi6/angle-4.png": [
+      1000,
+      848
+    ],
+    "/assets/fanvil-products/12sip-colour-screen-wifi6/angle-4.webp": [
+      1000,
+      848
+    ],
+    "/assets/fanvil-products/20sip-gigabit-wifi5/angle-1.png": [
+      1000,
+      884
+    ],
+    "/assets/fanvil-products/20sip-gigabit-wifi5/angle-1.webp": [
+      1000,
+      884
+    ],
+    "/assets/fanvil-products/20sip-gigabit-wifi5/angle-2.png": [
+      1000,
+      869
+    ],
+    "/assets/fanvil-products/20sip-gigabit-wifi5/angle-2.webp": [
+      1000,
+      869
+    ],
+    "/assets/fanvil-products/20sip-gigabit-wifi5/angle-3.png": [
+      1000,
+      868
+    ],
+    "/assets/fanvil-products/20sip-gigabit-wifi5/angle-3.webp": [
+      1000,
+      868
+    ],
+    "/assets/fanvil-products/20sip-gigabit-wifi5/angle-4.png": [
+      1000,
+      839
+    ],
+    "/assets/fanvil-products/20sip-gigabit-wifi5/angle-4.webp": [
+      1000,
+      839
+    ],
+    "/assets/fanvil-products/2sip-gigabit-poe-r850/angle-1.png": [
+      1000,
+      952
+    ],
+    "/assets/fanvil-products/2sip-gigabit-poe-r850/angle-1.webp": [
+      1000,
+      952
+    ],
+    "/assets/fanvil-products/2sip-gigabit-poe-r850/angle-2.png": [
+      1000,
+      902
+    ],
+    "/assets/fanvil-products/2sip-gigabit-poe-r850/angle-2.webp": [
+      1000,
+      902
+    ],
+    "/assets/fanvil-products/2sip-gigabit-poe-r850/angle-3.png": [
+      1000,
+      978
+    ],
+    "/assets/fanvil-products/2sip-gigabit-poe-r850/angle-3.webp": [
+      1000,
+      978
+    ],
+    "/assets/fanvil-products/2sip-gigabit-poe-r850/angle-4.png": [
+      1000,
+      1000
+    ],
+    "/assets/fanvil-products/2sip-gigabit-poe-r850/angle-4.webp": [
+      1000,
+      1000
+    ],
+    "/assets/fanvil-products/2sip-gigabit-poe-r955/angle-1.png": [
+      1000,
+      902
+    ],
+    "/assets/fanvil-products/2sip-gigabit-poe-r955/angle-1.webp": [
+      1000,
+      902
+    ],
+    "/assets/fanvil-products/2sip-gigabit-poe-r955/angle-2.png": [
+      1000,
+      869
+    ],
+    "/assets/fanvil-products/2sip-gigabit-poe-r955/angle-2.webp": [
+      1000,
+      869
+    ],
+    "/assets/fanvil-products/2sip-gigabit-poe-r955/angle-3.png": [
+      1000,
+      891
+    ],
+    "/assets/fanvil-products/2sip-gigabit-poe-r955/angle-3.webp": [
+      1000,
+      891
+    ],
+    "/assets/fanvil-products/2sip-gigabit-poe-r955/angle-4.png": [
+      1000,
+      853
+    ],
+    "/assets/fanvil-products/2sip-gigabit-poe-r955/angle-4.webp": [
+      1000,
+      853
+    ],
+    "/assets/fanvil-products/2sip-wifi-4-phone/angle-1.png": [
+      1000,
+      966
+    ],
+    "/assets/fanvil-products/2sip-wifi-4-phone/angle-1.webp": [
+      1000,
+      966
+    ],
+    "/assets/fanvil-products/2sip-wifi-4-phone/angle-2.png": [
+      1000,
+      902
+    ],
+    "/assets/fanvil-products/2sip-wifi-4-phone/angle-2.webp": [
+      1000,
+      902
+    ],
+    "/assets/fanvil-products/2sip-wifi-4-phone/angle-3.png": [
+      1000,
+      944
+    ],
+    "/assets/fanvil-products/2sip-wifi-4-phone/angle-3.webp": [
+      1000,
+      944
+    ],
+    "/assets/fanvil-products/2sip-wifi-4-phone/angle-4.png": [
+      1000,
+      863
+    ],
+    "/assets/fanvil-products/2sip-wifi-4-phone/angle-4.webp": [
+      1000,
+      863
+    ],
+    "/assets/fanvil-products/4sip-dect-base-station/angle-1.png": [
+      948,
+      1000
+    ],
+    "/assets/fanvil-products/4sip-dect-base-station/angle-1.webp": [
+      948,
+      1000
+    ],
+    "/assets/fanvil-products/4sip-dect-base-station/angle-2.png": [
+      770,
+      1000
+    ],
+    "/assets/fanvil-products/4sip-dect-base-station/angle-2.webp": [
+      770,
+      1000
+    ],
+    "/assets/fanvil-products/4sip-dect-base-station/angle-3.png": [
+      987,
+      1000
+    ],
+    "/assets/fanvil-products/4sip-dect-base-station/angle-3.webp": [
+      987,
+      1000
+    ],
+    "/assets/fanvil-products/4sip-dect-base-station/angle-4.png": [
+      1000,
+      814
+    ],
+    "/assets/fanvil-products/4sip-dect-base-station/angle-4.webp": [
+      1000,
+      814
+    ],
+    "/assets/fanvil-products/4sip-fast-ethernet-wifi6/angle-1.png": [
+      1000,
+      912
+    ],
+    "/assets/fanvil-products/4sip-fast-ethernet-wifi6/angle-1.webp": [
+      1000,
+      912
+    ],
+    "/assets/fanvil-products/4sip-fast-ethernet-wifi6/angle-2.png": [
+      1000,
+      967
+    ],
+    "/assets/fanvil-products/4sip-fast-ethernet-wifi6/angle-2.webp": [
+      1000,
+      967
+    ],
+    "/assets/fanvil-products/4sip-fast-ethernet-wifi6/angle-3.png": [
+      1000,
+      907
+    ],
+    "/assets/fanvil-products/4sip-fast-ethernet-wifi6/angle-3.webp": [
+      1000,
+      907
+    ],
+    "/assets/fanvil-products/4sip-fast-ethernet-wifi6/angle-4.png": [
+      1000,
+      859
+    ],
+    "/assets/fanvil-products/4sip-fast-ethernet-wifi6/angle-4.webp": [
+      1000,
+      859
+    ],
+    "/assets/fanvil-products/4sip-portable-dect/angle-1.png": [
+      957,
+      1000
+    ],
+    "/assets/fanvil-products/4sip-portable-dect/angle-1.webp": [
+      957,
+      1000
+    ],
+    "/assets/fanvil-products/4sip-portable-dect/angle-2.png": [
+      931,
+      1000
+    ],
+    "/assets/fanvil-products/4sip-portable-dect/angle-2.webp": [
+      931,
+      1000
+    ],
+    "/assets/fanvil-products/4sip-portable-dect/angle-3.png": [
+      927,
+      1000
+    ],
+    "/assets/fanvil-products/4sip-portable-dect/angle-3.webp": [
+      927,
+      1000
+    ],
+    "/assets/fanvil-products/4sip-portable-dect/angle-4.png": [
+      1000,
+      862
+    ],
+    "/assets/fanvil-products/4sip-portable-dect/angle-4.webp": [
+      1000,
+      862
+    ],
+    "/assets/fanvil-products/8sip-portable-wifi6/angle-1.png": [
+      996,
+      1000
+    ],
+    "/assets/fanvil-products/8sip-portable-wifi6/angle-1.webp": [
+      996,
+      1000
+    ],
+    "/assets/fanvil-products/8sip-portable-wifi6/angle-2.png": [
+      1000,
+      940
+    ],
+    "/assets/fanvil-products/8sip-portable-wifi6/angle-2.webp": [
+      1000,
+      940
+    ],
+    "/assets/fanvil-products/8sip-portable-wifi6/angle-3.png": [
+      1000,
+      976
+    ],
+    "/assets/fanvil-products/8sip-portable-wifi6/angle-3.webp": [
+      1000,
+      976
+    ],
+    "/assets/fanvil-products/8sip-portable-wifi6/angle-4.png": [
+      1000,
+      869
+    ],
+    "/assets/fanvil-products/8sip-portable-wifi6/angle-4.webp": [
+      1000,
+      869
+    ],
+    "/assets/fanvil-products/rj9-headset/angle-1.png": [
+      1000,
+      911
+    ],
+    "/assets/fanvil-products/rj9-headset/angle-1.webp": [
+      1000,
+      911
+    ],
+    "/assets/fanvil-products/wall-mount-accessory/angle-1.png": [
+      1000,
+      848
+    ],
+    "/assets/fanvil-products/wall-mount-accessory/angle-1.webp": [
+      1000,
+      848
+    ],
+    "/assets/fanvil-products/wall-mount-accessory/angle-2.png": [
+      1000,
+      910
+    ],
+    "/assets/fanvil-products/wall-mount-accessory/angle-2.webp": [
+      1000,
+      910
+    ],
+    "/assets/fanvil-products/wall-mount-accessory/angle-3.png": [
+      1000,
+      941
+    ],
+    "/assets/fanvil-products/wall-mount-accessory/angle-3.webp": [
+      1000,
+      941
+    ],
+    "/logo.png": [
+      500,
+      500
+    ]
+  },
+  "replacements": {
+    "/assets/fanvil-products/fanvil-12sip-colour-screen-phone.png": "/assets/fanvil-products/fanvil-12sip-colour-screen-phone.webp",
+    "/assets/fanvil-products/fanvil-20sip-gigabit-phone.png": "/assets/fanvil-products/fanvil-20sip-gigabit-phone.webp",
+    "/assets/fanvil-products/fanvil-2sip-gigabit-poe-phone-r955.png": "/assets/fanvil-products/fanvil-2sip-gigabit-poe-phone-r955.webp",
+    "/assets/fanvil-products/fanvil-2sip-gigabit-poe-phone.png": "/assets/fanvil-products/fanvil-2sip-gigabit-poe-phone.webp",
+    "/assets/fanvil-products/fanvil-2sip-wifi-4-phone.png": "/assets/fanvil-products/fanvil-2sip-wifi-4-phone.webp",
+    "/assets/fanvil-products/fanvil-4sip-dect-base-station.png": "/assets/fanvil-products/fanvil-4sip-dect-base-station.webp",
+    "/assets/fanvil-products/fanvil-4sip-dect-handset.png": "/assets/fanvil-products/fanvil-4sip-dect-handset.webp",
+    "/assets/fanvil-products/fanvil-4sip-wifi6-phone.png": "/assets/fanvil-products/fanvil-4sip-wifi6-phone.webp",
+    "/assets/fanvil-products/fanvil-8sip-portable-wifi-phone.png": "/assets/fanvil-products/fanvil-8sip-portable-wifi-phone.webp",
+    "/assets/fanvil-products/fanvil-rj9-headset.png": "/assets/fanvil-products/fanvil-rj9-headset.webp",
+    "/assets/fanvil-products/fanvil-wall-mount.png": "/assets/fanvil-products/fanvil-wall-mount.webp",
+    "/assets/fanvil-products/12sip-colour-screen-wifi6/angle-1.png": "/assets/fanvil-products/12sip-colour-screen-wifi6/angle-1.webp",
+    "/assets/fanvil-products/12sip-colour-screen-wifi6/angle-2.png": "/assets/fanvil-products/12sip-colour-screen-wifi6/angle-2.webp",
+    "/assets/fanvil-products/12sip-colour-screen-wifi6/angle-3.png": "/assets/fanvil-products/12sip-colour-screen-wifi6/angle-3.webp",
+    "/assets/fanvil-products/12sip-colour-screen-wifi6/angle-4.png": "/assets/fanvil-products/12sip-colour-screen-wifi6/angle-4.webp",
+    "/assets/fanvil-products/20sip-gigabit-wifi5/angle-1.png": "/assets/fanvil-products/20sip-gigabit-wifi5/angle-1.webp",
+    "/assets/fanvil-products/20sip-gigabit-wifi5/angle-2.png": "/assets/fanvil-products/20sip-gigabit-wifi5/angle-2.webp",
+    "/assets/fanvil-products/20sip-gigabit-wifi5/angle-3.png": "/assets/fanvil-products/20sip-gigabit-wifi5/angle-3.webp",
+    "/assets/fanvil-products/20sip-gigabit-wifi5/angle-4.png": "/assets/fanvil-products/20sip-gigabit-wifi5/angle-4.webp",
+    "/assets/fanvil-products/2sip-gigabit-poe-r850/angle-1.png": "/assets/fanvil-products/2sip-gigabit-poe-r850/angle-1.webp",
+    "/assets/fanvil-products/2sip-gigabit-poe-r850/angle-2.png": "/assets/fanvil-products/2sip-gigabit-poe-r850/angle-2.webp",
+    "/assets/fanvil-products/2sip-gigabit-poe-r850/angle-3.png": "/assets/fanvil-products/2sip-gigabit-poe-r850/angle-3.webp",
+    "/assets/fanvil-products/2sip-gigabit-poe-r850/angle-4.png": "/assets/fanvil-products/2sip-gigabit-poe-r850/angle-4.webp",
+    "/assets/fanvil-products/2sip-gigabit-poe-r955/angle-1.png": "/assets/fanvil-products/2sip-gigabit-poe-r955/angle-1.webp",
+    "/assets/fanvil-products/2sip-gigabit-poe-r955/angle-2.png": "/assets/fanvil-products/2sip-gigabit-poe-r955/angle-2.webp",
+    "/assets/fanvil-products/2sip-gigabit-poe-r955/angle-3.png": "/assets/fanvil-products/2sip-gigabit-poe-r955/angle-3.webp",
+    "/assets/fanvil-products/2sip-gigabit-poe-r955/angle-4.png": "/assets/fanvil-products/2sip-gigabit-poe-r955/angle-4.webp",
+    "/assets/fanvil-products/2sip-wifi-4-phone/angle-1.png": "/assets/fanvil-products/2sip-wifi-4-phone/angle-1.webp",
+    "/assets/fanvil-products/2sip-wifi-4-phone/angle-2.png": "/assets/fanvil-products/2sip-wifi-4-phone/angle-2.webp",
+    "/assets/fanvil-products/2sip-wifi-4-phone/angle-3.png": "/assets/fanvil-products/2sip-wifi-4-phone/angle-3.webp",
+    "/assets/fanvil-products/2sip-wifi-4-phone/angle-4.png": "/assets/fanvil-products/2sip-wifi-4-phone/angle-4.webp",
+    "/assets/fanvil-products/4sip-dect-base-station/angle-1.png": "/assets/fanvil-products/4sip-dect-base-station/angle-1.webp",
+    "/assets/fanvil-products/4sip-dect-base-station/angle-2.png": "/assets/fanvil-products/4sip-dect-base-station/angle-2.webp",
+    "/assets/fanvil-products/4sip-dect-base-station/angle-3.png": "/assets/fanvil-products/4sip-dect-base-station/angle-3.webp",
+    "/assets/fanvil-products/4sip-dect-base-station/angle-4.png": "/assets/fanvil-products/4sip-dect-base-station/angle-4.webp",
+    "/assets/fanvil-products/4sip-fast-ethernet-wifi6/angle-1.png": "/assets/fanvil-products/4sip-fast-ethernet-wifi6/angle-1.webp",
+    "/assets/fanvil-products/4sip-fast-ethernet-wifi6/angle-2.png": "/assets/fanvil-products/4sip-fast-ethernet-wifi6/angle-2.webp",
+    "/assets/fanvil-products/4sip-fast-ethernet-wifi6/angle-3.png": "/assets/fanvil-products/4sip-fast-ethernet-wifi6/angle-3.webp",
+    "/assets/fanvil-products/4sip-fast-ethernet-wifi6/angle-4.png": "/assets/fanvil-products/4sip-fast-ethernet-wifi6/angle-4.webp",
+    "/assets/fanvil-products/4sip-portable-dect/angle-1.png": "/assets/fanvil-products/4sip-portable-dect/angle-1.webp",
+    "/assets/fanvil-products/4sip-portable-dect/angle-2.png": "/assets/fanvil-products/4sip-portable-dect/angle-2.webp",
+    "/assets/fanvil-products/4sip-portable-dect/angle-3.png": "/assets/fanvil-products/4sip-portable-dect/angle-3.webp",
+    "/assets/fanvil-products/4sip-portable-dect/angle-4.png": "/assets/fanvil-products/4sip-portable-dect/angle-4.webp",
+    "/assets/fanvil-products/8sip-portable-wifi6/angle-1.png": "/assets/fanvil-products/8sip-portable-wifi6/angle-1.webp",
+    "/assets/fanvil-products/8sip-portable-wifi6/angle-2.png": "/assets/fanvil-products/8sip-portable-wifi6/angle-2.webp",
+    "/assets/fanvil-products/8sip-portable-wifi6/angle-3.png": "/assets/fanvil-products/8sip-portable-wifi6/angle-3.webp",
+    "/assets/fanvil-products/8sip-portable-wifi6/angle-4.png": "/assets/fanvil-products/8sip-portable-wifi6/angle-4.webp",
+    "/assets/fanvil-products/rj9-headset/angle-1.png": "/assets/fanvil-products/rj9-headset/angle-1.webp",
+    "/assets/fanvil-products/wall-mount-accessory/angle-1.png": "/assets/fanvil-products/wall-mount-accessory/angle-1.webp",
+    "/assets/fanvil-products/wall-mount-accessory/angle-2.png": "/assets/fanvil-products/wall-mount-accessory/angle-2.webp",
+    "/assets/fanvil-products/wall-mount-accessory/angle-3.png": "/assets/fanvil-products/wall-mount-accessory/angle-3.webp"
+  },
+  "originalPhoneBytes": 18292880,
+  "optimizedPhoneBytes": 1109624
+}

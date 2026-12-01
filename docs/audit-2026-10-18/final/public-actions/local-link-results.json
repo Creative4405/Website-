@@ -1,0 +1,758 @@
+[
+  {
+    "destination": "/about/coverage/#main",
+    "status": "PASS"
+  },
+  {
+    "destination": "/",
+    "status": "PASS"
+  },
+  {
+    "destination": "/services/",
+    "status": "PASS"
+  },
+  {
+    "destination": "/services/website-development/",
+    "status": "PASS"
+  },
+  {
+    "destination": "/services/it-support/",
+    "status": "PASS"
+  },
+  {
+    "destination": "/services/security/",
+    "status": "PASS"
+  },
+  {
+    "destination": "/services/networking/",
+    "status": "PASS"
+  },
+  {
+    "destination": "/services/cloud-hosting/",
+    "status": "PASS"
+  },
+  {
+    "destination": "/services/voip/",
+    "status": "PASS"
+  },
+  {
+    "destination": "/services/branding-digital/",
+    "status": "PASS"
+  },
+  {
+    "destination": "/phone-catalogue/",
+    "status": "PASS"
+  },
+  {
+    "destination": "/book-consultation/",
+    "status": "PASS"
+  },
+  {
+    "destination": "/price-estimator/",
+    "status": "PASS"
+  },
+  {
+    "destination": "/remote-support/",
+    "status": "PASS"
+  },
+  {
+    "destination": "/projects/",
+    "status": "PASS"
+  },
+  {
+    "destination": "/pricing/",
+    "status": "PASS"
+  },
+  {
+    "destination": "/about/",
+    "status": "PASS"
+  },
+  {
+    "destination": "/contact/",
+    "status": "PASS"
+  },
+  {
+    "destination": "/#quote-form",
+    "status": "PASS"
+  },
+  {
+    "destination": "/#contact",
+    "status": "PASS"
+  },
+  {
+    "destination": "/faq/",
+    "status": "PASS"
+  },
+  {
+    "destination": "/packages/cctv-packages.html",
+    "status": "PASS"
+  },
+  {
+    "destination": "/packages/it-support.html",
+    "status": "PASS"
+  },
+  {
+    "destination": "/packages/voip-packages.html",
+    "status": "PASS"
+  },
+  {
+    "destination": "/packages/website-design.html",
+    "status": "PASS"
+  },
+  {
+    "destination": "/packages/digital-marketing.html",
+    "status": "PASS"
+  },
+  {
+    "destination": "/contact/#departments",
+    "status": "PASS"
+  },
+  {
+    "destination": "/privacy/",
+    "status": "PASS"
+  },
+  {
+    "destination": "/paia/",
+    "status": "PASS"
+  },
+  {
+    "destination": "/website-terms/",
+    "status": "PASS"
+  },
+  {
+    "destination": "/service-terms/",
+    "status": "PASS"
+  },
+  {
+    "destination": "/warranty-returns/",
+    "status": "PASS"
+  },
+  {
+    "destination": "/portal-acceptable-use/",
+    "status": "PASS"
+  },
+  {
+    "destination": "/cookie-policy/",
+    "status": "PASS"
+  },
+  {
+    "destination": "/about/#main",
+    "status": "PASS"
+  },
+  {
+    "destination": "/about/coverage/",
+    "status": "PASS"
+  },
+  {
+    "destination": "/Future_Creative_Group_Company_Profile.pdf",
+    "status": "PASS"
+  },
+  {
+    "destination": "/book-consultation/#main",
+    "status": "PASS"
+  },
+  {
+    "destination": "/#services",
+    "status": "PASS"
+  },
+  {
+    "destination": "/packages.html",
+    "status": "PASS"
+  },
+  {
+    "destination": "/cookie-policy/#essential",
+    "status": "PASS"
+  },
+  {
+    "destination": "/cookie-policy/#portal",
+    "status": "PASS"
+  },
+  {
+    "destination": "/cookie-policy/#analytics",
+    "status": "PASS"
+  },
+  {
+    "destination": "/cookie-policy/#marketing",
+    "status": "PASS"
+  },
+  {
+    "destination": "/cookie-policy/#third-party",
+    "status": "PASS"
+  },
+  {
+    "destination": "/cookie-policy/#retention",
+    "status": "PASS"
+  },
+  {
+    "destination": "/cookie-policy/#controls",
+    "status": "PASS"
+  },
+  {
+    "destination": "/cookie-policy/#banner",
+    "status": "PASS"
+  },
+  {
+    "destination": "/cookie-policy/#top",
+    "status": "PASS"
+  },
+  {
+    "destination": "/faq/#main",
+    "status": "PASS"
+  },
+  {
+    "destination": "/#main",
+    "status": "PASS"
+  },
+  {
+    "destination": "/projects/cm-alarm-security/",
+    "status": "PASS"
+  },
+  {
+    "destination": "/projects/muhluri-bee-holdings/",
+    "status": "PASS"
+  },
+  {
+    "destination": "/projects/sk-view-supplier/",
+    "status": "PASS"
+  },
+  {
+    "destination": "/projects/xikalichani-brands/",
+    "status": "PASS"
+  },
+  {
+    "destination": "/about/#process",
+    "status": "PASS"
+  },
+  {
+    "destination": "/packages/access-control-intercom.html#package-options",
+    "status": "PASS"
+  },
+  {
+    "destination": "/packages/networking-wifi.html",
+    "status": "PASS"
+  },
+  {
+    "destination": "/packages/access-control-intercom.html#top",
+    "status": "PASS"
+  },
+  {
+    "destination": "/packages/access-control-intercom.html",
+    "status": "PASS"
+  },
+  {
+    "destination": "/packages/cctv-packages.html#top",
+    "status": "PASS"
+  },
+  {
+    "destination": "/packages/digital-marketing.html#package-options",
+    "status": "PASS"
+  },
+  {
+    "destination": "/packages/graphic-design.html",
+    "status": "PASS"
+  },
+  {
+    "destination": "/packages/website-redesign.html",
+    "status": "PASS"
+  },
+  {
+    "destination": "/packages/digital-marketing.html#top",
+    "status": "PASS"
+  },
+  {
+    "destination": "/packages/email-hosting.html#top",
+    "status": "PASS"
+  },
+  {
+    "destination": "/downloads/future-creative-fanvil-desktop-phone-catalogue.pdf",
+    "status": "PASS"
+  },
+  {
+    "destination": "/phone-catalogue/#catalogue-grid",
+    "status": "PASS"
+  },
+  {
+    "destination": "/voip-signup.html",
+    "status": "PASS"
+  },
+  {
+    "destination": "/phone-catalogue/#top",
+    "status": "PASS"
+  },
+  {
+    "destination": "/packages/graphic-design.html#package-options",
+    "status": "PASS"
+  },
+  {
+    "destination": "/packages/graphic-design.html#top",
+    "status": "PASS"
+  },
+  {
+    "destination": "/packages/it-support.html#package-options",
+    "status": "PASS"
+  },
+  {
+    "destination": "/packages/it-support.html#top",
+    "status": "PASS"
+  },
+  {
+    "destination": "/packages/networking-wifi.html#package-options",
+    "status": "PASS"
+  },
+  {
+    "destination": "/packages/networking-wifi.html#top",
+    "status": "PASS"
+  },
+  {
+    "destination": "/packages/voip-packages.html#top",
+    "status": "PASS"
+  },
+  {
+    "destination": "/packages/website-design.html#top",
+    "status": "PASS"
+  },
+  {
+    "destination": "/packages/website-hosting.html#top",
+    "status": "PASS"
+  },
+  {
+    "destination": "/packages/website-redesign.html#package-options",
+    "status": "PASS"
+  },
+  {
+    "destination": "/packages/website-redesign.html#top",
+    "status": "PASS"
+  },
+  {
+    "destination": "/packages.html#package-options",
+    "status": "PASS"
+  },
+  {
+    "destination": "/packages.html#top",
+    "status": "PASS"
+  },
+  {
+    "destination": "/downloads/future-creative-group-paia-manual.pdf",
+    "status": "PASS"
+  },
+  {
+    "destination": "/paia/#company-details",
+    "status": "PASS"
+  },
+  {
+    "destination": "/paia/#information-officer",
+    "status": "PASS"
+  },
+  {
+    "destination": "/paia/#record-categories",
+    "status": "PASS"
+  },
+  {
+    "destination": "/paia/#available-records",
+    "status": "PASS"
+  },
+  {
+    "destination": "/paia/#access-process",
+    "status": "PASS"
+  },
+  {
+    "destination": "/paia/#forms-fees",
+    "status": "PASS"
+  },
+  {
+    "destination": "/paia/#submission",
+    "status": "PASS"
+  },
+  {
+    "destination": "/paia/#regulator",
+    "status": "PASS"
+  },
+  {
+    "destination": "/paia/#top",
+    "status": "PASS"
+  },
+  {
+    "destination": "/portal-acceptable-use/#passwords",
+    "status": "PASS"
+  },
+  {
+    "destination": "/portal-acceptable-use/#users",
+    "status": "PASS"
+  },
+  {
+    "destination": "/portal-acceptable-use/#access",
+    "status": "PASS"
+  },
+  {
+    "destination": "/portal-acceptable-use/#malware",
+    "status": "PASS"
+  },
+  {
+    "destination": "/portal-acceptable-use/#illegal",
+    "status": "PASS"
+  },
+  {
+    "destination": "/portal-acceptable-use/#documents",
+    "status": "PASS"
+  },
+  {
+    "destination": "/portal-acceptable-use/#suspension",
+    "status": "PASS"
+  },
+  {
+    "destination": "/portal-acceptable-use/#reporting",
+    "status": "PASS"
+  },
+  {
+    "destination": "/portal-acceptable-use/#responsibility",
+    "status": "PASS"
+  },
+  {
+    "destination": "/portal-acceptable-use/#top",
+    "status": "PASS"
+  },
+  {
+    "destination": "/price-estimator/#main",
+    "status": "PASS"
+  },
+  {
+    "destination": "/pricing/#main",
+    "status": "PASS"
+  },
+  {
+    "destination": "/privacy/#privacy-contacts",
+    "status": "PASS"
+  },
+  {
+    "destination": "/privacy/#information-collected",
+    "status": "PASS"
+  },
+  {
+    "destination": "/privacy/#purpose",
+    "status": "PASS"
+  },
+  {
+    "destination": "/privacy/#forms",
+    "status": "PASS"
+  },
+  {
+    "destination": "/privacy/#portal",
+    "status": "PASS"
+  },
+  {
+    "destination": "/privacy/#records",
+    "status": "PASS"
+  },
+  {
+    "destination": "/privacy/#sharing",
+    "status": "PASS"
+  },
+  {
+    "destination": "/privacy/#security",
+    "status": "PASS"
+  },
+  {
+    "destination": "/privacy/#retention",
+    "status": "PASS"
+  },
+  {
+    "destination": "/privacy/#rights",
+    "status": "PASS"
+  },
+  {
+    "destination": "/privacy/#requests",
+    "status": "PASS"
+  },
+  {
+    "destination": "/privacy/#regulator",
+    "status": "PASS"
+  },
+  {
+    "destination": "/privacy/#top",
+    "status": "PASS"
+  },
+  {
+    "destination": "/projects/cm-alarm-security/#main",
+    "status": "PASS"
+  },
+  {
+    "destination": "/assets/projects/cm-alarm-security-1600.webp",
+    "status": "PASS"
+  },
+  {
+    "destination": "/assets/projects/cm-alarm-security-mobile.webp",
+    "status": "PASS"
+  },
+  {
+    "destination": "/projects/ntsako-innovative/",
+    "status": "PASS"
+  },
+  {
+    "destination": "/projects/fcg-cloud/#main",
+    "status": "PASS"
+  },
+  {
+    "destination": "/assets/projects/fcg-cloud-1600.webp",
+    "status": "PASS"
+  },
+  {
+    "destination": "/projects/#main",
+    "status": "PASS"
+  },
+  {
+    "destination": "/projects/#all-projects",
+    "status": "PASS"
+  },
+  {
+    "destination": "/projects/fcg-cloud/",
+    "status": "PASS"
+  },
+  {
+    "destination": "/projects/muhluri-bee-holdings/#main",
+    "status": "PASS"
+  },
+  {
+    "destination": "/assets/projects/muhluri-bee-holdings-1600.webp",
+    "status": "PASS"
+  },
+  {
+    "destination": "/assets/projects/muhluri-bee-holdings-mobile.webp",
+    "status": "PASS"
+  },
+  {
+    "destination": "/projects/ntsako-innovative/#main",
+    "status": "PASS"
+  },
+  {
+    "destination": "/assets/projects/ntsako-innovative-1600.webp",
+    "status": "PASS"
+  },
+  {
+    "destination": "/assets/projects/ntsako-innovative-mobile.webp",
+    "status": "PASS"
+  },
+  {
+    "destination": "/projects/sk-view-supplier/#main",
+    "status": "PASS"
+  },
+  {
+    "destination": "/assets/projects/sk-view-supplier-1600.webp",
+    "status": "PASS"
+  },
+  {
+    "destination": "/projects/xikalichani-brands/#main",
+    "status": "PASS"
+  },
+  {
+    "destination": "/assets/projects/xikalichani-brands-1600.webp",
+    "status": "PASS"
+  },
+  {
+    "destination": "/remote-support/#main",
+    "status": "PASS"
+  },
+  {
+    "destination": "/remote-support/#support-form",
+    "status": "PASS"
+  },
+  {
+    "destination": "/remote-support/#support-downloads",
+    "status": "PASS"
+  },
+  {
+    "destination": "/remote-support/#support-channels",
+    "status": "PASS"
+  },
+  {
+    "destination": "/book-consultation/#booking-form",
+    "status": "PASS"
+  },
+  {
+    "destination": "/service-terms/#contacts",
+    "status": "PASS"
+  },
+  {
+    "destination": "/service-terms/#quotes",
+    "status": "PASS"
+  },
+  {
+    "destination": "/service-terms/#payment",
+    "status": "PASS"
+  },
+  {
+    "destination": "/service-terms/#scope",
+    "status": "PASS"
+  },
+  {
+    "destination": "/service-terms/#client",
+    "status": "PASS"
+  },
+  {
+    "destination": "/service-terms/#timelines",
+    "status": "PASS"
+  },
+  {
+    "destination": "/service-terms/#changes",
+    "status": "PASS"
+  },
+  {
+    "destination": "/service-terms/#third-party",
+    "status": "PASS"
+  },
+  {
+    "destination": "/service-terms/#hosting",
+    "status": "PASS"
+  },
+  {
+    "destination": "/service-terms/#cancellations",
+    "status": "PASS"
+  },
+  {
+    "destination": "/service-terms/#suspension",
+    "status": "PASS"
+  },
+  {
+    "destination": "/service-terms/#data",
+    "status": "PASS"
+  },
+  {
+    "destination": "/service-terms/#warranty",
+    "status": "PASS"
+  },
+  {
+    "destination": "/service-terms/#disputes",
+    "status": "PASS"
+  },
+  {
+    "destination": "/service-terms/#top",
+    "status": "PASS"
+  },
+  {
+    "destination": "/services/branding-digital/#main",
+    "status": "PASS"
+  },
+  {
+    "destination": "/services/cloud-hosting/#main",
+    "status": "PASS"
+  },
+  {
+    "destination": "/packages/website-hosting.html",
+    "status": "PASS"
+  },
+  {
+    "destination": "/packages/email-hosting.html",
+    "status": "PASS"
+  },
+  {
+    "destination": "/services/#main",
+    "status": "PASS"
+  },
+  {
+    "destination": "/services/it-support/#main",
+    "status": "PASS"
+  },
+  {
+    "destination": "/services/networking/#main",
+    "status": "PASS"
+  },
+  {
+    "destination": "/services/security/#main",
+    "status": "PASS"
+  },
+  {
+    "destination": "/services/voip/#main",
+    "status": "PASS"
+  },
+  {
+    "destination": "/services/website-development/#main",
+    "status": "PASS"
+  },
+  {
+    "destination": "/thankyou.html#top",
+    "status": "PASS"
+  },
+  {
+    "destination": "/voip-signup.html#top",
+    "status": "PASS"
+  },
+  {
+    "destination": "/warranty-returns/#contacts",
+    "status": "PASS"
+  },
+  {
+    "destination": "/warranty-returns/#manufacturer",
+    "status": "PASS"
+  },
+  {
+    "destination": "/warranty-returns/#workmanship",
+    "status": "PASS"
+  },
+  {
+    "destination": "/warranty-returns/#hardware",
+    "status": "PASS"
+  },
+  {
+    "destination": "/warranty-returns/#custom",
+    "status": "PASS"
+  },
+  {
+    "destination": "/warranty-returns/#software",
+    "status": "PASS"
+  },
+  {
+    "destination": "/warranty-returns/#damage",
+    "status": "PASS"
+  },
+  {
+    "destination": "/warranty-returns/#callouts",
+    "status": "PASS"
+  },
+  {
+    "destination": "/warranty-returns/#inspection",
+    "status": "PASS"
+  },
+  {
+    "destination": "/warranty-returns/#top",
+    "status": "PASS"
+  },
+  {
+    "destination": "/website-terms/#use",
+    "status": "PASS"
+  },
+  {
+    "destination": "/website-terms/#ip",
+    "status": "PASS"
+  },
+  {
+    "destination": "/website-terms/#accuracy",
+    "status": "PASS"
+  },
+  {
+    "destination": "/website-terms/#links",
+    "status": "PASS"
+  },
+  {
+    "destination": "/website-terms/#prohibited",
+    "status": "PASS"
+  },
+  {
+    "destination": "/website-terms/#availability",
+    "status": "PASS"
+  },
+  {
+    "destination": "/website-terms/#security",
+    "status": "PASS"
+  },
+  {
+    "destination": "/website-terms/#liability",
+    "status": "PASS"
+  },
+  {
+    "destination": "/website-terms/#law",
+    "status": "PASS"
+  },
+  {
+    "destination": "/website-terms/#top",
+    "status": "PASS"
+  }
+]

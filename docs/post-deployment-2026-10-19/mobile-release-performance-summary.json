@@ -1,0 +1,52 @@
+{
+  "coldMobileRuns": 3,
+  "lcpMs": [
+    2342.38,
+    2497.76,
+    2336.28
+  ],
+  "medianLcpMs": 2342.38,
+  "scores": [
+    96,
+    96,
+    97
+  ],
+  "allUnderProject2500msTarget": true,
+  "fieldCoreWebVitals": "NOT TESTED; these are Lighthouse lab measurements, not real-user INP/75th percentile results",
+  "renderBlocking": {
+    "render-blocking-insight": {
+      "title": "Render-blocking requests",
+      "displayValue": null,
+      "metricSavings": {
+        "FCP": 0,
+        "LCP": 0
+      },
+      "details": {
+        "type": "table",
+        "headings": [
+          {
+            "key": "url",
+            "valueType": "url",
+            "label": "URL"
+          },
+          {
+            "key": "totalBytes",
+            "valueType": "bytes",
+            "label": "Transfer Size"
+          },
+          {
+            "key": "wastedMs",
+            "valueType": "timespanMs",
+            "label": "Duration"
+          }
+        ],
+        "items": [
+          {
+            "url": "https://www.futurecreativegroup.co.za/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+            "totalBytes": 1099
+          }
+        ]
+      }
+    }
+  }
+}

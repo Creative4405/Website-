@@ -1,0 +1,102 @@
+[
+  {
+    "id": "cm-alarm-security",
+    "name": "CM Alarm Security",
+    "category": "Security solutions",
+    "description": "A professional security solutions website designed to present CM Alarm Security’s services through a clear, modern and trustworthy digital experience.",
+    "services": [
+      "Website design",
+      "Responsive development",
+      "Service page design",
+      "Brand implementation"
+    ],
+    "url": "https://cmalarmsecurity.co.za/",
+    "page": "/projects/cm-alarm-security/",
+    "source": "src/projects.json",
+    "note": "",
+    "reviewedOn": "2026-10-15"
+  },
+  {
+    "id": "muhluri-bee-holdings",
+    "name": "Muhluri Bee Holdings",
+    "category": "Transport, retail & car care",
+    "description": "A modern corporate website bringing Muhluri Bee Holdings’ three service divisions together through elegant branding, structured navigation and an engaging digital experience.",
+    "services": [
+      "Corporate website design",
+      "Responsive development",
+      "Division page design",
+      "Brand implementation"
+    ],
+    "url": "https://muhluribeeholdings.co.za/",
+    "page": "/projects/muhluri-bee-holdings/",
+    "source": "src/projects.json",
+    "note": "",
+    "reviewedOn": "2026-10-15"
+  },
+  {
+    "id": "fcg-cloud",
+    "name": "FCG Cloud Hosting Platform",
+    "category": "Cloud hosting & business email",
+    "description": "An in-house hosting, business email and domain platform bringing FCG Cloud’s services into one professional digital destination.",
+    "services": [
+      "Website design",
+      "UI/UX design",
+      "Responsive development",
+      "Brand implementation"
+    ],
+    "url": "https://fcgcloud.co.za/",
+    "page": "/projects/fcg-cloud/",
+    "source": "src/projects.json",
+    "note": "",
+    "reviewedOn": "2026-10-15"
+  },
+  {
+    "id": "sk-view-supplier",
+    "name": "SK View Supplier",
+    "category": "Security & automation supply",
+    "description": "A product-focused e-commerce website presenting security and automation products through a professional digital shopping experience.",
+    "services": [
+      "E-commerce website design",
+      "Responsive development",
+      "Product presentation"
+    ],
+    "url": "https://sk-viewsupplier.co.za/",
+    "page": "/projects/sk-view-supplier/",
+    "source": "src/projects.json",
+    "note": "Archived project; live site availability is not guaranteed.",
+    "reviewedOn": "2026-10-15"
+  },
+  {
+    "id": "xikalichani-brands",
+    "name": "Xikalichani Brands",
+    "category": "Branding, wraps & print",
+    "description": "A professional business website showcasing branding, wraps and print services with a clear path from discovery to enquiry.",
+    "services": [
+      "Business website design",
+      "Service presentation",
+      "Brand implementation"
+    ],
+    "url": "https://www.xikalichanibrands.co.za/",
+    "page": "/projects/xikalichani-brands/",
+    "source": "src/projects.json",
+    "note": "",
+    "reviewedOn": "2026-10-15"
+  },
+  {
+    "id": "ntsako-innovative",
+    "name": "Ntsako Innovative",
+    "category": "Security, IT & digital solutions",
+    "description": "A responsive website presenting CCTV installations, surveillance packages, access control, IT and networking services.",
+    "services": [
+      "Website design",
+      "Responsive development",
+      "Service presentation",
+      "Enquiry pathways"
+    ],
+    "url": "https://ntsakoinnovative.co.za/",
+    "page": "/projects/ntsako-innovative/",
+    "source": "src/projects.json",
+    "note": "",
+    "reviewedOn": "2026-10-15"
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "endpoint": "/chatbot/api.php",
+  "kind": "review",
+  "retentionMinutes": 30,
+  "receiptRetentionDays": 7,
+  "status": "Received — pending verification",
+  "moderation": "Email-based private moderation. Submissions are never automatically published. Authorised staff must verify the experience and publication permission before a separate publication step.",
+  "contactConsent": "I confirm that this review reflects my genuine experience and I authorise Future Creative Group to contact me for verification. I understand that publication of my review and chosen public details requires a separate approval decision.",
+  "publicationConsent": "I give permission to publish my review and only the public details I have selected, subject to verification and staff approval. A logo needs separate authorisation.",
+  "services": [
+    {"id": "website", "label": "Website Development"},
+    {"id": "it", "label": "IT Support"},
+    {"id": "security", "label": "CCTV & Security"},
+    {"id": "networking", "label": "Networking"},
+    {"id": "hosting", "label": "Hosting & Email"},
+    {"id": "voip", "label": "VoIP"},
+    {"id": "digital", "label": "Digital Solutions"},
+    {"id": "other", "label": "Other FCG Service"}
+  ],
+  "fields": {
+    "name": {"label": "Full name", "required": true, "minLength": 2, "maxLength": 100},
+    "company": {"label": "Company name", "maxLength": 120},
+    "email": {"label": "Email address", "required": true, "maxLength": 254},
+    "phone": {"label": "Phone number", "maxLength": 30, "minDigits": 7, "maxDigits": 15},
+    "projectReference": {"label": "Project or reference number", "maxLength": 100},
+    "review": {"label": "Written review", "required": true, "minLength": 20, "maxLength": 3000},
+    "serviceDate": {"label": "Approximate service month", "maxLength": 7, "format": "YYYY-MM"}
+  },
+  "recommendOptions": ["yes", "no", "prefer_not_say"],
+  "displayModes": ["full", "first", "company", "anonymous"],
+  "privacyUrl": "/privacy/",
+  "linkNotice": "Please leave out website links, email addresses, passwords and confidential information from your written review.",
+  "retentionNotice": "Only hashed duplicate-protection receipts are kept on the website for seven days. Full submissions remain in the private moderation mailbox; the company has not yet approved a review-record or mailbox retention period. Contact sales@futurecreativegroup.co.za for correction, withdrawal or privacy requests."
+}

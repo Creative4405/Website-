@@ -1,0 +1,173 @@
+[
+  {
+    "id": "coverage",
+    "phrases": [
+      "where are you",
+      "location",
+      "areas",
+      "province",
+      "gauteng",
+      "tembisa",
+      "johannesburg",
+      "durban",
+      "cape town",
+      "limpopo"
+    ],
+    "answer": "Based in Tembisa, Gauteng, with selected on-site and remote services across all nine provinces. Availability depends on your project and location.",
+    "source": "/about/coverage/"
+  },
+  {
+    "id": "hours",
+    "phrases": [
+      "opening hours",
+      "business hours",
+      "open today",
+      "open saturday",
+      "hours",
+      "weekend"
+    ],
+    "answer": "General contact hours: Monday–Friday 08:00–17:00. Computer repair hours are separately listed as Monday–Saturday 09:00–19:00. Please confirm availability with the team.",
+    "source": "/contact/"
+  },
+  {
+    "id": "timeline",
+    "phrases": [
+      "how long",
+      "timeline",
+      "delivery time",
+      "turnaround"
+    ],
+    "answer": "Website timelines depend on scope, content readiness, review rounds and integrations. Your quotation confirms the delivery schedule; installation dates depend on assessment and availability.",
+    "source": "/packages/website-design.html"
+  },
+  {
+    "id": "payment",
+    "phrases": [
+      "payment terms",
+      "deposit",
+      "pay upfront",
+      "instalment",
+      "installment"
+    ],
+    "answer": "Scope, payment terms and included services are confirmed in your written quotation. I do not have a verified general deposit percentage or instalment policy.",
+    "source": "/service-terms/"
+  },
+  {
+    "id": "mobile",
+    "phrases": [
+      "mobile friendly",
+      "responsive",
+      "work on mobile"
+    ],
+    "answer": "Website packages include mobile-responsive design for desktop, tablet and phone visitors.",
+    "source": "/packages/website-design.html"
+  },
+  {
+    "id": "content",
+    "phrases": [
+      "provide content",
+      "copywriting",
+      "write content"
+    ],
+    "answer": "You can provide website content; copywriting and content structure support can be quoted separately.",
+    "source": "/packages/website-design.html"
+  },
+  {
+    "id": "recording",
+    "phrases": [
+      "call recording",
+      "record calls"
+    ],
+    "answer": "Call recording is quoted separately according to the VoIP setup.",
+    "source": "/packages/voip-packages.html"
+  },
+  {
+    "id": "unsupported",
+    "phrases": [
+      "electric fencing",
+      "gate motor",
+      "point to point",
+      "fibre installation",
+      "fiber installation",
+      "mobile app development",
+      "android app",
+      "ios app",
+      "gate motors",
+      "fibre",
+      "fiber",
+      "vehicle camera",
+      "vehicle cameras",
+      "vehicle cctv",
+      "ptz",
+      "wifi cameras",
+      "wi fi cameras",
+      "wifi only",
+      "wi fi only"
+    ],
+    "answer": "I do not have enough verified information about that specific service. The team can confirm availability and scope in a quotation.",
+    "source": "/contact/"
+  },
+  {
+    "id": "credentials",
+    "phrases": [
+      "registration",
+      "registered",
+      "bbbee",
+      "b bee",
+      "credentials"
+    ],
+    "answer": "Registration number: 2022/422933/07. The company website states B-BBEE Level 1 contributor; request current supporting documents from the team.",
+    "source": "/about/"
+  },
+  {
+    "id": "mission",
+    "phrases": [
+      "mission",
+      "vision"
+    ],
+    "answer": "Our published mission is to empower customers with solutions that meet immediate needs and support a more secure and connected future. A separate approved vision statement is not available in this knowledge base.",
+    "source": "/about/"
+  },
+  {
+    "id": "process",
+    "phrases": [
+      "how do you work",
+      "process",
+      "before work",
+      "how to get started"
+    ],
+    "answer": "We assess requirements and provide a quotation before work begins. The process covers consultation, proposal and planning, delivery, review and handover.",
+    "source": "/faq/"
+  },
+  {
+    "id": "warranty",
+    "phrases": [
+      "warranty",
+      "guarantee",
+      "returns"
+    ],
+    "answer": "Warranty and after-sales support depend on the supplied products, supplier terms and agreed work. Please review the warranty page or ask the team about your specific item.",
+    "source": "/warranty-returns/"
+  },
+  {
+    "id": "privacy",
+    "phrases": [
+      "privacy",
+      "store my data",
+      "password",
+      "popia"
+    ],
+    "answer": "Please do not share passwords or payment details. This chat stays in memory in this tab. When you open the quotation form on another page, the captured brief is temporarily carried in this tab's session storage, consumed by the form, and expires after 30 minutes. Only a quotation you review and confirm is sent to sales; you are not added to a marketing list.",
+    "source": "/privacy/"
+  },
+  {
+    "id": "software-scope",
+    "phrases": [
+      "software development",
+      "custom software",
+      "business systems"
+    ],
+    "answer": "Custom software and business systems are listed under our IT services. Scope and pricing require a quotation. Describe what the software should do, the target platform and any existing systems.",
+    "source": "/services/it-support/"
+  }
+]

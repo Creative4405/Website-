@@ -1,0 +1,171 @@
+{
+  "date": "2026-10-22",
+  "scope": "Homepage presentation and build correctness; no deployment",
+  "modifiedExisting": [
+    {
+      "file": "assets/homepage-bundle.css",
+      "beforeSha256": "508409d7f26e8f4e3afe39eac8f18cc31f8e3929b0256a04ba20c9679fad992d",
+      "afterSha256": "41992b53f71dbf440925cc0a3d08658b5032fc09d4233e93439867664759238b"
+    },
+    {
+      "file": "assets/homepage-bundle.optimized.css",
+      "beforeSha256": "92245ff17c6114351af034a0abf15ef90cb358d8d77457e7598319691dc2524b",
+      "afterSha256": "2b68400f4e25a358b0751a5937478a50813f1e2337aa4bc53b353339fccea1b1"
+    },
+    {
+      "file": "index.html",
+      "beforeSha256": "b53cf280c471724f2db924466076c0e725b150dc95a452c70cd9355bcdfc1e9b",
+      "afterSha256": "ba51d1b7f310f7bae054eadd503dcec7ff6f8cd719edf9c1ea30f33d4a95388c"
+    },
+    {
+      "file": "package.json",
+      "beforeSha256": "72cb22a8732f76043a6d35bec84d93b8972a31558ebf00618f93164a078ee3a6",
+      "afterSha256": "74284306680337fba555f5e881ed6d403b71469620a2969713fa83cdcb774be8"
+    },
+    {
+      "file": "scripts/build-homepage.mjs",
+      "beforeSha256": "b761706c79f8522f8aa53d1008eaa0a55b979e9145fec21140f0eae24d380f5c",
+      "afterSha256": "6567ddef66a8313eba6639e89103503e26b27bbfb65564ba0543ea3172f9f2cd"
+    },
+    {
+      "file": "scripts/build-projects.mjs",
+      "beforeSha256": "c059b2eb34aad9b691ca91ec4226d01d1d4f4c1083dda3cb5d0a7d6b982f4e25",
+      "afterSha256": "9428ca7316f390e39a363b73c56525234e4e5bb223f7c73ce295171e346bc851"
+    },
+    {
+      "file": "scripts/test-client-experiences.mjs",
+      "beforeSha256": "46d732f75ed25914f7df95500a2288d9f993f05e9d663ab35bcbd4b997da26b2",
+      "afterSha256": "fc6a23ac97707a8ecf106f5ac2c7544ed1a26fb0759b985cc2098026cdc9015a"
+    },
+    {
+      "file": "sitemap.xml",
+      "beforeSha256": "b8589e38ba067fc849447b9c32f25f6174914cea8df63c8b6baa168fa9ccbd13",
+      "afterSha256": "44ea348f0d51c28c40340f9fbfd1cc8586d36bd86373e3bf46c75d1ff72ab886"
+    },
+    {
+      "file": "src/homepage-services.json",
+      "beforeSha256": "1de75e09875eb3c749bee0d11cadb879b16a982a6640ea939ea60ccfefdaae48",
+      "afterSha256": "6d4bc92c82d2dd091ca13328c8e43d56da7730f7639fde69a4e4c365e9c9f626"
+    },
+    {
+      "file": "src/seo-pages.json",
+      "beforeSha256": "952bf0577db3d8ae332c6b4a14b3ec80e3863d050c27468a1bdb9e4170919bfc",
+      "afterSha256": "3f85d8592955c118fe7d4b650bc0bd47dea61f7a12c55fd41c301e50cac3b02b"
+    },
+    {
+      "file": "src/seo-state.json",
+      "beforeSha256": "0743c3cd51cc01ffb33b5e76f06c3bb8b46b59b0b37da135269278ddc7982b10",
+      "afterSha256": "c2abc7f29d1c8bbe6ad0820cd685034ec7317761177fee8003594fccb01421df"
+    }
+  ],
+  "addedLocal": [
+    {
+      "file": "FCG_PREMIUM_HOMEPAGE_2_IMPLEMENTATION_REPORT.md",
+      "sha256": "656b7bcfe6a981c6dd36f5a81b06edf0e6bc3e1f85c24d0a7bc8595e73fce6c7"
+    },
+    {
+      "file": "assets/homepage2.css",
+      "sha256": "946bbb956a5a79941c095ddc2b155f59e888a07df2fc5a04c448caf7bc658adc"
+    },
+    {
+      "file": "assets/performance/styles-2acad2716ec48c41.css",
+      "sha256": "2acad2716ec48c41f4fc5d5e13380edc36ee2adcd6d12f4ccc448990f509c521"
+    },
+    {
+      "file": "assets/performance/styles-b7358947fcf84bd5.css",
+      "sha256": "b7358947fcf84bd5dadda68ff340c21d09cf748faebce4b73b4488371b058e7e"
+    },
+    {
+      "file": "docs/homepage2-release-2026-10-22.md",
+      "sha256": "4c90422416bdf9214c4c6a129013ab77bc74128675c29baa6f416dcfb65584a3"
+    },
+    {
+      "file": "scripts/build.mjs",
+      "sha256": "2ae7a6366188242dbd924f57e8f8b8c8323273c6c008a983619b5fee7a16bf3a"
+    },
+    {
+      "file": "scripts/homepage2.mjs",
+      "sha256": "b8da7359e5a6a92a7ba81ec679e3a700f37441be63ebfb8fde78b0ee4989bc45"
+    },
+    {
+      "file": "scripts/package-homepage2.py",
+      "sha256": "fa69febf0ea219f133328b59d09e765e21c6c10d4dc6ce27a6aa0a60ed4ed9bb"
+    },
+    {
+      "file": "scripts/test-homepage2-package.mjs",
+      "sha256": "e158cf5f1cc71850229dd60036533552a0349fca417bee69fa4b9702c4b8f411"
+    },
+    {
+      "file": "scripts/test-homepage2.mjs",
+      "sha256": "304a25bff397fb96ae914536b030cd73562f7e9644c774779c2a6953086df1c7"
+    },
+    {
+      "file": "src/homepage2-project-availability.json",
+      "sha256": "44971d396db06f0b953eacf6a014f84a1b964217700297298e5905a0c62ffb88"
+    },
+    {
+      "file": "docs/homepage2-changed-files-2026-10-22.json",
+      "sha256": null,
+      "note": "Self-reference omitted"
+    }
+  ],
+  "removed": [],
+  "publicUpdate": {
+    "releaseStatus": "HOLD; review, explicit approval, fresh host backup and applicable existing gates required; not deployed",
+    "base": {
+      "file": "fcg-managed-services-candidate-2026-10-20-v3.zip",
+      "sha256": "44d3861ea6186e22adc0777ea728ce732e563a0d5522d97b2514f13f0d6f5335"
+    },
+    "zip": "fcg-premium-homepage-2-update-2026-10-22-v1.zip",
+    "bytes": 123279,
+    "sha256": "ae59488e7e56f08b8a1a5c0d8500b0d4e90b1c234b65f80bc2bd98fdd6f784e6",
+    "files": [
+      {
+        "file": "assets/homepage-bundle.css",
+        "bytes": 162622,
+        "sha256": "41992b53f71dbf440925cc0a3d08658b5032fc09d4233e93439867664759238b"
+      },
+      {
+        "file": "assets/homepage-bundle.optimized.css",
+        "bytes": 105776,
+        "sha256": "2b68400f4e25a358b0751a5937478a50813f1e2337aa4bc53b353339fccea1b1"
+      },
+      {
+        "file": "assets/homepage2.css",
+        "bytes": 26778,
+        "sha256": "946bbb956a5a79941c095ddc2b155f59e888a07df2fc5a04c448caf7bc658adc"
+      },
+      {
+        "file": "assets/performance/styles-b7358947fcf84bd5.css",
+        "bytes": 134151,
+        "sha256": "b7358947fcf84bd5dadda68ff340c21d09cf748faebce4b73b4488371b058e7e"
+      },
+      {
+        "file": "index.html",
+        "bytes": 205019,
+        "sha256": "ba51d1b7f310f7bae054eadd503dcec7ff6f8cd719edf9c1ea30f33d4a95388c"
+      },
+      {
+        "file": "sitemap.xml",
+        "bytes": 5459,
+        "sha256": "44ea348f0d51c28c40340f9fbfd1cc8586d36bd86373e3bf46c75d1ff72ab886"
+      }
+    ],
+    "deletions": [],
+    "protectedPathsExcluded": true,
+    "privateLeakScan": "PASS",
+    "catalogueUnchanged": true
+  },
+  "base": {
+    "file": "fcg-managed-services-candidate-2026-10-20-v3.zip",
+    "sha256": "44d3861ea6186e22adc0777ea728ce732e563a0d5522d97b2514f13f0d6f5335"
+  },
+  "rollbackSnapshot": {
+    "files": 1107,
+    "bytes": 92079839,
+    "sha256": "2d0bd0b5e58ace988927f81aded829ed68899c0260499afeb629d987a5ed41f7",
+    "crc": "PASS",
+    "git": "No .git directory; content-hash baseline used",
+    "type": "Local source snapshot, dependencies excluded; not a hosting backup"
+  }
+}

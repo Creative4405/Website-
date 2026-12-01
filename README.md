@@ -49,6 +49,14 @@ Website: https://futurecreativegroup.co.za/
 
 ## Repository Notes
 
+### Local preview and checks
+
+Open the repository folder (the folder containing `index.html` and `package.json`) directly in VS Code and start Live Server. Visit `http://127.0.0.1:5500/`.
+
+The site uses root-relative asset and page URLs. Serving a parent folder and opening `/future-creative-group/index.html` will cause missing images and broken links. If working from a parent workspace, set `liveServer.settings.root` to `/future-creative-group` in that workspace's `.vscode/settings.json`, then restart Live Server.
+
+Install development dependencies with `npm ci` and run `npm run check` for the homepage, portfolio, SEO, and estimator checks. Use `npm.cmd` on Windows if PowerShell blocks the npm script wrapper. Live Server previews static pages; PHP-backed forms and portal features require a PHP-enabled development server.
+
 - The `main` branch is the primary production code branch.
 - Keep credentials, API keys, private configuration and other secrets out of source control.
 - Use descriptive commits and review significant production changes before deployment.

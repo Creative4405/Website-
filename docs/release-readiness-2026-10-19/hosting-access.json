@@ -1,0 +1,46 @@
+{
+  "checkedAt": "2026-10-18T22:51:42.726726+00:00",
+  "originProbe": "TLS certificate handshake only; no direct-origin HTTP request or Cloudflare changes",
+  "originCertificate": {
+    "status": "PASS",
+    "hostnameValidated": "www.futurecreativegroup.co.za",
+    "notBefore": "Sep 14 14:44:44 2026 GMT",
+    "notAfter": "Dec 13 14:44:43 2026 GMT",
+    "issuer": [
+      [
+        [
+          "countryName",
+          "US"
+        ]
+      ],
+      [
+        [
+          "organizationName",
+          "Let's Encrypt"
+        ]
+      ],
+      [
+        [
+          "commonName",
+          "YE2"
+        ]
+      ]
+    ],
+    "tls": "TLSv1.3"
+  },
+  "webwayProductAccess": {
+    "status": "BLOCKED",
+    "finalUrl": "https://portal.webway.host/login",
+    "loginRequired": true
+  },
+  "nativeBrowserInspection": {
+    "status": "PARTIAL PASS",
+    "authenticatedDashboardInspected": true,
+    "account": "futurec2",
+    "initialUserInputGuards": "Resolved after manual selection and screenshot-backed navigation",
+    "cronListRead": "No items to show; zero jobs configured",
+    "phpSettingsOpened": true,
+    "effectivePhpSelectorInspection": "BLOCKED by automatic URL-confidence policy check; computer use ended",
+    "productionBackupVerified": false
+  }
+}

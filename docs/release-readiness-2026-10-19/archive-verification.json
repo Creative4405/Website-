@@ -1,0 +1,42 @@
+{
+  "checkedAt": "2026-10-18T22:35:15.156210+00:00",
+  "preparedRelease": {
+    "sha256": "c65cdc3c90f511ab1b445507b0902fa8423ef04f0c6639f1e9b56b98d5949461",
+    "expectedSha256": "c65cdc3c90f511ab1b445507b0902fa8423ef04f0c6639f1e9b56b98d5949461",
+    "bytes": 3082173,
+    "files": 222,
+    "crcValid": true,
+    "manifestMatches": true,
+    "workspaceMatches": true,
+    "protectedPathsExcluded": true,
+    "hiddenRulesPresent": true
+  },
+  "localRollback": {
+    "sha256": "db0aed1b43f16c4f77eceb568b4550e329ce20e8f32d8b95452da84dddfb8882",
+    "bytes": 55699510,
+    "files": 409,
+    "crcValid": true,
+    "hashManifestType": "dict",
+    "scope": "Local development snapshot. Not a production hosting backup.",
+    "archiveHashManifestComparison": {
+      "filesCompared": 409,
+      "matching": 409,
+      "mismatches": 0
+    },
+    "hashManifestEntries": 440,
+    "intentionallyExcludedHistoricalBackupCopies": 31,
+    "exclusionTypes": [
+      ".bak",
+      ".backup-*"
+    ],
+    "rollbackStatus": "PASS for archived local public/source scope; not a hosting restore backup"
+  },
+  "newPreReadinessSnapshot": {
+    "file": "C:\\Users\\admin\\.codex\\tmp\\fcg-release-20261019\\pre-readiness.zip",
+    "sha256": "d73fe546527e22cdaed8d1d7ef88e533415618fa9738268a108d7aca7dd89898",
+    "crcValid": true,
+    "files": 551,
+    "bytes": 57261066
+  },
+  "productionBackup": "BLOCKED: current hosting snapshot and restore access not yet available"
+}

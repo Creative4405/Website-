@@ -1,0 +1,10 @@
+Options -Indexes
+AddType text/javascript .mjs
+<FilesMatch "^(server|quotation-server|booking-server|estimator-server|support-server|order-server|order-cleanup|support-cleanup|review-server|review-cleanup|config.*)\.php$">
+  Require all denied
+</FilesMatch>
+<IfModule mod_headers.c>
+  <FilesMatch "\.json$">
+    Header set Cache-Control "no-cache, must-revalidate"
+  </FilesMatch>
+</IfModule>

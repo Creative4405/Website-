@@ -1,0 +1,68 @@
+[
+  {
+    "tag": "NAV",
+    "cls": "",
+    "id": "nav",
+    "x": 0,
+    "width": 390,
+    "display": "flex",
+    "minWidth": "0px",
+    "marginLeft": "0px",
+    "transform": "none"
+  },
+  {
+    "tag": "A",
+    "cls": "nav-logo",
+    "id": "",
+    "x": 19.5,
+    "width": 112,
+    "display": "block",
+    "minWidth": "auto",
+    "marginLeft": "0px",
+    "transform": "none"
+  },
+  {
+    "tag": "UL",
+    "cls": "nav-links",
+    "id": "",
+    "x": 0,
+    "width": 0,
+    "display": "none",
+    "minWidth": "0px",
+    "marginLeft": "0px",
+    "transform": "none"
+  },
+  {
+    "tag": "DIV",
+    "cls": "nav-right",
+    "id": "",
+    "x": 318.5,
+    "width": 40,
+    "display": "flex",
+    "minWidth": "auto",
+    "marginLeft": "175.812px",
+    "transform": "none"
+  },
+  {
+    "tag": "BUTTON",
+    "cls": "",
+    "id": "theme-toggle",
+    "x": 592.5,
+    "width": 40,
+    "display": "flex",
+    "minWidth": "auto",
+    "marginLeft": "0px",
+    "transform": "none"
+  },
+  {
+    "tag": "BUTTON",
+    "cls": "hbg",
+    "id": "hbg",
+    "x": 324,
+    "width": 42,
+    "display": "flex",
+    "minWidth": "0px",
+    "marginLeft": "0px",
+    "transform": "none"
+  }
+]

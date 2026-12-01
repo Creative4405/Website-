@@ -1,0 +1,10 @@
+{
+  "checkedAt": "2026-10-19T00:50:13.992246+00:00",
+  "uploadHttp": 200,
+  "reviewHttp": 200,
+  "attachmentInReview": true,
+  "smtpSubmissionAttempted": false,
+  "newPrimaryDelivery": "NOT TESTED after deployment; respected five-send-per-hour limit. Earlier actual primary and attachment were owner-confirmed.",
+  "removalHttp": 200,
+  "removed": true
+}

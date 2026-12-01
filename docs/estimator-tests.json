@@ -1,0 +1,405 @@
+{
+  "date": "2026-10-17",
+  "calculationCases": 27,
+  "invalidCalculationCases": 13,
+  "phpBrowserParity": true,
+  "estimatorBrowser": {
+    "layouts": [
+      {
+        "kind": "website",
+        "width": 320,
+        "step": 0
+      },
+      {
+        "kind": "website",
+        "width": 320,
+        "step": 1
+      },
+      {
+        "kind": "website",
+        "width": 320,
+        "step": 2
+      },
+      {
+        "kind": "website",
+        "width": 320,
+        "step": 3
+      },
+      {
+        "kind": "website",
+        "width": 320,
+        "step": 4
+      },
+      {
+        "kind": "website",
+        "width": 320,
+        "step": 5
+      },
+      {
+        "kind": "website",
+        "width": 390,
+        "step": 0
+      },
+      {
+        "kind": "website",
+        "width": 390,
+        "step": 1
+      },
+      {
+        "kind": "website",
+        "width": 390,
+        "step": 2
+      },
+      {
+        "kind": "website",
+        "width": 390,
+        "step": 3
+      },
+      {
+        "kind": "website",
+        "width": 390,
+        "step": 4
+      },
+      {
+        "kind": "website",
+        "width": 390,
+        "step": 5
+      },
+      {
+        "kind": "website",
+        "width": 768,
+        "step": 0
+      },
+      {
+        "kind": "website",
+        "width": 768,
+        "step": 1
+      },
+      {
+        "kind": "website",
+        "width": 768,
+        "step": 2
+      },
+      {
+        "kind": "website",
+        "width": 768,
+        "step": 3
+      },
+      {
+        "kind": "website",
+        "width": 768,
+        "step": 4
+      },
+      {
+        "kind": "website",
+        "width": 768,
+        "step": 5
+      },
+      {
+        "kind": "website",
+        "width": 1440,
+        "step": 0
+      },
+      {
+        "kind": "website",
+        "width": 1440,
+        "step": 1
+      },
+      {
+        "kind": "website",
+        "width": 1440,
+        "step": 2
+      },
+      {
+        "kind": "website",
+        "width": 1440,
+        "step": 3
+      },
+      {
+        "kind": "website",
+        "width": 1440,
+        "step": 4
+      },
+      {
+        "kind": "website",
+        "width": 1440,
+        "step": 5
+      },
+      {
+        "kind": "website",
+        "width": 1920,
+        "step": 0
+      },
+      {
+        "kind": "website",
+        "width": 1920,
+        "step": 1
+      },
+      {
+        "kind": "website",
+        "width": 1920,
+        "step": 2
+      },
+      {
+        "kind": "website",
+        "width": 1920,
+        "step": 3
+      },
+      {
+        "kind": "website",
+        "width": 1920,
+        "step": 4
+      },
+      {
+        "kind": "website",
+        "width": 1920,
+        "step": 5
+      },
+      {
+        "kind": "cctv",
+        "width": 320,
+        "step": 0
+      },
+      {
+        "kind": "cctv",
+        "width": 320,
+        "step": 1
+      },
+      {
+        "kind": "cctv",
+        "width": 320,
+        "step": 2
+      },
+      {
+        "kind": "cctv",
+        "width": 320,
+        "step": 3
+      },
+      {
+        "kind": "cctv",
+        "width": 320,
+        "step": 4
+      },
+      {
+        "kind": "cctv",
+        "width": 320,
+        "step": 5
+      },
+      {
+        "kind": "cctv",
+        "width": 320,
+        "step": 6
+      },
+      {
+        "kind": "cctv",
+        "width": 320,
+        "step": 7
+      },
+      {
+        "kind": "cctv",
+        "width": 390,
+        "step": 0
+      },
+      {
+        "kind": "cctv",
+        "width": 390,
+        "step": 1
+      },
+      {
+        "kind": "cctv",
+        "width": 390,
+        "step": 2
+      },
+      {
+        "kind": "cctv",
+        "width": 390,
+        "step": 3
+      },
+      {
+        "kind": "cctv",
+        "width": 390,
+        "step": 4
+      },
+      {
+        "kind": "cctv",
+        "width": 390,
+        "step": 5
+      },
+      {
+        "kind": "cctv",
+        "width": 390,
+        "step": 6
+      },
+      {
+        "kind": "cctv",
+        "width": 390,
+        "step": 7
+      },
+      {
+        "kind": "cctv",
+        "width": 768,
+        "step": 0
+      },
+      {
+        "kind": "cctv",
+        "width": 768,
+        "step": 1
+      },
+      {
+        "kind": "cctv",
+        "width": 768,
+        "step": 2
+      },
+      {
+        "kind": "cctv",
+        "width": 768,
+        "step": 3
+      },
+      {
+        "kind": "cctv",
+        "width": 768,
+        "step": 4
+      },
+      {
+        "kind": "cctv",
+        "width": 768,
+        "step": 5
+      },
+      {
+        "kind": "cctv",
+        "width": 768,
+        "step": 6
+      },
+      {
+        "kind": "cctv",
+        "width": 768,
+        "step": 7
+      },
+      {
+        "kind": "cctv",
+        "width": 1440,
+        "step": 0
+      },
+      {
+        "kind": "cctv",
+        "width": 1440,
+        "step": 1
+      },
+      {
+        "kind": "cctv",
+        "width": 1440,
+        "step": 2
+      },
+      {
+        "kind": "cctv",
+        "width": 1440,
+        "step": 3
+      },
+      {
+        "kind": "cctv",
+        "width": 1440,
+        "step": 4
+      },
+      {
+        "kind": "cctv",
+        "width": 1440,
+        "step": 5
+      },
+      {
+        "kind": "cctv",
+        "width": 1440,
+        "step": 6
+      },
+      {
+        "kind": "cctv",
+        "width": 1440,
+        "step": 7
+      },
+      {
+        "kind": "cctv",
+        "width": 1920,
+        "step": 0
+      },
+      {
+        "kind": "cctv",
+        "width": 1920,
+        "step": 1
+      },
+      {
+        "kind": "cctv",
+        "width": 1920,
+        "step": 2
+      },
+      {
+        "kind": "cctv",
+        "width": 1920,
+        "step": 3
+      },
+      {
+        "kind": "cctv",
+        "width": 1920,
+        "step": 4
+      },
+      {
+        "kind": "cctv",
+        "width": 1920,
+        "step": 5
+      },
+      {
+        "kind": "cctv",
+        "width": 1920,
+        "step": 6
+      },
+      {
+        "kind": "cctv",
+        "width": 1920,
+        "step": 7
+      }
+    ],
+    "accessibility": [
+      "website-first-false",
+      "website-result-false",
+      "website-first-true",
+      "website-result-true",
+      "cctv-first-false",
+      "cctv-result-false",
+      "cctv-first-true",
+      "cctv-result-true",
+      "quotation-estimate",
+      "quotation-estimate-review"
+    ],
+    "errors": [],
+    "smtpFixtureMessages": 3,
+    "homepageEstimatorRequests": 0,
+    "editedContactsPreserved": true,
+    "websiteQuote": true,
+    "cctvQuote": true,
+    "siteAssessmentBooking": true,
+    "assistantLinks": true
+  },
+  "estimatorAPI": {
+    "checks": [
+      "Shared schema, multiple services, cleaning-company conversation extraction, missing-only questions, safe field allowlist and disabled uploads",
+      "Server recalculation, malformed/price/answer tamper rejection, source attribution, changed-price review invalidation, status after price change, duplicate prevention across price revisions, two branded estimate emails, linked assessment booking, safe retry, uncertain SMTP suppression, no PII in dedupe storage"
+    ],
+    "smtpFixtureMessages": 5,
+    "liveSMTPAttempted": false,
+    "inboxReceiptVerified": false
+  },
+  "regression": {
+    "buildAndStaticChecks": "passed",
+    "quotation": "passed - API, SMTP fixture, browser and accessibility",
+    "booking": "passed - API, SMTP fixture, browser and accessibility",
+    "homepageLayouts": 65,
+    "homepageAccessibilityScans": 4,
+    "performanceLazyLoading": "passed - Android/iPhone emulation and preserved draft/failure recovery",
+    "publicPageWidthChecks": 92,
+    "publicPageErrors": [],
+    "publicConsoleErrors": [],
+    "failedLocalRequests": [],
+    "externalApolloLocalhostWarnings": 2
+  },
+  "liveDeploymentPerformed": false,
+  "liveSMTPSentByEstimatorTests": false,
+  "inboxReceiptVerified": false
+}

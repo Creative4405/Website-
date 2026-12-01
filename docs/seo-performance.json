@@ -1,0 +1,70 @@
+{
+  "conditions": "Lighthouse 13.5.0, headless Edge, local PHP server, default simulated mobile throttling; isolated final runs; single-sample comparisons with CPU warnings recorded. Not production field Core Web Vitals or INP.",
+  "pages": {
+    "home": {
+      "before": {
+        "performanceScore": 74,
+        "lcpMs": 4214,
+        "cls": 0,
+        "tbtMs": 274,
+        "fcpMs": 2414,
+        "lighthouseVersion": "13.5.0",
+        "fetchTime": "2026-10-16T21:07:04.201Z",
+        "formFactor": "mobile",
+        "throttlingMethod": "simulate",
+        "warnings": [
+          "The tested device appears to have a slower CPU than  Lighthouse expects. This can negatively affect your performance score. Learn more about [calibrating an appropriate CPU slowdown multiplier](https://github.com/GoogleChrome/lighthouse/blob/main/docs/throttling.md#cpu-throttling)."
+        ]
+      },
+      "after": {
+        "performanceScore": 74,
+        "lcpMs": 3540,
+        "cls": 0,
+        "tbtMs": 555,
+        "fcpMs": 2191,
+        "lighthouseVersion": "13.5.0",
+        "fetchTime": "2026-10-16T21:34:40.548Z",
+        "formFactor": "mobile",
+        "throttlingMethod": "simulate",
+        "warnings": []
+      }
+    },
+    "projects": {
+      "before": {
+        "performanceScore": 85,
+        "lcpMs": 3309,
+        "cls": 0.003796788203785093,
+        "tbtMs": 216,
+        "fcpMs": 2532,
+        "lighthouseVersion": "13.5.0",
+        "fetchTime": "2026-10-16T21:09:28.664Z",
+        "formFactor": "mobile",
+        "throttlingMethod": "simulate",
+        "warnings": []
+      },
+      "after": {
+        "performanceScore": 88,
+        "lcpMs": 3386,
+        "cls": 0.003796788203785093,
+        "tbtMs": 0,
+        "fcpMs": 2486,
+        "lighthouseVersion": "13.5.0",
+        "fetchTime": "2026-10-16T21:37:39.659Z",
+        "formFactor": "mobile",
+        "throttlingMethod": "simulate",
+        "warnings": []
+      }
+    }
+  },
+  "assets": {
+    "homepageCssBeforeBytes": 150074,
+    "homepageCssAfterBytes": 104931,
+    "phoneImages": {
+      "originalPhoneBytes": 18292880,
+      "optimizedPhoneBytes": 1109624
+    },
+    "originalPhoneImagesPreserved": true,
+    "projectShowcaseImagesModified": false
+  },
+  "interpretation": "Homepage LCP improved in the recorded sample and CLS stayed zero; its TBT did not improve and needs further startup/production profiling. Total scores and projects timings are variable lab measurements, not proof of a field Core Web Vitals improvement. Aggressive selector compaction was not retained; final homepage CSS preserves original selector/declaration serialization."
+}

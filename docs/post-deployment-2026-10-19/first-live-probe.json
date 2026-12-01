@@ -1,0 +1,103 @@
+{
+  "checkedAt": "2026-10-19T00:41:06.563532+00:00",
+  "requests": [
+    {
+      "path": "/",
+      "http": 200,
+      "bytes": 157308,
+      "sha256": "3766f77248668826feb5431f1b2cc8eadc49ba54ec764e0574728b70a245c4a3",
+      "headers": {
+        "Content-Type": "text/html",
+        "Server": "cloudflare",
+        "cf-cache-status": "DYNAMIC"
+      },
+      "orderingRuntime": true,
+      "orderLink": true
+    },
+    {
+      "path": "/order-online/",
+      "http": 200,
+      "bytes": 26166,
+      "sha256": "681c836c7141a5c5f31237db624fd79f989d93baf1945bd78b00b910bbe07fe5",
+      "headers": {
+        "Content-Type": "text/html",
+        "Server": "cloudflare",
+        "cf-cache-status": "DYNAMIC"
+      }
+    },
+    {
+      "path": "/chatbot/order-catalogue.json",
+      "http": 200,
+      "bytes": 58200,
+      "sha256": "5699e40a9aa4ab71f51c802d6771863550b443e053dc63f8cdc66b8df09ae4f3",
+      "headers": {
+        "Content-Type": "application/json",
+        "Server": "cloudflare",
+        "cf-cache-status": "DYNAMIC"
+      }
+    },
+    {
+      "path": "/chatbot/api.php",
+      "http": 200,
+      "bytes": 278,
+      "sha256": "26e2f7595ccbcc8fe4c25e95d358270e825e60ceedae8bd9ffd4bca63321d0a9",
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Cache-Control": "no-store, no-cache, must-revalidate",
+        "Server": "cloudflare",
+        "cf-cache-status": "DYNAMIC"
+      },
+      "safeApiSettings": {
+        "today": "2026-10-19",
+        "timezone": "Africa/Johannesburg",
+        "supportUploads": {
+          "maxFileBytes": 2097152,
+          "maxTotalBytes": 6291456,
+          "maxFiles": 3,
+          "retentionMinutes": 30,
+          "imagesAvailable": true,
+          "uploadsAvailable": true
+        }
+      },
+      "cookieFlags": {
+        "Secure": true,
+        "HttpOnly": true,
+        "SameSite=Strict": true
+      }
+    },
+    {
+      "path": "/assets/order-online.mjs",
+      "http": 200,
+      "bytes": 23316,
+      "sha256": "d32e24430fc8375f846e70700ca79d9d7463532f5f5ce7ff95f37e145983305e",
+      "headers": {
+        "Content-Type": "text/javascript",
+        "Server": "cloudflare",
+        "cf-cache-status": "DYNAMIC"
+      }
+    },
+    {
+      "path": "/chatbot/order-server.php",
+      "http": 403,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "headers": {
+        "Content-Type": "text/html; charset=UTF-8",
+        "Cache-Control": "no-store",
+        "Server": "cloudflare",
+        "cf-cache-status": "DYNAMIC"
+      }
+    },
+    {
+      "path": "/chatbot/order-cleanup.php",
+      "http": 403,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "headers": {
+        "Content-Type": "text/html; charset=UTF-8",
+        "Server": "cloudflare",
+        "cf-cache-status": "DYNAMIC"
+      }
+    }
+  ]
+}

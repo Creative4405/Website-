@@ -1,0 +1,425 @@
+{
+  "modified": [
+    {
+      "file": "index.html",
+      "before": "151b382b13ba4e3cab772c880a9d0e0384bff54be9e215a2528b61844390731c",
+      "after": "6e2fc368cfdea3eb6946a3d57350cd51c39388275d55a7359c57fc1872512faf"
+    },
+    {
+      "file": "package.json",
+      "before": "7eb84fb8de61389e20d779fc3702ec0001ae1dc3da9dc0d6bb2b746b08ad4860",
+      "after": "1065549b366e08d062015bb8b9b0087ac37af3f64449cf1f68edce174f2f8709"
+    },
+    {
+      "file": "packages.html",
+      "before": "fecce63515b08fec023191ac2d7474a18cd4ac7ff61eaf3a450823cee98f8dcc",
+      "after": "3da8b44fedf1f9ae2fb3f40801a2bff20a6971c8e0f857fd2d97fb72bf4791c5"
+    },
+    {
+      "file": "sitemap.xml",
+      "before": "02d0f5aaea67092a28c5af2da75d06c6a4ebf30a56a7ee5b7c0afb227e8de906",
+      "after": "2b2a810b4c7727bf7cd348ad780ab669d7102e729ec0f1a27992874ee1e2bbb6"
+    },
+    {
+      "file": "voip-signup.html",
+      "before": "59950cf114149e05bb0aa9cb7bc8146b02de6f61a00b848c7bae53e3b81d6555",
+      "after": "09094dbb5f2100901577a91d1e81783701a8b17ffce4fa05aa662588f11f85a2"
+    },
+    {
+      "file": "about/index.html",
+      "before": "654dc9300a7c34a07f4f5de6a89feb36b61818fde60f2e668b03931d60d2e731",
+      "after": "132b26373f90c94c54c9126fd20df91a0d38ecb55612bba86a853b7d4c17564a"
+    },
+    {
+      "file": "assets/booking-form.mjs",
+      "before": "8d2b28320bd881fd2fce095945a266cee975736de1d441e0af1c04cb3ac993c8",
+      "after": "b7dae07c22727850d25d376db605979cb6994f224a0839f06f0e3b034b5a114e"
+    },
+    {
+      "file": "assets/enquiry.js",
+      "before": "4b752b3182a83b04cb6f2345710b1d48a5609ec4229a340603d0330a2d53326a",
+      "after": "88cf066c33dfffd42cbc4806cd1d82314ce1f0ed60d9c248acdfe2f450bd3a59"
+    },
+    {
+      "file": "assets/estimator-handover.mjs",
+      "before": "733160cf6c85d9107892d4a058c3fb5cb453bd55bdfaee05f14492b84784852e",
+      "after": "8ceaba43f4bce9299e0aeef5720518e0bb5179ab6025be87d51bbcaeedb3897d"
+    },
+    {
+      "file": "assets/portfolio.js",
+      "before": "b6c9650aa565d402262beb43ae9e7494ca0e471740d7f01e995cec6370283ab5",
+      "after": "303a45c94d965ccdd9a80aef43508258aa8bbcd2a784f996b4345d3ab1c08e9d"
+    },
+    {
+      "file": "assets/price-estimator.mjs",
+      "before": "139bae2458a7b8f64eab4de1c7a31402d8ed182400c10c24fbf48afdceb51849",
+      "after": "670e2d540a5b003fbc92af9e411289107aaaafb104fe6e2597f97f3221c394b5"
+    },
+    {
+      "file": "assets/quotation-form.mjs",
+      "before": "47411852e89d645c8e864659e65a10eea03fca38408eac1e3cccf971efc26776",
+      "after": "03497e48b8bedc7f227153e521c50076b027377c626167179789034c121023a2"
+    },
+    {
+      "file": "assets/remote-support.mjs",
+      "before": "a7915d8638c930de5b9057f64320341d669224673ca1da004075a2a3ec05b3b2",
+      "after": "7a01bd3b4469a8d9a93c939454e56f7780192a6e168a803c4e342bd4b93b73d2"
+    },
+    {
+      "file": "assets/site-polish.js",
+      "before": "a26e2cd6985d45b154f06334c5261a227d39d99bf24b10aa12afdc642d22fd97",
+      "after": "dd0a4a23de21253e0907c3137410ca67fd0d6c889b00d66c0e95ed77421b5706"
+    },
+    {
+      "file": "book-consultation/index.html",
+      "before": "550fffeebac20d5eaf9fe385783280436bac0cc9b57b3055ac8849ff5903ef92",
+      "after": "9e5bfc7385bff6735829c6f006136f5ad055678b2ed71d797cd5d0c48457969a"
+    },
+    {
+      "file": "chatbot/booking.mjs",
+      "before": "9869b09a391c889ce2a24412e636505af00a67838b56ff34624f35ed64fb4db6",
+      "after": "9dc2eda5dab624a6d67050f9c72f6e4cf7927e748c30fc270c283614e1da1409"
+    },
+    {
+      "file": "chatbot/loader.js",
+      "before": "c160b070eadbe4ee53f61426d8152a1e616d4074264ec3bd535feda788934c03",
+      "after": "488ddb9ad234ae04064c6e6045cc9661386999641705a544a2ca4f053411a994"
+    },
+    {
+      "file": "chatbot/quotation.mjs",
+      "before": "b2bd542788c2dfa1f4447b18775a6494a93596f13df7636e320e9e65fd985794",
+      "after": "250ddf52c6eba5945ee02ce4eef415e9162442e488062be4ae2d6f8af9bc1a56"
+    },
+    {
+      "file": "chatbot/widget.mjs",
+      "before": "e948b19704cc9e22c63503831dd8547a3f02347263d68ded3de1e094c2742f4e",
+      "after": "84fa9380f28b45cc9c89ab0acf79a92833cd570715c6abbe2545370dba6652db"
+    },
+    {
+      "file": "contact/index.html",
+      "before": "11260850c066b8c5ffc3c11ae809c865f4cd217fdf226723d1800983bfb1865b",
+      "after": "d888f099ece08f063825e5f734cb6d193013d2cc9931ec92b51b355301c3e2ac"
+    },
+    {
+      "file": "cookie-policy/index.html",
+      "before": "21aa7a3521f545243d0b5291dbf51ca8d33f3fabac1a877b51896e7c2e9d113e",
+      "after": "79a35effc4ac8ba2bd8e034c47b3896cc3db261457590b8d9d50519b36ba0ec2"
+    },
+    {
+      "file": "faq/index.html",
+      "before": "8ac0d06fe001681d01ee67b67017acc2c48ba543a154b9b32fe828b940753ae2",
+      "after": "18a3e6c02f391c2ba603c2073f12b362bb5de8dfa6e6431331d5c9be86d863de"
+    },
+    {
+      "file": "packages/access-control-intercom.html",
+      "before": "8847020cd4ff26a421d49345ac28ee5ff35266d3db39260b88d426472487eb2c",
+      "after": "4d4961cd89e78e104fa376a663c9ff115a8554f01e6f1ae2ff8d938f8eca8e06"
+    },
+    {
+      "file": "packages/cctv-packages.html",
+      "before": "a8d88995c07e79e4d0ad7fc85dbc34457cb4413c5eb16e31931e02756c59068c",
+      "after": "5b8e4f1a8f62fc971ee20a3174767a97c57014b22ba46a08d8bd89f8b863b6bb"
+    },
+    {
+      "file": "packages/digital-marketing.html",
+      "before": "b585fc42862131f40368ca7748e7503c069ea67279e940a9a348130e6f9166b2",
+      "after": "527e15aa22b52c570d22dc4549d1aab0937bbc78bcbe17fe55794e7b6c229aa1"
+    },
+    {
+      "file": "packages/email-hosting.html",
+      "before": "e945d503d2eaee3c8df356cd2369d4e0ca665379811a09c634e7e58f8a4cb145",
+      "after": "68c61dd637483f8afaca3dce1d751176b322bbffa7348644822d4b8f98a33e2f"
+    },
+    {
+      "file": "packages/fanvil-voip-devices.html",
+      "before": "5b8995b8cab747d02c4eb5b49d1cc9e24b8b7c1dfe35c339ac17e65d0a88018f",
+      "after": "1e7abaec3266d12995c20dada7630e8befb0494d8924e27bea1d48954fbba80d"
+    },
+    {
+      "file": "packages/graphic-design.html",
+      "before": "0ccba70839c0d3901989e3d2e7545edec1c1e8322e1f01f04b40c9383a56c134",
+      "after": "ac7a1dd1825f1fd10edec24d0be7870a8177019dd0808325a43f61f00cb3eb52"
+    },
+    {
+      "file": "packages/it-support.html",
+      "before": "f51d4a4db73cd48addc083006d3e48689269e2533837fe4f058e70c64f10b1f1",
+      "after": "0a6016a1b1ab96128dc1af91b15e82f7a8f9f72a19980cc36ac74cf534d8e8ed"
+    },
+    {
+      "file": "packages/networking-wifi.html",
+      "before": "fecd0b739cd755a9723d137401f8cb868b755b693bc39dc41f1830eab41dcbbc",
+      "after": "ac191f6d1a053e7679707d573fff0b7a4b1a168b88eb02e2f5522564208e7f1b"
+    },
+    {
+      "file": "packages/voip-packages.html",
+      "before": "a873bc11a28e42683964a318fabacdcdee2a79e2f0afe8faa6ed062bbdbb353b",
+      "after": "ace4c6a764071dede1ebca1b6f17831f595c638ac9acb730a02cf76b86e5e88d"
+    },
+    {
+      "file": "packages/website-design.html",
+      "before": "5728d9f4c19e6c5b520f468105b6833882a260f5db3f79ee3e3ebf4e40222760",
+      "after": "7419a31288f2510401861cbcab1b2f377473ef4c5df5ddad86c3bea85eb7fc23"
+    },
+    {
+      "file": "packages/website-hosting.html",
+      "before": "e3d70d3c8721a5fd7f3eefe37aaa13075cd873fb164b9c9eed9d98666be26afd",
+      "after": "3c338079ac054aad56abeea179dbba08b39d2b37596206689e85557c729e8d6e"
+    },
+    {
+      "file": "packages/website-redesign.html",
+      "before": "716b362d82479576a16fac0edd036713a757b79b2cc47d91609ec297a7bf190b",
+      "after": "45764c69c52037bf69c55f4750d64128dfaee81a8c6603f88ae0e85f7a621b01"
+    },
+    {
+      "file": "paia/index.html",
+      "before": "92a6841be1d86ae251a86353b8bab2ec3c560bda1a4944f2f2367a4682889f93",
+      "after": "bdf432db527d4e00cc00757cdfef76e75d08ed30c2cbcef3b517b867f1372047"
+    },
+    {
+      "file": "phone-catalogue/index.html",
+      "before": "79b36bb8e39075de2608c6732c26a81187aacdf9981f858109b037b916c5a7f7",
+      "after": "a3e86309a5952cc793b9148ddd0169f6652df2843831b0f60f7eef06ea34c4f0"
+    },
+    {
+      "file": "portal-acceptable-use/index.html",
+      "before": "e4d4a45c455431fb7ac8785984d8d8d54c376fbe98d961a25bab0b12bff2d2ed",
+      "after": "5e5755ee7504330a2a3636295aa7e246b3e4364a977bdd90c48b6eb78d47da35"
+    },
+    {
+      "file": "price-estimator/index.html",
+      "before": "0b102ae1e53c2485b55829824e4bc96f20c88675efb963772ae962e9521fbf51",
+      "after": "18ce23b70a80224c91737a112451b8eb6888b1d8d9adc5d3986a4ad0a425989e"
+    },
+    {
+      "file": "pricing/index.html",
+      "before": "16c7ded7ab504456c316131093ad6e0867a317cb60056d94a22d7b657a51588e",
+      "after": "b3681808e9ec5fffc20d743f8a6d790d9171c1eb787c7238d1003714ba93990c"
+    },
+    {
+      "file": "privacy/index.html",
+      "before": "7764c0bb4bfad07f2550cb82985a4365479e917aaa89e566f630c651d89fdc3e",
+      "after": "6bf719ab86a912b020a3cc210b3444b834d8339789c09cfaf14a396193e7df1f"
+    },
+    {
+      "file": "projects/index.html",
+      "before": "96a18c8a592859c1899d8187f5f6b71f503775fbdb58874d502fe13369cb7479",
+      "after": "77431f787c3e7439ede435a64724465a4f48ddfb59563c9ded951a2eb6792e38"
+    },
+    {
+      "file": "remote-support/index.html",
+      "before": "acc6527aa5bedac5d7b2623286e0e995e20e1d49c1f7d6d7c0e1fd4fff774b6c",
+      "after": "e01b214087ab28e84baab6b87246802104946268d57fcf4d1401c2fe881dd74d"
+    },
+    {
+      "file": "scripts/audit-performance.mjs",
+      "before": "b1f9d8f3a5139df570b6b871a064c8841f597378fc24a5550599b087665eb725",
+      "after": "1d1880ea94535a94dabf3fb322ea26eeb0e315ecfbeb0c6e0c1d020321595dca"
+    },
+    {
+      "file": "scripts/build-estimator.mjs",
+      "before": "4b4ea370832e455903ce020667342d625c7cd482092f982ee38b830083e936b7",
+      "after": "c968b17c2ec4bf8fd1dc7752725c17ae3b547109f41c1457a1786320012df6e4"
+    },
+    {
+      "file": "scripts/build-homepage.mjs",
+      "before": "5d8b363cfd4e9e740315353740ad0180c40be70f053212fac257e1e5e3cf779e",
+      "after": "df20df1c1949fcbac06e3a48b58fd88238f8b98274da9a4b04c745523adafc82"
+    },
+    {
+      "file": "scripts/build-projects.mjs",
+      "before": "b1db14a18b0d45455feaa3049ca2b9f55772d64776e1a601f615d7c2fc8438b8",
+      "after": "3a504c9a41297f90032083a7b2bcaa1a67573e8d8dc665dd45e3b342b0d4cb8d"
+    },
+    {
+      "file": "scripts/build-support.mjs",
+      "before": "a7f8d7b9abe0ea95cad1ac46a23f0cddc6cdefdc1820d5f992d96a35a60a5548",
+      "after": "d0607c07e9874e72bb6f1552afebe2499d73d66ad81af44c273e10c271dde566"
+    },
+    {
+      "file": "scripts/check-portfolio.mjs",
+      "before": "6b9dff946a3135558d765df5c726178d5e0b616343101f55ccb2f848ff437607",
+      "after": "c23f714a02a66726b546519ee39531cb1870f28a7ad87a286d627ce467b7b929"
+    },
+    {
+      "file": "scripts/performance-assets.mjs",
+      "before": "9645acba5a1290fe39ae0f75b60d2aceb9206d7f1fd825b0eb632dd664485111",
+      "after": "40ac7cf125ca0cd3dceeafe0ee7b34600be6c483f4c8e2863d70feeff96a7f13"
+    },
+    {
+      "file": "scripts/test-chatbot.mjs",
+      "before": "983355d09deee33086c8086203b1c108a3271f674ed6b2d3cc45934817461a82",
+      "after": "18bb21fc565258450762056d1cdac9b8fdc29f3fed795b4b50536a93d504dcf4"
+    },
+    {
+      "file": "scripts/test-quotation.mjs",
+      "before": "c3da97b8f459c1ecfe967d74910e62ed52ed44d1d4e1e173d7281aac206c4eec",
+      "after": "94f1aeb1cbcbb042a34b3873004f9d0e4df63787dc4dfc996518e6b4f2908bbb"
+    },
+    {
+      "file": "scripts/test-support-api.mjs",
+      "before": "9a849b20fbb60d8e5e303125fcb2261c493ecc1acae2de3bee2c972bffa28768",
+      "after": "c613e05e98c476ca8de1a6e68a1c2f666ee98083e562c2f4ea49578ff45a6cca"
+    },
+    {
+      "file": "service-terms/index.html",
+      "before": "f88ae23d2c61f42e578b6236271f3bd60f076a9b37917de07a513e065191c2a4",
+      "after": "b14615b51a26658babfe7880124d833559251bdee1bf8a6bce0cf70d26290afa"
+    },
+    {
+      "file": "services/index.html",
+      "before": "c632905b11993fc2efa3611ef1ea377d8ca23f7b483fb742f0751c37dc69ee4f",
+      "after": "63c03e37cd8568b79702815def34f6c481e7942023fff03409a91779877e61c7"
+    },
+    {
+      "file": "src/quote-form.html",
+      "before": "ca64ec34ec782ca1e41c1b5dd069ddd238c32cd3be81c0b29879ec7c398384a3",
+      "after": "83080130def9332ac1aaf18b98096b970ed39795ad06c375c10a3d36ad65ecb4"
+    },
+    {
+      "file": "src/seo-pages.json",
+      "before": "e250c35bf7b9cce06513bbf0a0594b954443931e6f5c3ad9657c2b33bacb51ca",
+      "after": "8d1d6c08e1f3e3ae57c30cdb824fed0172472c8229d2798e358ae48d2f01545f"
+    },
+    {
+      "file": "src/seo-state.json",
+      "before": "bc7dbd1195fcbd899cc1a0ded865dd26b925f77c70d1d0b563b9c5d50e348bc8",
+      "after": "4d43e03c2ff45e2b0a0e10fd44d55754c17cd6dbb7d4596e7ee90aa486d53550"
+    },
+    {
+      "file": "src/site-footer.html",
+      "before": "9b63400df7a628bdc52b0802e066d30d9a33254b7fae9d6566037cd1ca4ff11b",
+      "after": "ca5412a089c156d5595b80cd560a01cb70288ca9fc98f492c403b8d1bdde386a"
+    },
+    {
+      "file": "warranty-returns/index.html",
+      "before": "cec1b175b26947ede40a611175e7d03dd373e4fe541cc0a9b6878b4aeacbf25c",
+      "after": "5b7a96a6c14597f608a3413d6ca261854ad06ebabc3253d42613c294399666f7"
+    },
+    {
+      "file": "website-terms/index.html",
+      "before": "904fcd85c03d0a77b487162274bd42bc4d2f03a4b8d238ca9513560fee404d71",
+      "after": "cdea7fa8287bacf01fdfd7b7b2f50220736772b7539adb7f68a46384d085695d"
+    },
+    {
+      "file": "services/branding-digital/index.html",
+      "before": "f429d5789755cd3a94f2baa5a86afcdc8819dc08380b8287b6a5de693ac0ecf9",
+      "after": "a8fe5baa681f7141b6241a31d11c4bbf19b226f4f5645ea3568d59707e7bb85c"
+    },
+    {
+      "file": "services/cloud-hosting/index.html",
+      "before": "7f5d3d38f044b9172323d8acab472d92a9c77d49b04ee982c72cb970a6ed109a",
+      "after": "2b68dd66a00383f3974c079596a9e345520805a47664ba044a9cde262c43d59f"
+    },
+    {
+      "file": "services/it-support/index.html",
+      "before": "3f3a3cbe684937e0f9ef128dc24850eb2fa264ea71d2b62f48e34b547728d10a",
+      "after": "a40f86945cd564842aeb7de80578a69631d2552080c73742271a9a8ae02e1da3"
+    },
+    {
+      "file": "services/networking/index.html",
+      "before": "7a21da34624ff962d7f380a438960eab02801b20a8a9cbf8b5294bde13567fb5",
+      "after": "0af5640029766a901d14b124410c9720ff5062308e582982eec5f682ca70fe9e"
+    },
+    {
+      "file": "services/security/index.html",
+      "before": "a741c17365daa1163dcfc273cf688b7f5418084889a559ecb3dad1beaf641341",
+      "after": "61e37346563efcb3cc2642ff258cbe06046d5eb3d788bf467571782f1dca4daf"
+    },
+    {
+      "file": "services/voip/index.html",
+      "before": "8e1d34d74b5488bdda938643db6910f57b48c778eb1bed96aaecad85a5282805",
+      "after": "c9f434812c00d427a9732213dd1c7820daa7549aa422d231928ef52a50f2baec"
+    },
+    {
+      "file": "services/website-development/index.html",
+      "before": "73221cbd6119b94ba37e243e6cc26a041e8eaf02e34cce8fe5bebac507fee10f",
+      "after": "911b9215577054378a4fef602340712e546c56e19260f3cdefbfb33fc5464ed4"
+    },
+    {
+      "file": "projects/cm-alarm-security/index.html",
+      "before": "08985d018b14129c034e56872583baa1422c4b0f4d4a7b596ed0b2bfe819c678",
+      "after": "818cfa0ec0c3234369ff81aa575a95bf7c6b21b2955d73dc2cd043950837d61a"
+    },
+    {
+      "file": "projects/fcg-cloud/index.html",
+      "before": "863846cdcf7300a839b24d14049fb0b8c4a45e379f7eaec4f52da6ff0bb5e475",
+      "after": "04b7cf902b0b47ccf6046055c943bb6d35a079a4f0ffd07e6bb6ab883b0f39bb"
+    },
+    {
+      "file": "projects/muhluri-bee-holdings/index.html",
+      "before": "e6b3915a377d32fcc078430517feeae79be002f2714a056d30051e2b8b7b7483",
+      "after": "006e2c61b48e7e3ca8b8170cbbf5e41fe143f5c46b8351a52a5843a0c7bb85c2"
+    },
+    {
+      "file": "projects/ntsako-innovative/index.html",
+      "before": "9793d4f26366d5e48bffccee5f73ca25d0f467435ad7044bb217481e1ad57235",
+      "after": "1acc16b4ebe6642d643e8dbd1c9d85fe20b2aacc5682842b73984a36c0ca6992"
+    },
+    {
+      "file": "projects/sk-view-supplier/index.html",
+      "before": "1965f693bdc67182e84897c1eb4b2c146044b00a9d2e4907eba4f5d675da5d26",
+      "after": "9d80f74630b7a17278ff469e9491962770a29f720c4305e3307fcdf165f1fe37"
+    },
+    {
+      "file": "projects/xikalichani-brands/index.html",
+      "before": "5541834c39c9b57b616994b6c3a295fc6d77d0fa95545256571d8d077c24efb0",
+      "after": "e69cc8c03f9d60d9292eccf62f6a9db1c6f60f1bb2b1fe887f13b29ddaddb7c5"
+    },
+    {
+      "file": "chatbot/knowledge/faq.json",
+      "before": "fbf234df94a2acc7421ba60e9ce8e2a1f0a82a615744082e75c6b95e48423e80",
+      "after": "bcb69586ebcfcfb95affd6cb034aa662e6fc2bcc4cfec5d66947fcce1c0488e9"
+    },
+    {
+      "file": "chatbot/knowledge/intents.json",
+      "before": "f337df089bc5c0f804ddd2380dcea6b87d21cb0f175b940955ff0db71472765e",
+      "after": "3ca6ec193ebf52b3d1b41df4bd3335fde8be87753ae74faa35c7ff173673821c"
+    },
+    {
+      "file": "about/coverage/index.html",
+      "before": "6c80301d259dc8c85b5b7277d49b451e4143081c91805fe330131825a54c64ff",
+      "after": "318c40769eb5aa46ec63d881436d86c03cf173d4f6e5602d9005ad142bdaca72"
+    }
+  ],
+  "addedRuntimeSourceAndSupportingFiles": [
+    "assets/performance/knowledge-063de39f482bd71c.json",
+    "assets/performance/styles-0ac4a7a15598fb9c.css",
+    "assets/performance/styles-0b0c6715cbb00638.css",
+    "assets/performance/styles-16767f99b742b2ac.css",
+    "assets/performance/styles-1b1451fa368fd089.css",
+    "assets/performance/styles-2a298fb6c5eb7a00.css",
+    "assets/performance/styles-2d0dfad9e6ce4400.css",
+    "assets/performance/styles-2f5ca46a448a1e63.css",
+    "assets/performance/styles-35756a9c90a33110.css",
+    "assets/performance/styles-36ae8c16bde01fc2.css",
+    "assets/performance/styles-4fdd503e533a718e.css",
+    "assets/performance/styles-58f5f80d059742f5.css",
+    "assets/performance/styles-6757b1d7da441db1.css",
+    "assets/performance/styles-91b6543b0fb1c9fe.css",
+    "assets/performance/styles-954fd8675d351216.css",
+    "assets/performance/styles-9956939d8ffdced2.css",
+    "assets/performance/styles-a77de2abb6406f72.css",
+    "assets/performance/styles-b72ba08d5e9970b8.css",
+    "assets/performance/styles-b91ed618b30bd92b.css",
+    "assets/performance/styles-d76f4157e80677ce.css",
+    "assets/performance/styles-e780c55122fca9f7.css",
+    "docs/audit-deployment-2026-10-18.md",
+    "scripts/annotate-audit-controls.py",
+    "scripts/package-audit.py",
+    "scripts/test-audit-reliability.mjs",
+    "scripts/test-public-actions.mjs"
+  ],
+  "newReport": "FCG_WEBSITE_FULL_AUDIT_REPORT.md",
+  "auditEvidenceDirectory": "docs/audit-2026-10-18/",
+  "removed": [],
+  "preservation": {
+    "protectedFiles": 106,
+    "protectedChanged": [],
+    "originalAnchorOccurrences": 4243,
+    "currentAnchorOccurrences": 4245,
+    "removedOriginalAnchors": [],
+    "rootHtaccessUnchanged": true,
+    "chatbotHtaccessUnchanged": true
+  },
+  "protectedChanged": []
+}

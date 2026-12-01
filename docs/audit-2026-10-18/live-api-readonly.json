@@ -1,0 +1,25 @@
+{
+  "status": 200,
+  "cache": "no-store, no-cache, must-revalidate",
+  "cfCache": "DYNAMIC",
+  "contentType": "application/json; charset=utf-8",
+  "sessionCookieAttributes": [
+    {
+      "secure": true,
+      "httpOnly": true,
+      "sameSite": "Strict",
+      "path": "/chatbot/"
+    }
+  ],
+  "csrfPresent": true,
+  "timezone": "Africa/Johannesburg",
+  "today": "2026-10-18",
+  "supportUploads": {
+    "maxFileBytes": 2097152,
+    "maxTotalBytes": 6291456,
+    "maxFiles": 3,
+    "retentionMinutes": 30,
+    "imagesAvailable": true,
+    "uploadsAvailable": true
+  }
+}

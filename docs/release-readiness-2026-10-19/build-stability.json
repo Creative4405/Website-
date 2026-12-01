@@ -1,0 +1,197 @@
+{
+  "status": "PASS",
+  "builds": 2,
+  "stableFilesCompared": 50,
+  "homepageUnchangedFromMeasuredCandidate": true,
+  "homepageSha256": "e9e249655db75ba356ac4ae4904e368ad40fecb39f11b4b96b2fbf4fef489c06",
+  "navigationStylesheetCounts": [
+    {
+      "file": "about/coverage/index.html",
+      "navigationStylesheetLinks": 1
+    },
+    {
+      "file": "about/index.html",
+      "navigationStylesheetLinks": 1
+    },
+    {
+      "file": "book-consultation/index.html",
+      "navigationStylesheetLinks": 1
+    },
+    {
+      "file": "contact/index.html",
+      "navigationStylesheetLinks": 1
+    },
+    {
+      "file": "cookie-policy/index.html",
+      "navigationStylesheetLinks": 1
+    },
+    {
+      "file": "faq/index.html",
+      "navigationStylesheetLinks": 1
+    },
+    {
+      "file": "index.html",
+      "navigationStylesheetLinks": 1
+    },
+    {
+      "file": "packages/access-control-intercom.html",
+      "navigationStylesheetLinks": 1
+    },
+    {
+      "file": "packages/cctv-packages.html",
+      "navigationStylesheetLinks": 1
+    },
+    {
+      "file": "packages/digital-marketing.html",
+      "navigationStylesheetLinks": 1
+    },
+    {
+      "file": "packages/email-hosting.html",
+      "navigationStylesheetLinks": 1
+    },
+    {
+      "file": "packages/fanvil-voip-devices.html",
+      "navigationStylesheetLinks": 1
+    },
+    {
+      "file": "packages/graphic-design.html",
+      "navigationStylesheetLinks": 1
+    },
+    {
+      "file": "packages/it-support.html",
+      "navigationStylesheetLinks": 1
+    },
+    {
+      "file": "packages/networking-wifi.html",
+      "navigationStylesheetLinks": 1
+    },
+    {
+      "file": "packages/voip-packages.html",
+      "navigationStylesheetLinks": 1
+    },
+    {
+      "file": "packages/website-design.html",
+      "navigationStylesheetLinks": 1
+    },
+    {
+      "file": "packages/website-hosting.html",
+      "navigationStylesheetLinks": 1
+    },
+    {
+      "file": "packages/website-redesign.html",
+      "navigationStylesheetLinks": 1
+    },
+    {
+      "file": "packages.html",
+      "navigationStylesheetLinks": 1
+    },
+    {
+      "file": "paia/index.html",
+      "navigationStylesheetLinks": 1
+    },
+    {
+      "file": "phone-catalogue/index.html",
+      "navigationStylesheetLinks": 1
+    },
+    {
+      "file": "portal-acceptable-use/index.html",
+      "navigationStylesheetLinks": 1
+    },
+    {
+      "file": "price-estimator/index.html",
+      "navigationStylesheetLinks": 1
+    },
+    {
+      "file": "pricing/index.html",
+      "navigationStylesheetLinks": 1
+    },
+    {
+      "file": "privacy/index.html",
+      "navigationStylesheetLinks": 1
+    },
+    {
+      "file": "projects/cm-alarm-security/index.html",
+      "navigationStylesheetLinks": 1
+    },
+    {
+      "file": "projects/fcg-cloud/index.html",
+      "navigationStylesheetLinks": 1
+    },
+    {
+      "file": "projects/index.html",
+      "navigationStylesheetLinks": 1
+    },
+    {
+      "file": "projects/muhluri-bee-holdings/index.html",
+      "navigationStylesheetLinks": 1
+    },
+    {
+      "file": "projects/ntsako-innovative/index.html",
+      "navigationStylesheetLinks": 1
+    },
+    {
+      "file": "projects/sk-view-supplier/index.html",
+      "navigationStylesheetLinks": 1
+    },
+    {
+      "file": "projects/xikalichani-brands/index.html",
+      "navigationStylesheetLinks": 1
+    },
+    {
+      "file": "remote-support/index.html",
+      "navigationStylesheetLinks": 1
+    },
+    {
+      "file": "service-terms/index.html",
+      "navigationStylesheetLinks": 1
+    },
+    {
+      "file": "services/branding-digital/index.html",
+      "navigationStylesheetLinks": 1
+    },
+    {
+      "file": "services/cloud-hosting/index.html",
+      "navigationStylesheetLinks": 1
+    },
+    {
+      "file": "services/index.html",
+      "navigationStylesheetLinks": 1
+    },
+    {
+      "file": "services/it-support/index.html",
+      "navigationStylesheetLinks": 1
+    },
+    {
+      "file": "services/networking/index.html",
+      "navigationStylesheetLinks": 1
+    },
+    {
+      "file": "services/security/index.html",
+      "navigationStylesheetLinks": 1
+    },
+    {
+      "file": "services/voip/index.html",
+      "navigationStylesheetLinks": 1
+    },
+    {
+      "file": "services/website-development/index.html",
+      "navigationStylesheetLinks": 1
+    },
+    {
+      "file": "thankyou.html",
+      "navigationStylesheetLinks": 0
+    },
+    {
+      "file": "voip-signup.html",
+      "navigationStylesheetLinks": 1
+    },
+    {
+      "file": "warranty-returns/index.html",
+      "navigationStylesheetLinks": 1
+    },
+    {
+      "file": "website-terms/index.html",
+      "navigationStylesheetLinks": 1
+    }
+  ]
+}

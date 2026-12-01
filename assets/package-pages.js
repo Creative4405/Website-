@@ -9,7 +9,7 @@
 
   const hbg = document.getElementById('hbg');
   const drawer = document.getElementById('drawer');
-  if (hbg && drawer) {
+  if (hbg && drawer && !nav?.hasAttribute('data-fcg-navigation')) {
     hbg.addEventListener('click', () => {
       hbg.classList.toggle('open');
       drawer.classList.toggle('open');

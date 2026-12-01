@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "retentionMinutes": 30,
+  "timezone": "Africa/Johannesburg",
+  "status": "Request Received",
+  "notice": "This appointment has not yet been confirmed. Our team will contact you to confirm availability and any applicable assessment fees.",
+  "privacy": "By submitting this request, you agree that Future Creative Group may use your contact details and project information to respond to your booking request.",
+  "fields": {
+    "name": {
+      "label": "Full name",
+      "required": true,
+      "minLength": 2,
+      "maxLength": 100
+    },
+    "company": {
+      "label": "Company name",
+      "maxLength": 120
+    },
+    "email": {
+      "label": "Email address",
+      "required": true,
+      "maxLength": 254
+    },
+    "phone": {
+      "label": "Phone / WhatsApp number",
+      "required": true,
+      "maxLength": 30
+    },
+    "province": {
+      "label": "Province",
+      "maxLength": 40,
+      "options": [
+        "Eastern Cape",
+        "Free State",
+        "Gauteng",
+        "KwaZulu-Natal",
+        "Limpopo",
+        "Mpumalanga",
+        "North West",
+        "Northern Cape",
+        "Western Cape"
+      ]
+    },
+    "city": {
+      "label": "City / suburb",
+      "maxLength": 120
+    },
+    "address": {
+      "label": "Site address",
+      "maxLength": 500
+    },
+    "type": {
+      "label": "Booking type",
+      "required": true,
+      "maxLength": 40,
+      "options": [
+        "Online Consultation",
+        "Telephone Consultation",
+        "On-Site Assessment",
+        "Technical Site Survey",
+        "Project Discussion"
+      ]
+    },
+    "requirements": {
+      "label": "Description of requirements",
+      "required": true,
+      "minLength": 10,
+      "maxLength": 3000
+    },
+    "preferredDate": {
+      "label": "Preferred date",
+      "required": true,
+      "maxLength": 10
+    },
+    "period": {
+      "label": "Preferred time period",
+      "required": true,
+      "maxLength": 20,
+      "options": [
+        "Morning",
+        "Afternoon",
+        "Flexible"
+      ]
+    },
+    "alternativeDate": {
+      "label": "Alternative date",
+      "maxLength": 10
+    },
+    "contact": {
+      "label": "Preferred contact method",
+      "required": true,
+      "maxLength": 20,
+      "options": [
+        "Email",
+        "Phone",
+        "WhatsApp"
+      ]
+    },
+    "communication": {
+      "label": "Preferred online meeting method",
+      "maxLength": 40,
+      "options": [
+        "Video call",
+        "WhatsApp call",
+        "Discuss with the team"
+      ]
+    },
+    "property": {
+      "label": "Property type",
+      "maxLength": 30,
+      "options": [
+        "Residential",
+        "Commercial",
+        "Other",
+        "Not sure"
+      ]
+    },
+    "infrastructure": {
+      "label": "Infrastructure to assess",
+      "maxLength": 300
+    },
+    "equipment": {
+      "label": "Existing equipment installed?",
+      "maxLength": 20,
+      "options": [
+        "Yes",
+        "No",
+        "Not sure"
+      ]
+    },
+    "notes": {
+      "label": "Additional notes",
+      "maxLength": 1500
+    },
+    "source": {
+      "label": "Request source",
+      "required": true,
+      "maxLength": 30,
+      "options": [
+        "Website Form",
+        "FCG Virtual Assistant",
+        "Price Estimator",
+        "Managed Services"
+      ]
+    },
+    "language": {
+      "label": "Preferred language",
+      "required": true,
+      "maxLength": 3,
+      "options": [
+        "en",
+        "zu",
+        "nso"
+      ]
+    }
+  },
+  "serviceLabels": {
+    "security": "CCTV Installation",
+    "it": "IT Support",
+    "voip": "VoIP Solutions",
+    "other": "Other / Availability Enquiry"
+  }
+}

@@ -1,0 +1,748 @@
+{
+  "version": 2,
+  "endpoint": "/chatbot/api.php",
+  "retentionMinutes": 30,
+  "privacy": "By submitting this enquiry, you agree that Future Creative Group may use the contact details and information provided to respond to your request.",
+  "uploads": {
+    "enabled": false,
+    "reason": "Please ask the sales team for a secure way to share supporting files after submitting your enquiry. Attachments are not accepted by this form.",
+    "allowedTypes": [
+      "application/pdf",
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ],
+    "maxBytes": 5242880
+  },
+  "common": {
+    "name": {
+      "label": "Full name",
+      "required": true,
+      "minLength": 2,
+      "maxLength": 100
+    },
+    "company": {
+      "label": "Company / site name",
+      "required": false,
+      "maxLength": 120
+    },
+    "email": {
+      "label": "Email address",
+      "required": true,
+      "maxLength": 254,
+      "type": "email"
+    },
+    "phone": {
+      "label": "Phone / WhatsApp number",
+      "required": true,
+      "minLength": 7,
+      "maxLength": 30,
+      "type": "tel",
+      "pattern": "\\+?[0-9\\x20\\(\\)\\-\\.]{7,30}",
+      "minDigits": 7,
+      "maxDigits": 15
+    },
+    "location": {
+      "label": "Business / installation location",
+      "required": false,
+      "maxLength": 300
+    },
+    "requirements": {
+      "label": "Description of requirements",
+      "required": true,
+      "minLength": 10,
+      "maxLength": 3000
+    },
+    "budget": {
+      "label": "Budget",
+      "required": false,
+      "maxLength": 100
+    },
+    "timeline": {
+      "label": "Preferred project timeline",
+      "required": false,
+      "maxLength": 150
+    },
+    "contact": {
+      "label": "Preferred contact method",
+      "required": true,
+      "options": [
+        "Email",
+        "Phone",
+        "WhatsApp",
+        "Site visit"
+      ],
+      "maxLength": 20
+    },
+    "language": {
+      "label": "Preferred language",
+      "required": true,
+      "options": [
+        "en",
+        "zu",
+        "nso"
+      ],
+      "maxLength": 10
+    },
+    "source": {
+      "label": "Enquiry source",
+      "required": true,
+      "options": [
+        "Website Form",
+        "FCG Virtual Assistant",
+        "Price Estimator",
+        "Managed Services"
+      ],
+      "maxLength": 30
+    }
+  },
+  "services": [
+    {
+      "id": "website",
+      "label": "Website Design & Development",
+      "group": "website",
+      "source": "/services/website-development/",
+      "fields": [
+        {
+          "id": "project",
+          "label": "New website or redesign?",
+          "type": "select",
+          "required": true,
+          "maxLength": 200,
+          "options": [
+            "New website",
+            "Redesign",
+            "Not sure",
+            "Maintenance / ongoing care"
+          ]
+        },
+        {
+          "id": "type",
+          "label": "Type of website",
+          "type": "select",
+          "required": true,
+          "maxLength": 200,
+          "options": [
+            "Business / corporate website",
+            "E-commerce store",
+            "Personal / portfolio website",
+            "Custom website",
+            "Not sure"
+          ]
+        },
+        {
+          "id": "pages",
+          "label": "Approximate number of pages",
+          "type": "text",
+          "required": false,
+          "maxLength": 200
+        },
+        {
+          "id": "ecommerce",
+          "label": "E-commerce required?",
+          "type": "select",
+          "required": false,
+          "maxLength": 200,
+          "options": [
+            "Yes",
+            "No",
+            "Not sure"
+          ]
+        },
+        {
+          "id": "domain",
+          "label": "Existing domain name, or “not registered”",
+          "type": "text",
+          "required": false,
+          "maxLength": 200
+        },
+        {
+          "id": "hosting",
+          "label": "Hosting required?",
+          "type": "select",
+          "required": false,
+          "maxLength": 200,
+          "options": [
+            "Yes",
+            "No",
+            "Not sure"
+          ]
+        },
+        {
+          "id": "email",
+          "label": "Business email required?",
+          "type": "select",
+          "required": false,
+          "maxLength": 200,
+          "options": [
+            "Yes",
+            "No",
+            "Not sure"
+          ]
+        },
+        {
+          "id": "features",
+          "label": "Additional features",
+          "type": "textarea",
+          "required": false,
+          "maxLength": 1000
+        }
+      ],
+      "aliases": [
+        "Web Development",
+        "E-Commerce Website Development",
+        "website",
+        "site",
+        "websites",
+        "online store",
+        "redesign"
+      ]
+    },
+    {
+      "id": "it",
+      "label": "IT Support & Maintenance",
+      "group": "it",
+      "source": "/services/it-support/",
+      "fields": [
+        {
+          "id": "devices",
+          "label": "Number of computers / devices",
+          "type": "text",
+          "required": false,
+          "maxLength": 200
+        },
+        {
+          "id": "support",
+          "label": "Support required",
+          "type": "select",
+          "required": false,
+          "maxLength": 200,
+          "options": [
+            "Remote",
+            "On-site",
+            "Ongoing maintenance",
+            "Not sure"
+          ]
+        }
+      ],
+      "aliases": [
+        "Information Technology Services",
+        "Computer Repair",
+        "it support",
+        "computer",
+        "laptop"
+      ]
+    },
+    {
+      "id": "security",
+      "label": "CCTV & Security Systems",
+      "group": "security",
+      "source": "/services/security/",
+      "fields": [
+        {
+          "id": "property",
+          "label": "Property type",
+          "type": "select",
+          "required": true,
+          "maxLength": 200,
+          "options": [
+            "Residential",
+            "Commercial",
+            "Other",
+            "Not sure"
+          ]
+        },
+        {
+          "id": "job",
+          "label": "Installation or upgrade?",
+          "type": "select",
+          "required": true,
+          "maxLength": 200,
+          "options": [
+            "New installation",
+            "Upgrade",
+            "Repair / maintenance",
+            "Not sure"
+          ]
+        },
+        {
+          "id": "cameras",
+          "label": "Approximate number of cameras",
+          "type": "text",
+          "required": false,
+          "maxLength": 200
+        },
+        {
+          "id": "existing",
+          "label": "Existing security system",
+          "type": "textarea",
+          "required": false,
+          "maxLength": 1000
+        },
+        {
+          "id": "remote",
+          "label": "Remote viewing required?",
+          "type": "select",
+          "required": false,
+          "maxLength": 200,
+          "options": [
+            "Yes",
+            "No",
+            "Not sure"
+          ]
+        },
+        {
+          "id": "assessment",
+          "label": "Site assessment required?",
+          "type": "select",
+          "required": false,
+          "maxLength": 200,
+          "options": [
+            "Yes",
+            "No",
+            "Not sure"
+          ]
+        }
+      ],
+      "aliases": [
+        "CCTV Installation / Security Systems",
+        "Security Solutions (CCTV / Alarms / Access Control)",
+        "cctv",
+        "security",
+        "cameras"
+      ]
+    },
+    {
+      "id": "alarm",
+      "label": "Alarm Installation",
+      "group": "security",
+      "source": "/services/security/",
+      "fields": [
+        {
+          "id": "property",
+          "label": "Property type",
+          "type": "select",
+          "required": false,
+          "maxLength": 200,
+          "options": [
+            "Residential",
+            "Commercial",
+            "Other",
+            "Not sure"
+          ]
+        },
+        {
+          "id": "existing",
+          "label": "Existing alarm system / new installation",
+          "type": "text",
+          "required": false,
+          "maxLength": 200
+        },
+        {
+          "id": "assessment",
+          "label": "Site assessment required?",
+          "type": "select",
+          "required": false,
+          "maxLength": 200,
+          "options": [
+            "Yes",
+            "No",
+            "Not sure"
+          ]
+        }
+      ],
+      "aliases": [
+        "alarm",
+        "alarms"
+      ]
+    },
+    {
+      "id": "access",
+      "label": "Access Control & Intercoms",
+      "group": "security",
+      "source": "/packages/access-control-intercom.html",
+      "fields": [
+        {
+          "id": "entrances",
+          "label": "Number and type of entrances",
+          "type": "text",
+          "required": false,
+          "maxLength": 200
+        },
+        {
+          "id": "system",
+          "label": "Access system required",
+          "type": "select",
+          "required": false,
+          "maxLength": 200,
+          "options": [
+            "Biometric",
+            "RFID / cards",
+            "Audio intercom",
+            "Video intercom",
+            "Not sure"
+          ]
+        },
+        {
+          "id": "assessment",
+          "label": "Site assessment required?",
+          "type": "select",
+          "required": false,
+          "maxLength": 200,
+          "options": [
+            "Yes",
+            "No",
+            "Not sure"
+          ]
+        }
+      ],
+      "aliases": [
+        "access control",
+        "intercom",
+        "biometric"
+      ]
+    },
+    {
+      "id": "networking",
+      "label": "Wi-Fi & Networking",
+      "group": "networking",
+      "source": "/services/networking/",
+      "fields": [
+        {
+          "id": "property",
+          "label": "Property type",
+          "type": "select",
+          "required": true,
+          "maxLength": 200,
+          "options": [
+            "Residential",
+            "Commercial",
+            "Other",
+            "Not sure"
+          ]
+        },
+        {
+          "id": "users",
+          "label": "Number of users / devices",
+          "type": "text",
+          "required": false,
+          "maxLength": 200
+        },
+        {
+          "id": "coverage",
+          "label": "Approximate coverage area",
+          "type": "text",
+          "required": false,
+          "maxLength": 200
+        },
+        {
+          "id": "internet",
+          "label": "Existing internet connection",
+          "type": "text",
+          "required": false,
+          "maxLength": 200
+        },
+        {
+          "id": "scope",
+          "label": "Wi-Fi, cabling or both?",
+          "type": "select",
+          "required": true,
+          "maxLength": 200,
+          "options": [
+            "Wi-Fi",
+            "Cabling",
+            "Both",
+            "Not sure"
+          ]
+        },
+        {
+          "id": "assessment",
+          "label": "Site assessment required?",
+          "type": "select",
+          "required": false,
+          "maxLength": 200,
+          "options": [
+            "Yes",
+            "No",
+            "Not sure"
+          ]
+        }
+      ],
+      "aliases": [
+        "Networking Services / WiFi Installation",
+        "Network Maintenance",
+        "networking",
+        "wi fi",
+        "wifi",
+        "cabling"
+      ]
+    },
+    {
+      "id": "hosting",
+      "label": "Website Hosting",
+      "group": "hosting",
+      "source": "/services/cloud-hosting/",
+      "fields": [
+        {
+          "id": "domain",
+          "label": "Domain name, if available",
+          "type": "text",
+          "required": false,
+          "maxLength": 200
+        },
+        {
+          "id": "scope",
+          "label": "Hosting service required",
+          "type": "select",
+          "required": true,
+          "maxLength": 200,
+          "options": [
+            "Website hosting",
+            "Website hosting and email",
+            "Not sure"
+          ]
+        },
+        {
+          "id": "accounts",
+          "label": "Number of email accounts",
+          "type": "text",
+          "required": false,
+          "maxLength": 200
+        },
+        {
+          "id": "setup",
+          "label": "New service or migration?",
+          "type": "select",
+          "required": false,
+          "maxLength": 200,
+          "options": [
+            "New service",
+            "Migration",
+            "Not sure"
+          ]
+        },
+        {
+          "id": "provider",
+          "label": "Existing provider (if migrating)",
+          "type": "text",
+          "required": false,
+          "maxLength": 200
+        }
+      ],
+      "aliases": [
+        "website hosting",
+        "hosting",
+        "cloud hosting"
+      ]
+    },
+    {
+      "id": "email",
+      "label": "Business Email Hosting",
+      "group": "hosting",
+      "source": "/packages/email-hosting.html",
+      "fields": [
+        {
+          "id": "domain",
+          "label": "Domain name, if available",
+          "type": "text",
+          "required": false,
+          "maxLength": 200
+        },
+        {
+          "id": "accounts",
+          "label": "Number of email accounts",
+          "type": "text",
+          "required": false,
+          "maxLength": 200
+        },
+        {
+          "id": "setup",
+          "label": "New service or migration?",
+          "type": "select",
+          "required": false,
+          "maxLength": 200,
+          "options": [
+            "New service",
+            "Migration",
+            "Not sure"
+          ]
+        },
+        {
+          "id": "provider",
+          "label": "Existing provider (if migrating)",
+          "type": "text",
+          "required": false,
+          "maxLength": 200
+        }
+      ],
+      "aliases": [
+        "business email",
+        "email hosting",
+        "email"
+      ]
+    },
+    {
+      "id": "voip",
+      "label": "VoIP & Business Telephone Systems",
+      "group": "voip",
+      "source": "/services/voip/",
+      "fields": [
+        {
+          "id": "extensions",
+          "label": "Number of users / extensions",
+          "type": "text",
+          "required": true,
+          "maxLength": 200
+        },
+        {
+          "id": "number",
+          "label": "New or existing number?",
+          "type": "select",
+          "required": false,
+          "maxLength": 200,
+          "options": [
+            "New number",
+            "Existing number",
+            "Both",
+            "Not sure"
+          ]
+        },
+        {
+          "id": "porting",
+          "label": "Number porting required?",
+          "type": "select",
+          "required": false,
+          "maxLength": 200,
+          "options": [
+            "Yes",
+            "No",
+            "Not sure"
+          ]
+        },
+        {
+          "id": "reception",
+          "label": "Reception / auto-attendant required?",
+          "type": "select",
+          "required": false,
+          "maxLength": 200,
+          "options": [
+            "Yes",
+            "No",
+            "Not sure"
+          ]
+        },
+        {
+          "id": "area",
+          "label": "Business area / area code",
+          "type": "text",
+          "required": false,
+          "maxLength": 200
+        }
+      ],
+      "aliases": [
+        "VoIP Solutions / Hosted Switchboard",
+        "Telecommunication Services",
+        "voip",
+        "landline",
+        "telephone",
+        "extensions"
+      ]
+    },
+    {
+      "id": "graphic",
+      "label": "Graphic Design",
+      "group": "digital",
+      "source": "/packages/graphic-design.html",
+      "fields": [
+        {
+          "id": "design",
+          "label": "Design materials required",
+          "type": "textarea",
+          "required": false,
+          "maxLength": 1000
+        }
+      ],
+      "aliases": [
+        "graphic design",
+        "logo",
+        "branding",
+        "company profile",
+        "flyer"
+      ]
+    },
+    {
+      "id": "digital",
+      "label": "Digital Marketing",
+      "group": "digital",
+      "source": "/services/branding-digital/",
+      "fields": [
+        {
+          "id": "channels",
+          "label": "Platforms / channels",
+          "type": "text",
+          "required": false,
+          "maxLength": 200
+        },
+        {
+          "id": "goals",
+          "label": "Marketing goals",
+          "type": "textarea",
+          "required": false,
+          "maxLength": 1000
+        }
+      ],
+      "aliases": [
+        "digital marketing",
+        "marketing",
+        "social media"
+      ]
+    },
+    {
+      "id": "software",
+      "label": "Software Development",
+      "group": "it",
+      "source": "/services/it-support/",
+      "fields": [
+        {
+          "id": "project",
+          "label": "What should the software do?",
+          "type": "textarea",
+          "required": false,
+          "maxLength": 1000
+        },
+        {
+          "id": "platform",
+          "label": "Target platform / existing systems",
+          "type": "text",
+          "required": false,
+          "maxLength": 200
+        }
+      ],
+      "aliases": [
+        "software development",
+        "custom software"
+      ]
+    },
+    {
+      "id": "other",
+      "label": "Other Services / Availability Enquiry",
+      "group": "other",
+      "source": "/contact/",
+      "fields": [
+        {
+          "id": "service",
+          "label": "Service you would like us to assess",
+          "type": "text",
+          "required": true,
+          "maxLength": 200
+        }
+      ],
+      "aliases": [
+        "Other"
+      ]
+    }
+  ],
+  "unavailable": [
+    "Gate motor installation, fibre supply and mobile app development are not independently verified offerings. Visitors can enquire under Other Services; availability must be confirmed."
+  ]
+}

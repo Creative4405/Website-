@@ -1,0 +1,251 @@
+{
+  "origin": "https://www.futurecreativegroup.co.za",
+  "company": {
+    "name": "Future Creative Group",
+    "legalName": "Future Creative Group (Pty) Ltd",
+    "telephone": "+27115680279",
+    "email": "sales@futurecreativegroup.co.za",
+    "logo": "/assets/fcg-logo-trimmed.webp",
+    "location": "Tembisa, Gauteng, South Africa",
+    "social": [
+      "https://www.facebook.com/CreativeeTech01",
+      "https://www.instagram.com/future_creative_group",
+      "https://x.com/creativee_intel"
+    ]
+  },
+  "noindex": [
+    "/thankyou.html",
+    "/voip-signup.html"
+  ],
+  "pages": {
+    "/": {
+      "title": "Future Creative Group | IT, Security & Digital Solutions",
+      "description": "Tembisa-based Future Creative Group provides websites, IT support, CCTV, networking, VoIP and digital solutions in Gauteng and selected services across South Africa."
+    },
+    "/about/": {
+      "title": "About Future Creative Group | Technology Partner in Gauteng"
+    },
+    "/contact/": {
+      "title": "Contact Future Creative Group | Sales, IT & Business Enquiries",
+      "description": "Contact our Tembisa-based team for websites, IT support, CCTV, networking and VoIP in Gauteng. Reach sales, support, accounts or book a consultation."
+    },
+    "/projects/": {
+      "title": "Website & Technology Projects | Future Creative Group",
+      "description": "Explore six website and digital platform projects by Future Creative Group, with authentic screenshots, delivered services and links to the client websites."
+    },
+    "/client-reviews/": {
+      "title": "Client Reviews & Project Stories | Future Creative Group",
+      "description": "Explore documented client website projects and share your experience with Future Creative Group. Customer feedback is checked for authenticity and publication permission."
+    },
+    "/services/website-development/": {
+      "title": "Website Design Gauteng | Future Creative Group",
+      "description": "Business websites, e-commerce development and website redesign from Future Creative Group in Gauteng. Compare website packages and view completed projects."
+    },
+    "/services/security/": {
+      "title": "CCTV Installation Gauteng | Future Creative Group",
+      "description": "Plan CCTV installation, alarms, intercoms and access control for homes and businesses in Gauteng. Explore packages or request a site assessment."
+    },
+    "/services/it-support/": {
+      "title": "Business IT Support Gauteng | Future Creative Group",
+      "description": "IT support, maintenance and computer repairs for businesses in Gauteng. Discuss your systems, compare support packages or request technical assistance."
+    },
+    "/services/networking/": {
+      "title": "Business Wi-Fi & Networking | Future Creative Group",
+      "description": "Business Wi-Fi installation, structured cabling and network infrastructure in Gauteng. Explore packages or request a survey for your office or site."
+    },
+    "/services/voip/": {
+      "title": "Business VoIP & Telephone Systems | Future Creative Group",
+      "description": "Business VoIP, hosted PBX, landlines and telephone extensions in South Africa. Compare published plans, compatible phones and setup options with our team."
+    },
+    "/services/cloud-hosting/": {
+      "title": "Hosting & Business Email | Future Creative Group",
+      "description": "Explore website hosting, business email, domains, DNS and SSL through FCG Cloud, the hosting and email division of Future Creative Group."
+    },
+    "/thankyou.html": {
+      "title": "Enquiry Received | Future Creative Group",
+      "description": "Thank you for contacting Future Creative Group. Our team will review your enquiry and respond using the details you provided."
+    },
+    "/managed-services/": {
+      "title": "Managed IT Services & Maintenance Plans | Future Creative Group",
+      "description": "Explore Future Creative Group managed IT support, CCTV maintenance, website care, hosting, business email and VoIP support plans. Request a tailored monthly service agreement."
+    }
+  },
+  "serviceContext": {
+    "website-development": {
+      "heading": "Website planning with a Gauteng-based team",
+      "text": "Our Tembisa-based team supports website projects in Gauteng, including Johannesburg, Pretoria and Midrand. Remote projects elsewhere in South Africa are considered according to scope and availability.",
+      "links": [
+        [
+          "See our website projects",
+          "/projects/"
+        ],
+        [
+          "CM Alarm Security website project",
+          "/projects/cm-alarm-security/"
+        ],
+        [
+          "Muhluri Bee Holdings website project",
+          "/projects/muhluri-bee-holdings/"
+        ]
+      ],
+      "questions": [
+        [
+          "How much does a business website cost?",
+          "Our website package page publishes starting prices and included features. Content, page count, e-commerce and integrations affect the final scope. Compare the published packages, then request a quotation for your requirements."
+        ],
+        [
+          "Can you redesign an existing website or build an online store?",
+          "Website redesign and e-commerce development are part of our published offering. Share your current site, product requirements and content so the team can recommend a suitable scope."
+        ]
+      ]
+    },
+    "security": {
+      "heading": "CCTV and security assessments in Gauteng",
+      "text": "We support suitable CCTV and security projects in Johannesburg, Pretoria, Midrand, Tembisa and surrounding Gauteng areas. Installation scope, site access, availability and any assessment fees are confirmed with the team.",
+      "links": [
+        [
+          "CCTV installation packages",
+          "/packages/cctv-packages.html"
+        ],
+        [
+          "Access control and intercom options",
+          "/packages/access-control-intercom.html"
+        ],
+        [
+          "Request a site assessment",
+          "/book-consultation/?type=assessment#booking-form"
+        ]
+      ],
+      "questions": [
+        [
+          "What CCTV system is suitable for a small business?",
+          "Camera coverage, lighting, entry points, recording needs and the existing network determine the right system. An assessment helps establish camera positions, cabling and storage before the team recommends a package."
+        ],
+        [
+          "What is the difference between a DVR and an NVR?",
+          "A DVR generally records analogue camera signals, while an NVR records video from IP cameras over a network. Compatibility, cabling and the features required at your site should guide the choice."
+        ]
+      ]
+    },
+    "it-support": {
+      "heading": "IT support for Gauteng businesses",
+      "text": "Based in Tembisa, we support suitable business IT work across Gauteng, including Johannesburg, Pretoria and Midrand. Remote and on-site support depend on the issue, location and agreed scope.",
+      "links": [
+        [
+          "IT support and maintenance packages",
+          "/packages/it-support.html"
+        ],
+        [
+          "Network installation and support",
+          "/services/networking/"
+        ]
+      ],
+      "questions": [
+        [
+          "What should I include in an IT support enquiry?",
+          "Describe the problem, affected devices, operating systems, business impact and whether remote or on-site support may be needed. Share a reachable number and location, but never send passwords or payment details."
+        ],
+        [
+          "Do you support ongoing maintenance as well as repairs?",
+          "The published offering includes IT support, computer diagnostics and repairs, and maintenance packages. The quotation confirms covered devices, support scope and any exclusions."
+        ]
+      ]
+    },
+    "networking": {
+      "heading": "Office networking and Wi-Fi in Gauteng",
+      "text": "Our team plans suitable Wi-Fi, cabling and network infrastructure projects in Tembisa, Johannesburg, Pretoria, Midrand and surrounding Gauteng areas. Site surveys help establish scope before an installation is quoted.",
+      "links": [
+        [
+          "Networking and Wi-Fi packages",
+          "/packages/networking-wifi.html"
+        ],
+        [
+          "Request a technical site survey",
+          "/book-consultation/"
+        ]
+      ],
+      "questions": [
+        [
+          "How many Wi-Fi access points does an office need?",
+          "There is no reliable one-size-fits-all count. Floor layout, walls, interference, coverage areas and the number and type of connected devices affect the design. A site survey helps establish access-point locations and cabling needs."
+        ],
+        [
+          "Can networking include structured cabling and existing equipment?",
+          "Our published networking services include cabling, routers, rack setup and infrastructure support. Describe your current equipment and the areas to connect so the team can assess compatibility and required work."
+        ]
+      ]
+    },
+    "voip": {
+      "heading": "Business calling planned around your team",
+      "text": "Our Gauteng-based team helps businesses discuss VoIP, extensions, hosted PBX and compatible handsets. Availability, number requirements, connectivity and the final setup are confirmed for each project.",
+      "links": [
+        [
+          "Compare VoIP packages",
+          "/packages/voip-packages.html"
+        ],
+        [
+          "Browse the Fanvil phone catalogue",
+          "/phone-catalogue/"
+        ]
+      ],
+      "questions": [
+        [
+          "What is business VoIP?",
+          "VoIP carries voice calls over an internet connection. A business setup may include extensions, telephone numbers, compatible handsets and a hosted switchboard, according to the selected service and connectivity."
+        ],
+        [
+          "Are phones included in every VoIP plan?",
+          "Phone hardware is priced separately from the published calling plans unless a quotation explicitly includes it. Review the phone catalogue and confirm handset compatibility, setup and the total cost with the team."
+        ]
+      ]
+    },
+    "cloud-hosting": {
+      "heading": "Hosting and business email through FCG Cloud",
+      "text": "FCG Cloud is Future Creative Group's dedicated hosting and email division. Use its website for current hosting, email and domain options; our team can help discuss the requirements and direct your enquiry.",
+      "links": [
+        [
+          "Explore FCG Cloud hosting and email",
+          "https://fcgcloud.co.za/"
+        ],
+        [
+          "Business email information",
+          "/packages/email-hosting.html"
+        ]
+      ],
+      "questions": [
+        [
+          "Why use professional business email?",
+          "An address on your own domain gives business communication a consistent identity. Account setup, domain/DNS configuration and ongoing support should be agreed with your email provider."
+        ],
+        [
+          "Where should I check current hosting and email prices?",
+          "Visit FCG Cloud for current service options and pricing. Future Creative Group explains the relationship and helps with enquiries without maintaining a competing copy of the hosting catalogue."
+        ]
+      ]
+    },
+    "branding-digital": {
+      "heading": "A consistent business identity online and in print",
+      "text": "Discuss your website, company profile, graphic design and digital marketing requirements with our Tembisa-based team. Work is scoped around your audience, existing brand assets and agreed deliverables.",
+      "links": [
+        [
+          "Graphic design packages",
+          "/packages/graphic-design.html"
+        ],
+        [
+          "Digital marketing packages",
+          "/packages/digital-marketing.html"
+        ]
+      ],
+      "questions": [
+        [
+          "Can branding work be combined with a website project?",
+          "Our published offering includes graphic design, corporate identity, company profiles and website development. Select the services you need in the quotation form so the team can discuss a coordinated scope."
+        ],
+        [
+          "What should I prepare for a digital marketing enquiry?",
+          "Share your business goals, audience, current website and the channels you want to discuss. Deliverables, reporting and any advertising budget should be confirmed in the quotation; no ranking or sales outcome is guaranteed."
+        ]
+      ]
+    }
+  }
+}

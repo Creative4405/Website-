@@ -1,0 +1,205 @@
+{
+  "version": 1,
+  "description": "Conceptual workspace zones. Equipment and capabilities require verification before public display.",
+  "layers": [
+    "all",
+    "network",
+    "security",
+    "cloud",
+    "communications",
+    "continuity"
+  ],
+  "zones": [
+    {
+      "id": "reception",
+      "title": "Reception and access control",
+      "serviceSlugs": [
+        "security"
+      ],
+      "topics": [
+        "Access control",
+        "Intercoms",
+        "CCTV"
+      ],
+      "illustrative": true,
+      "layers": [
+        "security"
+      ]
+    },
+    {
+      "id": "workspace",
+      "title": "Communal workspace",
+      "serviceSlugs": [
+        "networking",
+        "voip",
+        "it-support"
+      ],
+      "topics": [
+        "Office Wi-Fi",
+        "Structured cabling",
+        "Business calling"
+      ],
+      "illustrative": true,
+      "layers": [
+        "network",
+        "communications"
+      ]
+    },
+    {
+      "id": "server-room",
+      "title": "Server and network room",
+      "serviceSlugs": [
+        "networking",
+        "it-support",
+        "cloud-hosting"
+      ],
+      "topics": [
+        "Rack setup",
+        "Router configuration",
+        "Hosting and business email"
+      ],
+      "illustrative": true,
+      "layers": [
+        "network",
+        "cloud"
+      ]
+    },
+    {
+      "id": "it-operations",
+      "title": "IT support and operations",
+      "serviceSlugs": [
+        "it-support",
+        "networking"
+      ],
+      "topics": [
+        "Computer diagnostics",
+        "Repairs and maintenance",
+        "Infrastructure support"
+      ],
+      "illustrative": true,
+      "layers": [
+        "network"
+      ]
+    },
+    {
+      "id": "boardroom",
+      "title": "Executive boardroom",
+      "serviceSlugs": [
+        "voip",
+        "networking"
+      ],
+      "topics": [
+        "Business calling",
+        "Office Wi-Fi"
+      ],
+      "illustrative": true,
+      "layers": [
+        "communications",
+        "network"
+      ]
+    },
+    {
+      "id": "security-centre",
+      "title": "Security monitoring centre",
+      "serviceSlugs": [
+        "security"
+      ],
+      "topics": [
+        "CCTV",
+        "Access control",
+        "Intercoms"
+      ],
+      "illustrative": true,
+      "layers": [
+        "security"
+      ]
+    },
+    {
+      "id": "remote-office",
+      "title": "Remote and home office",
+      "serviceSlugs": [
+        "it-support",
+        "cloud-hosting",
+        "voip"
+      ],
+      "topics": [
+        "Technical support",
+        "Business email",
+        "Business calling"
+      ],
+      "illustrative": true,
+      "layers": [
+        "cloud",
+        "network",
+        "communications"
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Printing and document solutions",
+      "serviceSlugs": [
+        "networking",
+        "it-support"
+      ],
+      "topics": [
+        "Workplace networking",
+        "Device support"
+      ],
+      "illustrative": true,
+      "layers": [
+        "network"
+      ]
+    },
+    {
+      "id": "perimeter",
+      "title": "Building perimeter and parking",
+      "serviceSlugs": [
+        "security"
+      ],
+      "topics": [
+        "CCTV",
+        "Alarms",
+        "Access control"
+      ],
+      "illustrative": true,
+      "layers": [
+        "security"
+      ]
+    },
+    {
+      "id": "digital-services",
+      "title": "Cloud and digital services",
+      "serviceSlugs": [
+        "website-development",
+        "cloud-hosting",
+        "branding-digital"
+      ],
+      "topics": [
+        "Website development",
+        "Hosting and business email",
+        "Digital marketing"
+      ],
+      "illustrative": true,
+      "layers": [
+        "cloud"
+      ]
+    },
+    {
+      "id": "continuity",
+      "title": "Business continuity and resilience",
+      "serviceSlugs": [
+        "it-support",
+        "networking"
+      ],
+      "topics": [
+        "Infrastructure support",
+        "Network monitoring"
+      ],
+      "illustrative": true,
+      "layers": [
+        "continuity",
+        "network"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,573 @@
+{
+  "baseline": "Verified pre-footer local snapshot; public archive diff uses immutable navigation candidate 095baece...",
+  "changedExistingFiles": [
+    "index.html",
+    "package.json",
+    "packages.html",
+    "voip-signup.html",
+    "about/index.html",
+    "assets/homepage-bundle.css",
+    "assets/homepage-bundle.optimized.css",
+    "assets/site-polish.css",
+    "book-consultation/index.html",
+    "client-reviews/index.html",
+    "contact/index.html",
+    "cookie-policy/index.html",
+    "faq/index.html",
+    "order-online/index.html",
+    "packages/access-control-intercom.html",
+    "packages/cctv-packages.html",
+    "packages/digital-marketing.html",
+    "packages/email-hosting.html",
+    "packages/fanvil-voip-devices.html",
+    "packages/graphic-design.html",
+    "packages/it-support.html",
+    "packages/networking-wifi.html",
+    "packages/voip-packages.html",
+    "packages/website-design.html",
+    "packages/website-hosting.html",
+    "packages/website-redesign.html",
+    "paia/index.html",
+    "phone-catalogue/index.html",
+    "portal-acceptable-use/index.html",
+    "price-estimator/index.html",
+    "pricing/index.html",
+    "privacy/index.html",
+    "projects/index.html",
+    "remote-support/index.html",
+    "service-terms/index.html",
+    "services/index.html",
+    "src/seo-state.json",
+    "warranty-returns/index.html",
+    "website-terms/index.html",
+    "services/branding-digital/index.html",
+    "services/cloud-hosting/index.html",
+    "services/it-support/index.html",
+    "services/networking/index.html",
+    "services/security/index.html",
+    "services/voip/index.html",
+    "services/website-development/index.html",
+    "projects/cm-alarm-security/index.html",
+    "projects/fcg-cloud/index.html",
+    "projects/muhluri-bee-holdings/index.html",
+    "projects/ntsako-innovative/index.html",
+    "projects/sk-view-supplier/index.html",
+    "projects/xikalichani-brands/index.html",
+    "about/coverage/index.html"
+  ],
+  "taskCreatedOrBuildCreatedFiles": [
+    "FCG_FOOTER_LAYOUT_FIX_REPORT.md",
+    "assets/performance/styles-1636b0d5cdb048b5.css",
+    "assets/performance/styles-1ab2ac219cc3ced7.css",
+    "assets/performance/styles-1cd7a7dc3aea5fdc.css",
+    "assets/performance/styles-214620d5692f1611.css",
+    "assets/performance/styles-4061956d33943c63.css",
+    "assets/performance/styles-4f318ded4d0a6790.css",
+    "assets/performance/styles-7b726c55e34245f4.css",
+    "assets/performance/styles-8a169f72eaaf26f7.css",
+    "assets/performance/styles-8b258d4252f8ae48.css",
+    "assets/performance/styles-8bc459d04ca3834d.css",
+    "assets/performance/styles-8de1a4795632c478.css",
+    "assets/performance/styles-a0470cac1d54ba4f.css",
+    "assets/performance/styles-a315d0ceeb626b0a.css",
+    "assets/performance/styles-b2647a1302cb2b14.css",
+    "assets/performance/styles-b5873ac86c474862.css",
+    "assets/performance/styles-d112e88f7c7932f3.css",
+    "assets/performance/styles-d5889fc7ca914d83.css",
+    "docs/footer-changed-files-2026-10-19.json",
+    "docs/footer-release-2026-10-19.md",
+    "scripts/__pycache__/package-footer.cpython-314.pyc",
+    "scripts/package-footer.py",
+    "scripts/test-footer-package.mjs",
+    "scripts/test-footer.mjs"
+  ],
+  "publicArchiveChanges": [
+    {
+      "file": "about/coverage/index.html",
+      "status": "changed",
+      "beforeSha256": "0995205e271144c16287c5234ced16a93cc5994087ab204aa781d4b6b83425af",
+      "afterSha256": "17b7075ad2596fa469d1e760723bd5a3817984537dcf4a85921a28b7c44177a0"
+    },
+    {
+      "file": "about/index.html",
+      "status": "changed",
+      "beforeSha256": "856a0ac66fb3e92a54488ba5116d7262d11c9b17c425f2f6590dda0936c34bfa",
+      "afterSha256": "177569d8637f9e4d710f189bcee6464a3dfc62351ccc6414fca890e2e6a299c3"
+    },
+    {
+      "file": "assets/homepage-bundle.css",
+      "status": "changed",
+      "beforeSha256": "835e461cc7cf67f6684e5fc5a4ba6bdc0374b46004ce2165e888c5e4a650887c",
+      "afterSha256": "4f23f1e338422e2f035f3ca7838a585a12e128cb6dd0c41f62faad7c967cdda4"
+    },
+    {
+      "file": "assets/homepage-bundle.optimized.css",
+      "status": "changed",
+      "beforeSha256": "c662abce828e200f0a58fce518264c9a0b228e7cb397525e424f6e12c90cb3ae",
+      "afterSha256": "39ffc81c7862179548456dd8dd4eeecf8ab2dc8d966a1adddc60d7b13c4e398d"
+    },
+    {
+      "file": "assets/performance/styles-0c3b11a9e674e54a.css",
+      "status": "removed",
+      "beforeSha256": "0c3b11a9e674e54ad97ac49368489cf5f1f1750932135859034b72e811908209",
+      "afterSha256": null
+    },
+    {
+      "file": "assets/performance/styles-1636b0d5cdb048b5.css",
+      "status": "added",
+      "beforeSha256": null,
+      "afterSha256": "1636b0d5cdb048b5e82142b2dd87899354acdfd149f3cd0b6d22cada3b9a6832"
+    },
+    {
+      "file": "assets/performance/styles-1bc375f23dbe960d.css",
+      "status": "removed",
+      "beforeSha256": "1bc375f23dbe960d58d57cdc95c001a751ab9023f734fd42c6287658b021d897",
+      "afterSha256": null
+    },
+    {
+      "file": "assets/performance/styles-1cd7a7dc3aea5fdc.css",
+      "status": "added",
+      "beforeSha256": null,
+      "afterSha256": "1cd7a7dc3aea5fdcbf31d73147da229ba8551a791a257d9f5a0d1cb9d3a28e0e"
+    },
+    {
+      "file": "assets/performance/styles-214620d5692f1611.css",
+      "status": "added",
+      "beforeSha256": null,
+      "afterSha256": "214620d5692f16118eeaa256253b8f9dc820a7efa7c13d7ab581b838827f80b3"
+    },
+    {
+      "file": "assets/performance/styles-3795a052362325ae.css",
+      "status": "removed",
+      "beforeSha256": "3795a052362325ae7ee296f42ce2a29b25e3d6cd4f2fe45342833dadbdc1e876",
+      "afterSha256": null
+    },
+    {
+      "file": "assets/performance/styles-4061956d33943c63.css",
+      "status": "added",
+      "beforeSha256": null,
+      "afterSha256": "4061956d33943c63bb4b499f61a480074a964cd02cf3fc34a39778ff7b1779a2"
+    },
+    {
+      "file": "assets/performance/styles-4063a5431e2432b3.css",
+      "status": "removed",
+      "beforeSha256": "4063a5431e2432b3134ef3c953b735cbefec1555f6641f151a52e72c3f86dd79",
+      "afterSha256": null
+    },
+    {
+      "file": "assets/performance/styles-4f318ded4d0a6790.css",
+      "status": "added",
+      "beforeSha256": null,
+      "afterSha256": "4f318ded4d0a6790c4931ca360b3c2933bd19d8c804fd52fe613b34e283b9f5c"
+    },
+    {
+      "file": "assets/performance/styles-6c5045d1437681cf.css",
+      "status": "removed",
+      "beforeSha256": "6c5045d1437681cf7a94ff84e981b271c4cea5c2bf1f2eeb90a090b591a21707",
+      "afterSha256": null
+    },
+    {
+      "file": "assets/performance/styles-6eeedadf1acd351b.css",
+      "status": "removed",
+      "beforeSha256": "6eeedadf1acd351b7b54697956468e51a788dd77a657404398140b0c36d0aa8e",
+      "afterSha256": null
+    },
+    {
+      "file": "assets/performance/styles-78a98715af97dbd3.css",
+      "status": "removed",
+      "beforeSha256": "78a98715af97dbd38f31dac9666a711c69f51c57c57ba017e96a2442ced0e61d",
+      "afterSha256": null
+    },
+    {
+      "file": "assets/performance/styles-7b726c55e34245f4.css",
+      "status": "added",
+      "beforeSha256": null,
+      "afterSha256": "7b726c55e34245f45fa911858c177696bf58d8b0a61cbcc9f79c8b39dfaae772"
+    },
+    {
+      "file": "assets/performance/styles-7d10c54c8cf33080.css",
+      "status": "removed",
+      "beforeSha256": "7d10c54c8cf3308099b096d111df74b84f7d23930cf9f752468fda3752f15e2a",
+      "afterSha256": null
+    },
+    {
+      "file": "assets/performance/styles-7f863a4d64667027.css",
+      "status": "removed",
+      "beforeSha256": "7f863a4d6466702789218581097f20d4c03e8c17c541a635719cc8703e58ecce",
+      "afterSha256": null
+    },
+    {
+      "file": "assets/performance/styles-861072f10086ffe9.css",
+      "status": "removed",
+      "beforeSha256": "861072f10086ffe907bd73ee1c0eada8006b536437c6dc7d5228155a3a2f356e",
+      "afterSha256": null
+    },
+    {
+      "file": "assets/performance/styles-8a169f72eaaf26f7.css",
+      "status": "added",
+      "beforeSha256": null,
+      "afterSha256": "8a169f72eaaf26f7ad5541bad736c4718b9eed4b5924b79d17af60d735ae5694"
+    },
+    {
+      "file": "assets/performance/styles-8b258d4252f8ae48.css",
+      "status": "added",
+      "beforeSha256": null,
+      "afterSha256": "8b258d4252f8ae48a7d767af49e12938978399f6a89fa4cd9346eba7977a8001"
+    },
+    {
+      "file": "assets/performance/styles-8de1a4795632c478.css",
+      "status": "added",
+      "beforeSha256": null,
+      "afterSha256": "8de1a4795632c478a708c7df63af573e8e646d9f78efdb0614fe33505a3b5f56"
+    },
+    {
+      "file": "assets/performance/styles-92285d7e4d332b77.css",
+      "status": "removed",
+      "beforeSha256": "92285d7e4d332b77806738dd6c4237f7499d9faaaa7525b1f39b0c4c2c302832",
+      "afterSha256": null
+    },
+    {
+      "file": "assets/performance/styles-a0470cac1d54ba4f.css",
+      "status": "added",
+      "beforeSha256": null,
+      "afterSha256": "a0470cac1d54ba4f38359811d46b6c12e1200d9bb73fd844143186cc4eba7aa2"
+    },
+    {
+      "file": "assets/performance/styles-a315d0ceeb626b0a.css",
+      "status": "added",
+      "beforeSha256": null,
+      "afterSha256": "a315d0ceeb626b0a333dd28ed3264dffe1ebc58e0130d74cc7ac02045d5ae5ab"
+    },
+    {
+      "file": "assets/performance/styles-b2647a1302cb2b14.css",
+      "status": "added",
+      "beforeSha256": null,
+      "afterSha256": "b2647a1302cb2b14fbeeb57dc945d48e71096d94a9e6c88383567bd6f8e8b547"
+    },
+    {
+      "file": "assets/performance/styles-b2892032960630e2.css",
+      "status": "removed",
+      "beforeSha256": "b2892032960630e2cad014739e9f32807a7d7e6258c866aebff3fb0712c3eea2",
+      "afterSha256": null
+    },
+    {
+      "file": "assets/performance/styles-b5873ac86c474862.css",
+      "status": "added",
+      "beforeSha256": null,
+      "afterSha256": "b5873ac86c47486274990f74cb89a5e459f8c9c8cd592c52bd010455674cb276"
+    },
+    {
+      "file": "assets/performance/styles-cbbfafcd8042e7d6.css",
+      "status": "removed",
+      "beforeSha256": "cbbfafcd8042e7d6fd5e3c9598a256be12d1decd9ef949cb81916aa12f4f4dfc",
+      "afterSha256": null
+    },
+    {
+      "file": "assets/performance/styles-d112e88f7c7932f3.css",
+      "status": "added",
+      "beforeSha256": null,
+      "afterSha256": "d112e88f7c7932f39228c5e31afa3a578e1b33df47b08cd9c743b3a1ced40f16"
+    },
+    {
+      "file": "assets/performance/styles-d5889fc7ca914d83.css",
+      "status": "added",
+      "beforeSha256": null,
+      "afterSha256": "d5889fc7ca914d83850bf81a0cb33a283cea282a33b41fb2cc572fa497781ecf"
+    },
+    {
+      "file": "assets/performance/styles-e476d47323dcab0d.css",
+      "status": "removed",
+      "beforeSha256": "e476d47323dcab0d875fe0a07bc61bd39438eb715c2cc0d62447f449f573af11",
+      "afterSha256": null
+    },
+    {
+      "file": "assets/performance/styles-fc66874f35292b07.css",
+      "status": "removed",
+      "beforeSha256": "fc66874f35292b070159920b603702229a21aac74b906abfff0607ed00761469",
+      "afterSha256": null
+    },
+    {
+      "file": "assets/site-polish.css",
+      "status": "changed",
+      "beforeSha256": "0ffbebb108f6dd8330cd4985eeba642861dfd0b1b196282cdd9305cf22cc68f2",
+      "afterSha256": "75ba464c310bf899f92343b3e5d6ec8b54c50b8810d7d5003f82d64141856a56"
+    },
+    {
+      "file": "book-consultation/index.html",
+      "status": "changed",
+      "beforeSha256": "e6864a267367b9f31f74d175d00535149069fedb43ea7853c1d95bbae8158c98",
+      "afterSha256": "e93a157066ee1d89d9a60dc1bcd1454a167d9486b50c29bbbcf176431ba65362"
+    },
+    {
+      "file": "client-reviews/index.html",
+      "status": "changed",
+      "beforeSha256": "bc0bcc57cb8bc4afb6a733d5bb46a6a668441834d041003220a8791e254612dd",
+      "afterSha256": "5cfb93348e5964d4a431f292381edc4f98f8e5e75a4158b0ad42cc29c8e01014"
+    },
+    {
+      "file": "contact/index.html",
+      "status": "changed",
+      "beforeSha256": "83573f6c6869e1c4f9452aa1649155a1d38b29a73e3121b8ac6cbf87f363b84b",
+      "afterSha256": "06f453cf16c31de67f24a1d73fd6eeb9b306c194d7770296d3dd6fb6f1d34869"
+    },
+    {
+      "file": "cookie-policy/index.html",
+      "status": "changed",
+      "beforeSha256": "804070e70f79289d5afd0ad81c3c910addc870203e56392b4487d212a4be8ae3",
+      "afterSha256": "05443fc9d71ad2984016669bf456de2b64e7dfb410c6aca92efc9a497611c3c6"
+    },
+    {
+      "file": "faq/index.html",
+      "status": "changed",
+      "beforeSha256": "ce892f333b2602aeb77aeb2c66f8f9997fedc5e6a3154c126007054ce5ede61b",
+      "afterSha256": "e1cb26901ab45d5e790535501e06843884dee846d8e640fe6db7ca915550ca4f"
+    },
+    {
+      "file": "index.html",
+      "status": "changed",
+      "beforeSha256": "74d21fe273d23e287bf14c6ff9cf91b20ecf47d7204ee0770cf754e026265561",
+      "afterSha256": "5bcf5e22a8aedd3f45abf147ac997c640249a4836372fda041b26fccf5d1191c"
+    },
+    {
+      "file": "order-online/index.html",
+      "status": "changed",
+      "beforeSha256": "76d82d0d7fcb366cec09e2de52a46591256861dfa3f41927afdeead0afea3a74",
+      "afterSha256": "c8e36bf202d349d7112660443a86f4b126b155002412820c8a0ad4c1d5fd1ab6"
+    },
+    {
+      "file": "packages.html",
+      "status": "changed",
+      "beforeSha256": "1510084fc040afda5698d49def201d9bc7d34035cf03cd2850c2381367322f5c",
+      "afterSha256": "6c31ca40b4f6e80dc25792075264601b1506733145de2492bb1197430c8cfd75"
+    },
+    {
+      "file": "packages/access-control-intercom.html",
+      "status": "changed",
+      "beforeSha256": "dd4d037507f2619acda6f29588d660cc0e475045b74dc9e89e0ca5cd5d8ebb1f",
+      "afterSha256": "7b14c8c0a6cc286c3ee9c8562fa6e68cea3512cc5e43190169d3199d4cb507d6"
+    },
+    {
+      "file": "packages/cctv-packages.html",
+      "status": "changed",
+      "beforeSha256": "76eb58d58b6329bce1ec6c0c21f743b8e660b734d3755576d4ae500a63872462",
+      "afterSha256": "be7f6b25500934d27651b04651fe67a1f889d268a9fbf2a9d134c409319eab25"
+    },
+    {
+      "file": "packages/digital-marketing.html",
+      "status": "changed",
+      "beforeSha256": "e18cea361b4aa1e41605cb0cf8ee124da3e4528f86b0e104c6162eadecf6e29f",
+      "afterSha256": "a27cf6d09a4b10c02fa425493ab5789a1079c00329268346bb906f7e9fa57249"
+    },
+    {
+      "file": "packages/email-hosting.html",
+      "status": "changed",
+      "beforeSha256": "22ea959aba5a66a09b4cf4323bc1335bb5e7f4d075ead3ea689be8d44aa0e0e3",
+      "afterSha256": "3c599cd13d1e6f4ec85fec600d45bd36dd5a34b4dd7d4d3f76cefc8b81d1f4e8"
+    },
+    {
+      "file": "packages/fanvil-voip-devices.html",
+      "status": "changed",
+      "beforeSha256": "e576fe336ef793347c23abbdb1ab1135746b054bb1d4f70f585fd01bc5bb13f9",
+      "afterSha256": "238e7ac26ed9c45963141652f6fddb050e0d1224c1b913b1c7c9fef418b55208"
+    },
+    {
+      "file": "packages/graphic-design.html",
+      "status": "changed",
+      "beforeSha256": "e8c43abb8f2541643558c38dfbf40fa063381b21b97cb5b62f50276e751efd95",
+      "afterSha256": "326d044886ee2aea950b3f45d195b5af6c1c15a948a22af7c5b527854621f6c1"
+    },
+    {
+      "file": "packages/it-support.html",
+      "status": "changed",
+      "beforeSha256": "4e0a383b146e363a8b4d3518e1c8a7317a2143ebcb3d07dc77fdaeb816fb85cd",
+      "afterSha256": "89d807a0c05b35c0d00bdb9e670c8f3d92e4e2a3357d9272a4b4c46e65d47a60"
+    },
+    {
+      "file": "packages/networking-wifi.html",
+      "status": "changed",
+      "beforeSha256": "acf29aa74d4472d4188007c298dadc087e5340e6aa6cc02365ba3d22148a1878",
+      "afterSha256": "4f5dbb30666a62394bf94aec876f83fa52fa3e69720963142436f71c8c1057a4"
+    },
+    {
+      "file": "packages/voip-packages.html",
+      "status": "changed",
+      "beforeSha256": "7d0330fab6bccaf8f5063e7646a303a106403c65122f320c152d97860a4aff43",
+      "afterSha256": "d87894c75f937a3e0fe06ba466f83cf5edc19d9798614b73cecadddeed084ef3"
+    },
+    {
+      "file": "packages/website-design.html",
+      "status": "changed",
+      "beforeSha256": "22522e4bdc295676aaced013da42505ca04fbabe50d830c1589aa83ab739e736",
+      "afterSha256": "1da16376147523741dc9058758ac4b8d28e637421fd3e3de674f7698d0722a04"
+    },
+    {
+      "file": "packages/website-hosting.html",
+      "status": "changed",
+      "beforeSha256": "7f0ae1cd45e7410dce2f3e3a237f372e4fce2e8bc726f79c19620573913bee2f",
+      "afterSha256": "c4d501879a3d02f0da2de3e166a73a0627ed6f3631ffecd8c85639cbdf6b5e0f"
+    },
+    {
+      "file": "packages/website-redesign.html",
+      "status": "changed",
+      "beforeSha256": "35ce0caf8831cd87ed8bef17d2639d884876a6765228896fb52dc812cf114e71",
+      "afterSha256": "3ad39e7f0aa90ccc71389d01befe928df5c94318c2cfa9199e3fd9e7cefd2c63"
+    },
+    {
+      "file": "paia/index.html",
+      "status": "changed",
+      "beforeSha256": "2ebcaba0fd973a69085f16bc6a1a1e7275ad9ed7eb3e481fa0cbf39331f9a3bd",
+      "afterSha256": "be95057b514cbac44a9ba49ef9d93d5af7ab63797b88b55bbb612b65faee429c"
+    },
+    {
+      "file": "phone-catalogue/index.html",
+      "status": "changed",
+      "beforeSha256": "b91f0a155f26a356274ce5065be463bb17fcbe3cad52e297e32d293535f39c9c",
+      "afterSha256": "f64736f075f2ede8ef61acaf93a4d0f3293b1bdda9da3ece2866fa1f5f837f85"
+    },
+    {
+      "file": "portal-acceptable-use/index.html",
+      "status": "changed",
+      "beforeSha256": "dfa5ea7a1376126fe4dfd9899b047fb41eeaf937edc2fe50bd4a3bf58eda7209",
+      "afterSha256": "68032c6cfc055c3a05a2a1522266c0a3c9ae782f0b2a9b1626f0ea5e3985c18c"
+    },
+    {
+      "file": "price-estimator/index.html",
+      "status": "changed",
+      "beforeSha256": "a5a0a50c13777bfe50d1c1d52764b4d8fedbf3e09b4e9c2d3992633a36cf307c",
+      "afterSha256": "f15e08e8b43551486d14e735f71e7e7e80d74f396c819102d30689332932562a"
+    },
+    {
+      "file": "pricing/index.html",
+      "status": "changed",
+      "beforeSha256": "36479fb91e9235e9e23631377827cd64c16050b61c7431124f0a23112a7ba073",
+      "afterSha256": "ea3630f102b5f141343b4a2842c20f180a725b11dda8663ac38fb6e02f904487"
+    },
+    {
+      "file": "privacy/index.html",
+      "status": "changed",
+      "beforeSha256": "e2c1fcfdafc2c3d5f6662afaf939d1f76b272c1ea3f0f0275a0946ba687b0c4b",
+      "afterSha256": "cdb9e1736e449fd3aed5bcb39b3af12d2420f0e08d085030043f5a92da3a7d42"
+    },
+    {
+      "file": "projects/cm-alarm-security/index.html",
+      "status": "changed",
+      "beforeSha256": "0d318fc127d34e82dd55a02d00bb9c3d712c6b677f0fdbb187cc102fe4079647",
+      "afterSha256": "ae0df2a38e4627a514b91dd26a0f6f4ab78f00a6fcfa076e5dfa80598bdb8ad6"
+    },
+    {
+      "file": "projects/fcg-cloud/index.html",
+      "status": "changed",
+      "beforeSha256": "31d1d142ac6fbf6f2c792b4cd002b716fa6fd096b2e72061bff2d058566111af",
+      "afterSha256": "b27d103a4e316c4930689ea6e1f2d762321d83211609505bb7da4d329c9ceb43"
+    },
+    {
+      "file": "projects/index.html",
+      "status": "changed",
+      "beforeSha256": "7bdc4cde3e30afc4c37d4e3ec3d64a583c1f1ebeb9fd46c33bb03701e592aeae",
+      "afterSha256": "6560e2af2c0bcc2a9c87d52cc4401f978ce2a7565fc176471ed1356ee15c9820"
+    },
+    {
+      "file": "projects/muhluri-bee-holdings/index.html",
+      "status": "changed",
+      "beforeSha256": "2a2d5077548a4e7065f0e0664eaba8a1034403fa49a14611f08e89e96b58b590",
+      "afterSha256": "965e86a16012d5c6f00bcc3ab2e78aad406ce4aa7d95dd214987a2709c4f42a6"
+    },
+    {
+      "file": "projects/ntsako-innovative/index.html",
+      "status": "changed",
+      "beforeSha256": "f111213dd58c8add5564b58d5a33e68ffbe32b8134cd260d7231435f4d292b79",
+      "afterSha256": "8ad63fc5ed33ef29b4894f95237871987e4fa26f892e378d190a85af03ba0799"
+    },
+    {
+      "file": "projects/sk-view-supplier/index.html",
+      "status": "changed",
+      "beforeSha256": "c26fe36e49c18fb608cf9297f241b898cef09cf2a2bdc22db633953c25ecdaab",
+      "afterSha256": "8f56b8ac67709849b116287e376d6e19c47a6257f1f305867410c6df355e4d10"
+    },
+    {
+      "file": "projects/xikalichani-brands/index.html",
+      "status": "changed",
+      "beforeSha256": "7abfc63d9dce961235fc3d1337435bbfaaea980072ffffe803491df33f86033a",
+      "afterSha256": "8cfd9fd8fd238dbc534e57c7039b2dd1353718d0bf37f51268fd9206bb80bf54"
+    },
+    {
+      "file": "remote-support/index.html",
+      "status": "changed",
+      "beforeSha256": "54f9f78ad9267a8873f15be95a0bdb85bf512f7349aed125f16ca67ce1abf78b",
+      "afterSha256": "a02f0decbc88ddd04b1fe6ae4b43fdf55d599731f293e8e44733bd5505132f90"
+    },
+    {
+      "file": "service-terms/index.html",
+      "status": "changed",
+      "beforeSha256": "dc70f7cd5f5a0a2439c9cb43b480a93dbae060e4e4f334a89a6ad41fcd3bbf85",
+      "afterSha256": "f2b62380e8148213f76510e7fd52bd2f51b490f28962908838a9aac4a336c157"
+    },
+    {
+      "file": "services/branding-digital/index.html",
+      "status": "changed",
+      "beforeSha256": "db7b5276145cfffd5fd7c76d52bdd775a30e1c4b86f8b93a139110fd95aed736",
+      "afterSha256": "211e731dd56ce1632cf6cbbaf68f8ec5270985523254813d6159cf0313eb936e"
+    },
+    {
+      "file": "services/cloud-hosting/index.html",
+      "status": "changed",
+      "beforeSha256": "c962967dc44c63a829c439ee435148a0a64b40d187ed9e10e5532b15514013eb",
+      "afterSha256": "934cef94c78b9b5353ad26792fef6ef742fcfcfd088e120f7709697e5ff65d8a"
+    },
+    {
+      "file": "services/index.html",
+      "status": "changed",
+      "beforeSha256": "680a5cc0621c81cf3ab5a49ff15a865d01c93efac0c70811a1d861a7b23bd5fe",
+      "afterSha256": "b68a3a2273758a74ddd643a76ed9bbd8718ccb61f2c7bc2b9298fb65e51f0242"
+    },
+    {
+      "file": "services/it-support/index.html",
+      "status": "changed",
+      "beforeSha256": "acad71b5f9b555fcd14bc33a7358e49264f966db24684533579a4f726a9dedd2",
+      "afterSha256": "1903755a2106725b0d9c334ff13143996929794870688a50177a62adf02a71b7"
+    },
+    {
+      "file": "services/networking/index.html",
+      "status": "changed",
+      "beforeSha256": "e348bc41067687ec5685ef7c6e9214531e74e020a4e03b3dbfefae7aa67fdd91",
+      "afterSha256": "3f3721514a39ed2e516ef98bc3fd4103b3a141bd1e4259b71aa1d9710901dafc"
+    },
+    {
+      "file": "services/security/index.html",
+      "status": "changed",
+      "beforeSha256": "1f484456f721702de9992afbb914e7fdb066716a9cfd213a39afa7b484e79011",
+      "afterSha256": "0647ebd1a10cf894f479cbaf86e6938e68e4f079da30c5627aab06c43e9ec1d1"
+    },
+    {
+      "file": "services/voip/index.html",
+      "status": "changed",
+      "beforeSha256": "1a3f3e5696e4e310ce1f618a98bbefc6b6d500701b213c414357c53e01783f47",
+      "afterSha256": "4bf2e89bd442fddd4b5716f60da7b936c3294ebb052d4df6c90a5eebc211d271"
+    },
+    {
+      "file": "services/website-development/index.html",
+      "status": "changed",
+      "beforeSha256": "630cc410e704ba412f6bd229d78c1386014fd8ca7c0e17d2469b56edfa331420",
+      "afterSha256": "60aea059b923cd4ba16f4812283746e8d8ce03bd5430c1eca81955af299cc05a"
+    },
+    {
+      "file": "voip-signup.html",
+      "status": "changed",
+      "beforeSha256": "8ef4a3b1d66f6db2ef99d2eb2db66eeeb19d6a9012c600324ef4ea9b3f98286e",
+      "afterSha256": "c98a770371f984e930cd59d0b2d7c2abefb7af135dbe5651f8df0a71f930b356"
+    },
+    {
+      "file": "warranty-returns/index.html",
+      "status": "changed",
+      "beforeSha256": "1a84a2412ac44f6e295c150c2e831e2cad2416441d4365ab9c526e58d85df731",
+      "afterSha256": "d1ecb2b234fb89401141d424f0f659989b5f4d196736444125324cb19ed6f3a5"
+    },
+    {
+      "file": "website-terms/index.html",
+      "status": "changed",
+      "beforeSha256": "823901564d02bc7fedafbb28e82cef880ba17604e02083bf2e6c57fafa78d3fe",
+      "afterSha256": "3c718e52fbbf52601ceeb1803ba04eec4785bfc03a604603c22477bd4032e157"
+    }
+  ],
+  "note": "New unused intermediate content-hashed CSS files are local generated artefacts; only referenced active styles enter the allowlisted public archive. No existing file deleted. Optional Python bytecode cache remains local and is excluded from the public candidate."
+}

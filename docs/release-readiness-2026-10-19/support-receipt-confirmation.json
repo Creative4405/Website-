@@ -1,0 +1,11 @@
+{
+  "dateLocal": "2026-10-19",
+  "status": "PASS",
+  "verificationMethod": "User confirmed the specific primary message and attachment in the support inbox",
+  "reference": "FCG-SUP-2026-AA5A056F9C5DEFEAEEEFA27AABB8741E",
+  "recipient": "support@futurecreativegroup.co.za",
+  "attachment": "fcg-internal-release-test.png",
+  "answer": "Primary message and attachment received",
+  "independentSupportImapAccess": false,
+  "salesImapEvidence": "actual-inbox-receipt.json confirms only the separate support acknowledgement in sales"
+}

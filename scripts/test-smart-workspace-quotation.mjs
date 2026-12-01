@@ -1,0 +1,14 @@
+﻿import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import { workspaceQuotationDraft } from '../src/smart-workspace-quotation.js';
+import { cleanDraft } from '../chatbot/quotation.mjs';
+const schema = JSON.parse(await readFile(new URL('../chatbot/quotation.json',import.meta.url),'utf8'));
+const categories = ['website-development','it-support','security','networking','cloud-hosting','voip','branding-digital'];
+const draft = workspaceQuotationDraft(categories);
+assert.deepEqual(cleanDraft(draft,schema).services,draft.services,'All transferred services must be valid in the existing form');
+assert.deepEqual(workspaceQuotationDraft(['networking','networking']).services,['networking']);
+assert.throws(()=>workspaceQuotationDraft([]),RangeError);
+assert.throws(()=>workspaceQuotationDraft(['unknown']),RangeError);
+assert.throws(()=>workspaceQuotationDraft('networking'),TypeError);
+assert.equal(Object.keys(draft.answers).length,0,'No answers or prices are invented');
+console.log('PASS: selected service categories map to the existing quotation schema; empty and unknown selections are rejected.');

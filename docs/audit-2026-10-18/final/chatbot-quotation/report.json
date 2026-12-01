@@ -1,0 +1,11 @@
+{
+  "checks": [
+    "Shared schema, multiple services, cleaning-company conversation extraction, missing-only questions, safe field allowlist and disabled uploads",
+    "API: shared validation, review binding, branded email, reference uniqueness/stability, cross-source duplicate protection, safe SMTP retry, uncertain DATA suppression, CSRF/origin/size guards, upload rejection and hash-only storage",
+    "Browser: normal multi-service review/edit/submit, chat capture and cross-page form prefill, edited values, source attribution, references, actual SMTP retry UI, department routes, dynamic questions, existing assistant actions, 320/390/768/1440 layouts and form accessibility",
+    "All 13 published quotation services confirmed, accepted by the synthetic SMTP sink, service/reference content verified and duplicates suppressed",
+    "Rate limits enforced"
+  ],
+  "smtpFixtureMessages": 20,
+  "realSMTP": "Not attempted: this audit uses an isolated SMTP sink; production acceptance and mailbox delivery remain unverified"
+}

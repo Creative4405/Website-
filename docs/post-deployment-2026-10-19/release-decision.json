@@ -1,0 +1,17 @@
+{
+  "updatedAtSAST": "2026-10-19T06:51:29.353603+02:00",
+  "deployment": "PASS; approved v2 is live",
+  "fullProductionReadiness": "BLOCKED; FCG Cloud suspension and remaining verification items are unresolved",
+  "releaseSha256": "b67ec41bb71ccdbc7631df045007f188d66317288c93095c80ee80453b0651b4",
+  "backupSha256": "b74e5c43c04148369f220b6859e2cc6f5c84c1f615abf6ff30ad0287b9930d1c",
+  "cloudflareSsl": "Full (strict)",
+  "orderActualPrimaryAndAcknowledgementInbox": "PASS",
+  "legacyActualSalesInbox": "PASS: quotation/assistant, booking, website estimator and CCTV estimator",
+  "freshSupportEmailAfterDeployment": "NOT TESTED; production five-send quota respected",
+  "realDevices": "iPhone Safari PASS - user-confirmed; model/iOS unspecified. Android NOT TESTED - hardware unavailable.",
+  "mobileLcpLab": "PASS; 3 runs; median 2342.38 ms; scores 96, 96, 97",
+  "publicSmokeCases": 96,
+  "matchingStaticFileHashes": 171,
+  "helperGuardRequestsPassed": 24,
+  "iphoneEvidence": "iphone-user-confirmation.json"
+}

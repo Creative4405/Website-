@@ -1,0 +1,9 @@
+{
+  "checks": [
+    "Shared schema, multiple services, cleaning-company conversation extraction, missing-only questions, safe field allowlist and disabled uploads",
+    "13 categories, required/contact validation, explicit review confirmation, reference and duplicate stability, branded support and acknowledgement emails, private configurable recipient and sales fallback, screenshot/JPEG/WebP/PDF processing, spoof/script/archive/size/CSRF/spam rejection, upload quotas, session isolation, private storage, attachment removal/expiry/acceptance deletion, SMTP retry, acknowledgement failure and uncertain-send suppression"
+  ],
+  "smtpFixtureMessages": 10,
+  "liveSMTPSent": false,
+  "inboxReceiptVerified": false
+}

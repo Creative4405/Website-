@@ -1,0 +1,111 @@
+{
+  "testId": "FCG-POSTDEPLOY-QA-20261019-ORDER1",
+  "startedAt": "2026-10-19T00:47:20.846279+00:00",
+  "method": "Authorised synthetic production review and single-submit requests; no real customer work or appointments. Four sends plus the earlier new-order test respect the five-per-hour production quota.",
+  "tests": [
+    {
+      "label": "Quotation / virtual assistant source",
+      "kind": "quotation",
+      "reviewHttp": 200,
+      "singleSubmitIntentAt": "2026-10-19T00:47:23.168024+00:00",
+      "submitHttp": 200,
+      "response": {
+        "accepted": true,
+        "reference": "FCG-ENQ-2026-B8A64FAF462DB1EBAE569D8DF48AE0B8"
+      },
+      "actualInboxMatches": [
+        {
+          "uid": "2846",
+          "subject": "NEW QUOTATION REQUEST | Other Services / Availability Enquiry | FCG Internal Release QA",
+          "to": "sales@futurecreativegroup.co.za",
+          "referencePresent": true,
+          "internalLabelPresent": true,
+          "messageIdSha256": "dddb7f89129dada8a95746c14c0a1b8d6f98bc476abeb0b66c3c9485f3e5464c"
+        }
+      ],
+      "actualPrimaryInboxReceipt": "PASS"
+    },
+    {
+      "label": "Consultation booking",
+      "kind": "booking",
+      "reviewHttp": 200,
+      "singleSubmitIntentAt": "2026-10-19T00:47:23.435599+00:00",
+      "submitHttp": 200,
+      "response": {
+        "accepted": true,
+        "reference": "FCG-BKG-2026-8CC9A1DA6AFF16916BA7626D3A3A3F68",
+        "status": "Request Received",
+        "acknowledgement": "accepted"
+      },
+      "actualInboxMatches": [
+        {
+          "uid": "2847",
+          "subject": "NEW BOOKING REQUEST | Website Design & Development | FCG Internal Booking QA",
+          "to": "sales@futurecreativegroup.co.za",
+          "referencePresent": true,
+          "internalLabelPresent": true,
+          "messageIdSha256": "cd33e8a341b99294361735d666719953f96a45c444f57f4a8dc045441cae7375"
+        },
+        {
+          "uid": "2848",
+          "subject": "Future Creative Group - Booking Request Received",
+          "to": "sales@futurecreativegroup.co.za",
+          "referencePresent": true,
+          "internalLabelPresent": false,
+          "messageIdSha256": "7529ed0bc84913165f31d3d4d0fd110e85403f76f11618cff1f2ab1cd5c2d01a"
+        }
+      ],
+      "actualPrimaryInboxReceipt": "PASS",
+      "actualAcknowledgementInboxReceipt": "PASS"
+    },
+    {
+      "label": "Website estimator",
+      "kind": "quotation",
+      "reviewHttp": 200,
+      "singleSubmitIntentAt": "2026-10-19T00:47:23.742287+00:00",
+      "submitHttp": 200,
+      "response": {
+        "accepted": true,
+        "reference": "FCG-ENQ-2026-972FECCB53074F47CF126492BA1B05AD"
+      },
+      "actualInboxMatches": [
+        {
+          "uid": "2849",
+          "subject": "WEBSITE ESTIMATE ENQUIRY | FCG Internal website Estimator QA",
+          "to": "sales@futurecreativegroup.co.za",
+          "referencePresent": true,
+          "internalLabelPresent": true,
+          "messageIdSha256": "1fee95aae3f8b77bede6556a3c61047ddc5469cfb346d3892b2b30221c3cb369"
+        }
+      ],
+      "actualPrimaryInboxReceipt": "PASS"
+    },
+    {
+      "label": "CCTV estimator",
+      "kind": "quotation",
+      "reviewHttp": 200,
+      "singleSubmitIntentAt": "2026-10-19T00:47:24.002544+00:00",
+      "submitHttp": 200,
+      "response": {
+        "accepted": true,
+        "reference": "FCG-ENQ-2026-7938CF96C9029B00D16DF07AB6665D9D"
+      },
+      "actualInboxMatches": [
+        {
+          "uid": "2850",
+          "subject": "CCTV ESTIMATE ENQUIRY | FCG Internal cctv Estimator QA",
+          "to": "sales@futurecreativegroup.co.za",
+          "referencePresent": true,
+          "internalLabelPresent": true,
+          "messageIdSha256": "5cee0a29d76f4a54b184bddc4f54a43095d32a5bcef500c57069a569334fc497"
+        }
+      ],
+      "actualPrimaryInboxReceipt": "PASS"
+    }
+  ],
+  "supportNewDelivery": "NOT TESTED after deployment; five-send quota respected. Earlier primary and attachment were confirmed by owner.",
+  "orderMessagesAfterDuplicateCheck": 2,
+  "finishedAt": "2026-10-19T00:47:24.946429+00:00",
+  "inboxRecheckedAt": "2026-10-19T00:50:08.647757+00:00",
+  "verificationNote": "Legacy message subjects do not include their references. Corrected read-only verification to search exact references in message text; no requests were resubmitted."
+}

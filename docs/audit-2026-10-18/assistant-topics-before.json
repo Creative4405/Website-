@@ -1,0 +1,703 @@
+[
+  {
+    "question": "Tell me about Future Creative Group",
+    "response": {
+      "text": "I don't have enough verified information to answer that confidently. Would you like me to forward your enquiry to our sales team?",
+      "actions": [
+        {
+          "label": "Request a Quotation",
+          "value": "Request a quotation"
+        },
+        {
+          "label": "Speak to Our Team",
+          "value": "Speak to our team"
+        }
+      ]
+    }
+  },
+  {
+    "question": "Website development",
+    "response": {
+      "text": "Business and corporate websites explain your services and generate enquiries. E-commerce websites add products, checkout and order management. FCG also offers redesign, rescue work, responsive design, SEO setup and custom features. Domains, hosting, email and ongoing maintenance can be scoped with your quote.\n\nWhat type of website do you need: a business site, an online store or a redesign?",
+      "links": [
+        {
+          "label": "Explore Website Development",
+          "url": "/services/website-development/"
+        }
+      ],
+      "actions": [
+        {
+          "label": "Packages & pricing",
+          "value": "Website Development prices"
+        },
+        {
+          "label": "Request a Quotation",
+          "value": "Request a quotation"
+        }
+      ]
+    }
+  },
+  {
+    "question": "CCTV installation",
+    "response": {
+      "text": "CCTV installation and maintenance, DVR/NVR systems, remote viewing, alarms, access control and intercoms. Published options include 4, 8, 16 and 32-channel systems and a Hikvision 4MP solar 4G camera. Equipment, cabling and installation scope depend on the site assessment.\n\nIs this for a home, office or larger property, and roughly how many cameras or entrances?",
+      "links": [
+        {
+          "label": "Explore CCTV & Security",
+          "url": "/services/security/"
+        }
+      ],
+      "actions": [
+        {
+          "label": "Packages & pricing",
+          "value": "CCTV & Security prices"
+        },
+        {
+          "label": "Request a Quotation",
+          "value": "Request a quotation"
+        }
+      ]
+    }
+  },
+  {
+    "question": "Alarm systems",
+    "response": {
+      "text": "CCTV installation and maintenance, DVR/NVR systems, remote viewing, alarms, access control and intercoms. Published options include 4, 8, 16 and 32-channel systems and a Hikvision 4MP solar 4G camera. Equipment, cabling and installation scope depend on the site assessment.\n\nIs this for a home, office or larger property, and roughly how many cameras or entrances?",
+      "links": [
+        {
+          "label": "Explore CCTV & Security",
+          "url": "/services/security/"
+        }
+      ],
+      "actions": [
+        {
+          "label": "Packages & pricing",
+          "value": "CCTV & Security prices"
+        },
+        {
+          "label": "Request a Quotation",
+          "value": "Request a quotation"
+        }
+      ]
+    }
+  },
+  {
+    "question": "Access control",
+    "response": {
+      "text": "CCTV installation and maintenance, DVR/NVR systems, remote viewing, alarms, access control and intercoms. Published options include 4, 8, 16 and 32-channel systems and a Hikvision 4MP solar 4G camera. Equipment, cabling and installation scope depend on the site assessment.\n\nIs this for a home, office or larger property, and roughly how many cameras or entrances?",
+      "links": [
+        {
+          "label": "Explore CCTV & Security",
+          "url": "/services/security/"
+        }
+      ],
+      "actions": [
+        {
+          "label": "Packages & pricing",
+          "value": "CCTV & Security prices"
+        },
+        {
+          "label": "Request a Quotation",
+          "value": "Request a quotation"
+        }
+      ]
+    }
+  },
+  {
+    "question": "Do you install gate motors?",
+    "response": {
+      "text": "I don't have enough verified information to answer that confidently. Would you like me to forward your enquiry to our sales team?",
+      "actions": [
+        {
+          "label": "Request a Quotation",
+          "value": "Request a quotation"
+        },
+        {
+          "label": "Speak to Our Team",
+          "value": "Speak to our team"
+        }
+      ]
+    }
+  },
+  {
+    "question": "IT support",
+    "response": {
+      "text": "Desktop and laptop troubleshooting, diagnostics, computer repairs, software installation, email support, printers, hardware configuration and business IT maintenance. Larger support scopes include server, backup, security and infrastructure guidance. Support contracts range from small teams to multi-site businesses.\n\nHow many devices need support, and what problem are you experiencing?",
+      "links": [
+        {
+          "label": "Explore IT Support",
+          "url": "/services/it-support/"
+        }
+      ],
+      "actions": [
+        {
+          "label": "Packages & pricing",
+          "value": "IT Support prices"
+        },
+        {
+          "label": "Request a Quotation",
+          "value": "Request a quotation"
+        }
+      ]
+    }
+  },
+  {
+    "question": "Networking",
+    "response": {
+      "text": "Wi-Fi installation, LAN and structured cabling, routers, switches, wireless access points, rack setup and network monitoring. Office network and multi-area coverage packages include assessment, configuration and handover. Equipment is selected and quoted for the site.\n\nWhat type of property is it, how many users need access, and where is coverage weak?",
+      "links": [
+        {
+          "label": "Explore Wi-Fi & Networking",
+          "url": "/services/networking/"
+        }
+      ],
+      "actions": [
+        {
+          "label": "Packages & pricing",
+          "value": "Wi-Fi & Networking prices"
+        },
+        {
+          "label": "Request a Quotation",
+          "value": "Request a quotation"
+        }
+      ]
+    }
+  },
+  {
+    "question": "Wi-Fi",
+    "response": {
+      "text": "Wi-Fi installation, LAN and structured cabling, routers, switches, wireless access points, rack setup and network monitoring. Office network and multi-area coverage packages include assessment, configuration and handover. Equipment is selected and quoted for the site.\n\nWhat type of property is it, how many users need access, and where is coverage weak?",
+      "links": [
+        {
+          "label": "Explore Wi-Fi & Networking",
+          "url": "/services/networking/"
+        }
+      ],
+      "actions": [
+        {
+          "label": "Packages & pricing",
+          "value": "Wi-Fi & Networking prices"
+        },
+        {
+          "label": "Request a Quotation",
+          "value": "Request a quotation"
+        }
+      ]
+    }
+  },
+  {
+    "question": "Do you install fibre?",
+    "response": {
+      "text": "I don't have enough verified information to answer that confidently. Would you like me to forward your enquiry to our sales team?",
+      "actions": [
+        {
+          "label": "Request a Quotation",
+          "value": "Request a quotation"
+        },
+        {
+          "label": "Speak to Our Team",
+          "value": "Speak to our team"
+        }
+      ]
+    }
+  },
+  {
+    "question": "Hosting",
+    "response": {
+      "text": "FCG Cloud provides website hosting, domain registration, DNS, SSL and professional domain-based business email. Email setup, migration requirements, renewals and ongoing maintenance can be discussed with the team. Current hosting and email prices are maintained on FCG Cloud.\n\nDo you need website hosting, email accounts, a domain or help with an existing service?",
+      "links": [
+        {
+          "label": "Explore Hosting & Business Email",
+          "url": "/services/cloud-hosting/"
+        }
+      ],
+      "actions": [
+        {
+          "label": "Packages & pricing",
+          "value": "Hosting & Business Email prices"
+        },
+        {
+          "label": "Request a Quotation",
+          "value": "Request a quotation"
+        }
+      ]
+    }
+  },
+  {
+    "question": "Business email",
+    "response": {
+      "text": "FCG Cloud provides website hosting, domain registration, DNS, SSL and professional domain-based business email. Email setup, migration requirements, renewals and ongoing maintenance can be discussed with the team. Current hosting and email prices are maintained on FCG Cloud.\n\nDo you need website hosting, email accounts, a domain or help with an existing service?",
+      "links": [
+        {
+          "label": "Explore Hosting & Business Email",
+          "url": "/services/cloud-hosting/"
+        }
+      ],
+      "actions": [
+        {
+          "label": "Packages & pricing",
+          "value": "Hosting & Business Email prices"
+        },
+        {
+          "label": "Request a Quotation",
+          "value": "Request a quotation"
+        }
+      ]
+    }
+  },
+  {
+    "question": "VoIP",
+    "response": {
+      "text": "Business landlines, usage-based or unlimited VoIP lines, SIP trunks and hosted switchboards. Cloud PBX supports extensions, call routing, IVR, ring groups and queues. Phones, internet, on-site installation and call recording are quoted separately.\n\nHow many telephone users or extensions do you need, and do you want to keep an existing number?",
+      "links": [
+        {
+          "label": "Explore VoIP Solutions",
+          "url": "/services/voip/"
+        }
+      ],
+      "actions": [
+        {
+          "label": "Packages & pricing",
+          "value": "VoIP Solutions prices"
+        },
+        {
+          "label": "Request a Quotation",
+          "value": "Request a quotation"
+        }
+      ]
+    }
+  },
+  {
+    "question": "Graphic design",
+    "response": {
+      "text": "Logo and graphic design, corporate branding, company profiles, promotional designs, business stationery, social media, SEO, PPC, email and content marketing. Software development and business systems are also listed under IT services; custom scope needs a quotation.\n\nDo you need a brand identity, design materials or ongoing marketing support?",
+      "links": [
+        {
+          "label": "Explore Digital Marketing",
+          "url": "/services/branding-digital/"
+        }
+      ],
+      "actions": [
+        {
+          "label": "Packages & pricing",
+          "value": "Digital Marketing prices"
+        },
+        {
+          "label": "Request a Quotation",
+          "value": "Request a quotation"
+        }
+      ]
+    }
+  },
+  {
+    "question": "Digital marketing",
+    "response": {
+      "text": "Logo and graphic design, corporate branding, company profiles, promotional designs, business stationery, social media, SEO, PPC, email and content marketing. Software development and business systems are also listed under IT services; custom scope needs a quotation.\n\nDo you need a brand identity, design materials or ongoing marketing support?",
+      "links": [
+        {
+          "label": "Explore Digital Marketing",
+          "url": "/services/branding-digital/"
+        }
+      ],
+      "actions": [
+        {
+          "label": "Packages & pricing",
+          "value": "Digital Marketing prices"
+        },
+        {
+          "label": "Request a Quotation",
+          "value": "Request a quotation"
+        }
+      ]
+    }
+  },
+  {
+    "question": "Software development",
+    "response": {
+      "text": "Desktop and laptop troubleshooting, diagnostics, computer repairs, software installation, email support, printers, hardware configuration and business IT maintenance. Larger support scopes include server, backup, security and infrastructure guidance. Support contracts range from small teams to multi-site businesses.\n\nHow many devices need support, and what problem are you experiencing?",
+      "links": [
+        {
+          "label": "Explore IT Support",
+          "url": "/services/it-support/"
+        }
+      ],
+      "actions": [
+        {
+          "label": "Packages & pricing",
+          "value": "IT Support prices"
+        },
+        {
+          "label": "Request a Quotation",
+          "value": "Request a quotation"
+        }
+      ]
+    }
+  },
+  {
+    "question": "Our Projects",
+    "response": {
+      "text": "Explore selected website projects delivered by Future Creative Group. Choose a project to see its purpose and the services delivered.",
+      "actions": [
+        {
+          "label": "CM Alarm Security",
+          "value": "CM Alarm Security project"
+        },
+        {
+          "label": "Muhluri Bee Holdings",
+          "value": "Muhluri Bee Holdings project"
+        },
+        {
+          "label": "FCG Cloud Hosting Platform",
+          "value": "FCG Cloud Hosting Platform project"
+        },
+        {
+          "label": "SK View Supplier",
+          "value": "SK View Supplier project"
+        },
+        {
+          "label": "Xikalichani Brands",
+          "value": "Xikalichani Brands project"
+        },
+        {
+          "label": "Ntsako Innovative",
+          "value": "Ntsako Innovative project"
+        }
+      ],
+      "links": [
+        {
+          "label": "Our Projects",
+          "url": "/projects/"
+        }
+      ]
+    }
+  },
+  {
+    "question": "What does an unsupported vehicle camera cost?",
+    "response": {
+      "text": "Here are the published cctv & security options.",
+      "packages": [
+        {
+          "id": "cctv-packages-0",
+          "service": "security",
+          "name": "4CH Starter CCTV Package",
+          "price": "From R4,999 once-off",
+          "description": "Starter CCTV package for small premises.",
+          "includes": [
+            "4 Channel DVR/NVR system",
+            "Up to 4 CCTV cameras",
+            "Indoor/outdoor camera setup",
+            "Mobile phone remote viewing setup",
+            "Basic motion detection",
+            "Night vision support",
+            "Standard cabling and installation",
+            "DVR/NVR configuration",
+            "Client handover and basic training"
+          ],
+          "bestFor": "",
+          "terms": "Published starting prices; final scope and any extras are confirmed in a written quotation. VAT treatment must be confirmed where not stated.",
+          "source": "/packages/cctv-packages.html",
+          "verifiedOn": "2026-10-15",
+          "reviewAfter": "2027-01-15",
+          "status": "published"
+        },
+        {
+          "id": "cctv-packages-1",
+          "service": "security",
+          "name": "8CH Business CCTV Package",
+          "price": "From R8,999 once-off",
+          "description": "Business CCTV coverage for multiple areas.",
+          "includes": [
+            "8 Channel DVR/NVR system",
+            "Up to 8 CCTV cameras",
+            "Indoor/outdoor camera setup",
+            "Mobile remote viewing",
+            "Motion detection configuration",
+            "Night vision support",
+            "Multiple area coverage",
+            "Client handover and basic training"
+          ],
+          "bestFor": "",
+          "terms": "Published starting prices; final scope and any extras are confirmed in a written quotation. VAT treatment must be confirmed where not stated.",
+          "source": "/packages/cctv-packages.html",
+          "verifiedOn": "2026-10-15",
+          "reviewAfter": "2027-01-15",
+          "status": "published"
+        },
+        {
+          "id": "cctv-packages-2",
+          "service": "security",
+          "name": "16CH Advanced CCTV Package",
+          "price": "From R16,999 once-off",
+          "description": "Advanced CCTV package for larger properties.",
+          "includes": [
+            "16 Channel DVR/NVR system",
+            "Up to 16 CCTV cameras",
+            "Mobile and desktop viewing",
+            "Multiple zone monitoring",
+            "Motion detection",
+            "User account setup",
+            "Professional cable management",
+            "System training"
+          ],
+          "bestFor": "",
+          "terms": "Published starting prices; final scope and any extras are confirmed in a written quotation. VAT treatment must be confirmed where not stated.",
+          "source": "/packages/cctv-packages.html",
+          "verifiedOn": "2026-10-15",
+          "reviewAfter": "2027-01-15",
+          "status": "published"
+        },
+        {
+          "id": "cctv-packages-3",
+          "service": "security",
+          "name": "32CH Enterprise CCTV Package",
+          "price": "From R29,999 once-off",
+          "description": "Enterprise CCTV coverage for multi-zone security.",
+          "includes": [
+            "32 Channel DVR/NVR system",
+            "Up to 32 CCTV cameras",
+            "Mobile, desktop and multi-user viewing",
+            "Advanced motion detection",
+            "Multi-zone surveillance",
+            "User access control",
+            "Network configuration support",
+            "Security layout planning",
+            "Full system training"
+          ],
+          "bestFor": "",
+          "terms": "Published starting prices; final scope and any extras are confirmed in a written quotation. VAT treatment must be confirmed where not stated.",
+          "source": "/packages/cctv-packages.html",
+          "verifiedOn": "2026-10-15",
+          "reviewAfter": "2027-01-15",
+          "status": "published"
+        },
+        {
+          "id": "cctv-packages-4",
+          "service": "security",
+          "name": "CCTV Once-Off Maintenance",
+          "price": "From R550",
+          "description": "A practical CCTV health check and maintenance visit.",
+          "includes": [
+            "Camera cleaning",
+            "Camera angle adjustment",
+            "DVR/NVR health check",
+            "Recording check",
+            "Power supply inspection",
+            "Cable and connector inspection",
+            "Mobile app connection check",
+            "Fault diagnosis",
+            "System performance report"
+          ],
+          "bestFor": "",
+          "terms": "Published starting prices; final scope and any extras are confirmed in a written quotation. VAT treatment must be confirmed where not stated.",
+          "source": "/packages/cctv-packages.html",
+          "verifiedOn": "2026-10-15",
+          "reviewAfter": "2027-01-15",
+          "status": "published"
+        },
+        {
+          "id": "cctv-packages-5",
+          "service": "security",
+          "name": "CCTV Monthly Maintenance Plan",
+          "price": "From R450/month",
+          "description": "Ongoing maintenance support for CCTV systems.",
+          "includes": [
+            "Scheduled CCTV system checks",
+            "Remote viewing support",
+            "Recording status checks",
+            "Basic fault diagnosis",
+            "Priority support",
+            "Maintenance report",
+            "Upgrade recommendations"
+          ],
+          "bestFor": "",
+          "terms": "Published starting prices; final scope and any extras are confirmed in a written quotation. VAT treatment must be confirmed where not stated.",
+          "source": "/packages/cctv-packages.html",
+          "verifiedOn": "2026-10-15",
+          "reviewAfter": "2027-01-15",
+          "status": "published"
+        },
+        {
+          "id": "cctv-packages-6",
+          "service": "security",
+          "name": "Hikvision 4MP Solar 4G PT Security Camera",
+          "price": "R4,500 including installation",
+          "description": "Perfect for homes, farms, businesses and remote sites where power or Wi-Fi may not be available.",
+          "includes": [
+            "4MP high resolution",
+            "4G LTE connectivity",
+            "Solar powered",
+            "Day and night protection",
+            "Pan and tilt function",
+            "Human detection",
+            "Two-way audio",
+            "Weather resistant/IP66",
+            "Mobile viewing setup"
+          ],
+          "bestFor": "",
+          "terms": "Published starting prices; final scope and any extras are confirmed in a written quotation. VAT treatment must be confirmed where not stated.",
+          "source": "/packages/cctv-packages.html",
+          "verifiedOn": "2026-10-15",
+          "reviewAfter": "2027-01-15",
+          "status": "published"
+        },
+        {
+          "id": "cctv-packages-7",
+          "service": "security",
+          "name": "Optional CCTV Monitor Add-Ons",
+          "price": "From R1,500 once-off",
+          "description": "Add a dedicated monitor to view your CCTV system on-site.",
+          "includes": [
+            "22” Monitor — R1,500 once-off",
+            "27” Monitor — R2,899 once-off",
+            "32” Monitor — R2,950 once-off, Best Seller"
+          ],
+          "bestFor": "",
+          "terms": "Published starting prices; final scope and any extras are confirmed in a written quotation. VAT treatment must be confirmed where not stated.",
+          "source": "/packages/cctv-packages.html",
+          "verifiedOn": "2026-10-15",
+          "reviewAfter": "2027-01-15",
+          "status": "published"
+        },
+        {
+          "id": "access-control-intercom-0",
+          "service": "security",
+          "name": "Basic Intercom Installation",
+          "price": "From R1,500 once-off",
+          "description": "Simple communication for small entrances and access points.",
+          "includes": [
+            "Audio intercom setup",
+            "Entrance communication support",
+            "Basic wiring and installation guidance",
+            "System testing",
+            "Client handover"
+          ],
+          "bestFor": "Best for: Homes, small offices and small business entrances",
+          "terms": "Published starting prices; final scope and any extras are confirmed in a written quotation. VAT treatment must be confirmed where not stated.",
+          "source": "/packages/access-control-intercom.html",
+          "verifiedOn": "2026-10-15",
+          "reviewAfter": "2027-01-15",
+          "status": "published"
+        },
+        {
+          "id": "access-control-intercom-1",
+          "service": "security",
+          "name": "Video Intercom Solution",
+          "price": "From R3,500 once-off",
+          "description": "Video entry communication for controlled entrances.",
+          "includes": [
+            "Video intercom installation",
+            "Indoor monitor setup where applicable",
+            "Gate/door communication",
+            "Basic access trigger support",
+            "Mobile app setup where supported",
+            "User training"
+          ],
+          "bestFor": "Best for: Offices, gates and controlled entrances",
+          "terms": "Published starting prices; final scope and any extras are confirmed in a written quotation. VAT treatment must be confirmed where not stated.",
+          "source": "/packages/access-control-intercom.html",
+          "verifiedOn": "2026-10-15",
+          "reviewAfter": "2027-01-15",
+          "status": "published"
+        },
+        {
+          "id": "access-control-intercom-2",
+          "service": "security",
+          "name": "Biometric Access Control Setup",
+          "price": "From R4,500 once-off",
+          "description": "Staff access control for restricted areas and controlled doors.",
+          "includes": [
+            "Biometric reader installation",
+            "User enrolment support",
+            "Access level setup",
+            "Door lock or magnetic lock integration where applicable",
+            "Basic reporting guidance",
+            "System handover"
+          ],
+          "bestFor": "Best for: Offices, staff entrances and restricted areas",
+          "terms": "Published starting prices; final scope and any extras are confirmed in a written quotation. VAT treatment must be confirmed where not stated.",
+          "source": "/packages/access-control-intercom.html",
+          "verifiedOn": "2026-10-15",
+          "reviewAfter": "2027-01-15",
+          "status": "published"
+        },
+        {
+          "id": "access-control-intercom-3",
+          "service": "security",
+          "name": "RFID/Card Access Control",
+          "price": "From R3,999 once-off",
+          "description": "Card or tag based access for commercial entry points.",
+          "includes": [
+            "RFID/card reader setup",
+            "Staff card/tag setup",
+            "Door/gate access configuration",
+            "Basic user management",
+            "Testing and handover"
+          ],
+          "bestFor": "Best for: Offices, schools and commercial access points",
+          "terms": "Published starting prices; final scope and any extras are confirmed in a written quotation. VAT treatment must be confirmed where not stated.",
+          "source": "/packages/access-control-intercom.html",
+          "verifiedOn": "2026-10-15",
+          "reviewAfter": "2027-01-15",
+          "status": "published"
+        },
+        {
+          "id": "access-control-intercom-4",
+          "service": "security",
+          "name": "Business Access Control System",
+          "price": "Custom Quote",
+          "description": "A multi-point solution for businesses with several controlled entrances.",
+          "includes": [
+            "Multiple reader setup",
+            "Access zones",
+            "User groups",
+            "Visitor entry planning",
+            "Door/gate control",
+            "Basic reporting",
+            "Network integration where required",
+            "Documentation and training"
+          ],
+          "bestFor": "Best for: Businesses with multiple access points",
+          "terms": "Published starting prices; final scope and any extras are confirmed in a written quotation. VAT treatment must be confirmed where not stated.",
+          "source": "/packages/access-control-intercom.html",
+          "verifiedOn": "2026-10-15",
+          "reviewAfter": "2027-01-15",
+          "status": "published"
+        },
+        {
+          "id": "access-control-intercom-5",
+          "service": "security",
+          "name": "Estate / Commercial Entry Solution",
+          "price": "Custom Quote",
+          "description": "Site-specific access planning for larger premises and estates.",
+          "includes": [
+            "Site assessment",
+            "Multi-entry access planning",
+            "Intercom integration",
+            "Visitor management planning",
+            "Gate and pedestrian access support",
+            "CCTV integration guidance",
+            "Support and maintenance planning"
+          ],
+          "bestFor": "Best for: Estates, warehouses, schools and larger premises",
+          "terms": "Published starting prices; final scope and any extras are confirmed in a written quotation. VAT treatment must be confirmed where not stated.",
+          "source": "/packages/access-control-intercom.html",
+          "verifiedOn": "2026-10-15",
+          "reviewAfter": "2027-01-15",
+          "status": "published"
+        }
+      ],
+      "links": [
+        {
+          "label": "Calculate CCTV Estimate",
+          "url": "/price-estimator/?type=cctv"
+        }
+      ],
+      "actions": [
+        {
+          "label": "Request a Quotation",
+          "value": "Request a quotation"
+        }
+      ]
+    }
+  }
+]

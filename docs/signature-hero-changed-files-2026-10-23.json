@@ -1,0 +1,377 @@
+{
+  "backup": {
+    "file": "C:\\Users\\admin\\.codex\\private\\fcg-signature-hero-20261023\\before-signature-hero.zip",
+    "files": 1206,
+    "bytes": 96066903,
+    "sha256": "aeb85a2d7fe386c7a04c9f1f6eb6a9f5c9c0b78f499c23901fb1aab8560586ba",
+    "crc": "PASS",
+    "type": "Local development backup, not a current hosting backup"
+  },
+  "modifiedExisting": [
+    {
+      "file": "assets/hero-slider.js",
+      "beforeSha256": "494ed927010bb387dbd42f3109fefd2092ec9384e4b69202e45020898a61cb8b",
+      "afterSha256": "750c0c5338c52bd18ede52b9388ed9bd0a150548bcc72540da0ab0eca738c042",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/homepage-bundle.css",
+      "beforeSha256": "3396ef98a8e9b843f0b5c4ecf545e6b5c9ee4a120a831273bd2fefe135e55408",
+      "afterSha256": "cb797f937b6866f42092915df9b5d85597d87163b75d8424990b2e10b8ca4e5c",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/homepage-bundle.optimized.css",
+      "beforeSha256": "82366252f6d8625f7c90bdb2e8f3d595dca7aff4eec7cbb9ab6ea780324dbc1b",
+      "afterSha256": "a74fb8fe32a42db8aca9ad4a6a93428fabbb7c5b02f53f8dcb8c26ffbcd29f6c",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/homepage2.css",
+      "beforeSha256": "8ff2f017092fcb0de43a00d7fdff3ce9b41e025d00744d52503e2e67cd196e8a",
+      "afterSha256": "366e4ef69fc9d73fcf5bf85c723030580277dd99d9728794a93bd3e473be0038",
+      "publicUpdate": true
+    },
+    {
+      "file": "index.html",
+      "beforeSha256": "9fe93785f816d854e2441b3232c4fc9edf662c6989beeca14c89f908206869dc",
+      "afterSha256": "cdc52bd973a47b1e14887c19a62dfdc44eca45cbcc5024ee150b077c746f455e",
+      "publicUpdate": true
+    },
+    {
+      "file": "package.json",
+      "beforeSha256": "e01be71c06131956fa1021654f7d96d70a9a9bfbc6480699f209cec902248ade",
+      "afterSha256": "5ac6958b0a071c61495edb1e7a650840899caae17053cf9241f55cc40642fea9",
+      "publicUpdate": false
+    },
+    {
+      "file": "scripts/build-hero-images.py",
+      "beforeSha256": "0c4084c5500d4f3598df62f94363feaae56b041d4ecf6db85948c6b0b8eccfce",
+      "afterSha256": "33365047ff9254c152aaee39b8f483f31863d6e7ac4ebf186a95492e47268484",
+      "publicUpdate": false
+    },
+    {
+      "file": "scripts/build-homepage.mjs",
+      "beforeSha256": "f3aaf6f57c85f697deea977a7cf5cdaed96ccf90e5c19cbb3893d44ca595b0ca",
+      "afterSha256": "733b6b6d84958bbfe461fb781310a4d00512b0db2e98df2ed282f2b305968e82",
+      "publicUpdate": false
+    },
+    {
+      "file": "scripts/hero-slider.mjs",
+      "beforeSha256": "9fb27d766da68d316e1f37749d769d582c56435cedcf96e31186564f6752ce32",
+      "afterSha256": "b90173f73c3e082bf6267c69787348eead538c4af9e91e68fa986e298830888e",
+      "publicUpdate": false
+    },
+    {
+      "file": "scripts/test-hero-slider.mjs",
+      "beforeSha256": "418db25a3cde2c6387a2f29c93b0f322a8a588e40b2806e1653163a79fb4d2e7",
+      "afterSha256": "f0ccc2e43cb75927053246c9db2626bd053cf656197b97672e91d5a1fdffe23b",
+      "publicUpdate": false
+    },
+    {
+      "file": "src/hero-imagery.json",
+      "beforeSha256": "57bc4dc113f525f80faaf002564b0ebadfb774374fcfd63488fdaf35def709d6",
+      "afterSha256": "8fe91eab8cd962b11727ebb419125e61bae77d910bdda55497b508eb0daae06e",
+      "publicUpdate": false
+    },
+    {
+      "file": "src/hero-slides.json",
+      "beforeSha256": "eb07d9ebea8f5de067c3a82c09da04b5fe65accab65df1c886db27583092f964",
+      "afterSha256": "e492152ff7e4f4e227e8a1b0c4dd754b042dc9db987aa5f4c701bc91f3ce0a7e",
+      "publicUpdate": false
+    },
+    {
+      "file": "src/seo-state.json",
+      "beforeSha256": "f17ca2c9ad00418fb28455347caee48cbf5b7c8f327979bcbb4f5fcde004ad85",
+      "afterSha256": "87a0f27a9b46372a980656b8cb9c3ec0c4e0f81a1411f41c3f46e970dd169376",
+      "publicUpdate": false
+    }
+  ],
+  "created": [
+    {
+      "file": "assets/hero/20261023-signature/cloud-desktop-1440.avif",
+      "sha256": "af67a7d24dae87e74865d538391e7157b4e0af235c436980433bdda48706c8e4",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023-signature/cloud-desktop-1440.webp",
+      "sha256": "2150efecd13970cabdd1017cd89cef979a81ead97386d2f7cfcb62cce0e28bbc",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023-signature/cloud-desktop-1920.avif",
+      "sha256": "a3e4f395f812ca295029907ab708035efc7ff8118bcc6a80faff323327fc2b05",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023-signature/cloud-desktop-1920.webp",
+      "sha256": "f2280ff3cf7b1d2994016fd999c35fe8cae0a29fcbf075f54b007e0811da8b2b",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023-signature/cloud-desktop-960.avif",
+      "sha256": "1968761ea4f5182428543d878bd964e6ac88938fe0cdca46d1016962cb729aec",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023-signature/cloud-desktop-960.webp",
+      "sha256": "d94786dbc16b718c4daeeefd0b37c87616c16de86c5723115671456487a825fb",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023-signature/cloud-mobile-480.avif",
+      "sha256": "78adc4bff91efa5400b0740fde6e532714eceac40078dd8a8edc51791a0705fa",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023-signature/cloud-mobile-480.webp",
+      "sha256": "c0bbcb418de2837d76329f4ebe824cfc35821c7a097951951fa9e820fe132347",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023-signature/cloud-mobile-720.avif",
+      "sha256": "238a97442c6b4d1f00c9153a807eb18085ae59c7f9aca46e8e33347f98e6de55",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023-signature/cloud-mobile-720.webp",
+      "sha256": "ba61a501dfcfe47381d956589bf415cb0b8b65324f8982cc67b9c814b2d0741d",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023-signature/corporate-desktop-1440.avif",
+      "sha256": "4bc9386b94bc652bf1233983ea7a5ef395f9228f75b83752958f8909d3ff97a1",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023-signature/corporate-desktop-1440.webp",
+      "sha256": "523eea57af0092dee08a6155ab8d268754a7e1c72c8ad7334522c8f4a9883fa3",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023-signature/corporate-desktop-1920.avif",
+      "sha256": "c9677883d97a48521501a93e9b63b18857fc54d030cada804b8f677c01bf32e0",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023-signature/corporate-desktop-1920.webp",
+      "sha256": "cdf6d33a9ee73f9eb28c535b55fa6d12b11a833c88bedaa174e6b0457f5cbe21",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023-signature/corporate-desktop-960.avif",
+      "sha256": "d26d385ce055f5b9f0fae80902179ff305a34b7d274bb9a95592d687a1668037",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023-signature/corporate-desktop-960.webp",
+      "sha256": "15a03a265c58a9ccb92cf53c7a22df605b36d1a83ddfa664c9ca9088ea933c57",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023-signature/corporate-mobile-480.avif",
+      "sha256": "84dd628d4bc16a920a62ea0ef207cdef89e69fc94f3e03a1902ccde70b3326ff",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023-signature/corporate-mobile-480.webp",
+      "sha256": "07c242c89874eeacdedf990c16ab0cd4d1769c97c12e407f66acbcd19128c5b3",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023-signature/corporate-mobile-720.avif",
+      "sha256": "d681111cfa189bad40f09cc6c2542bcabafad8cb9c817ef08b20b12f4bb0e995",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023-signature/corporate-mobile-720.webp",
+      "sha256": "3ca54e911c28b4d577f73fe76146d38f8c32b13578f5e60e208ced554e42361a",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023-signature/credits.json",
+      "sha256": "bacda517a4fbcbf576937279b0868a77740e6baf30fcb772407acc828190ed23",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023-signature/network-desktop-1440.avif",
+      "sha256": "3d5681956a2c46e2036c574cd344179b6339fd39e76fde7ebe9d0d46040a60ad",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023-signature/network-desktop-1440.webp",
+      "sha256": "122577fe90c0c5fdf445c73eb5a78f5aa9321ccdca30b03716cdea978ebfc08c",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023-signature/network-desktop-1920.avif",
+      "sha256": "9fdb94939a2a0f88638b75f59c1c5204941ccca99af3c510e3dee911e4bcf6f6",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023-signature/network-desktop-1920.webp",
+      "sha256": "f42bb307a2392b5403702a762606af60fbda12d34ccd22c342798ece7cafa0ae",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023-signature/network-desktop-960.avif",
+      "sha256": "b2e9d2625528d3f2078966837f31f3d6f096aded12553da48abbf59339297b05",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023-signature/network-desktop-960.webp",
+      "sha256": "0bd4a71a3da9a965090b702cbdb69a669f0684c74fe8d1f10f330e81f212e761",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023-signature/network-mobile-480.avif",
+      "sha256": "18b99f5665d6adce9c00aeacdb3987ff0cb8cfeb504a1376dfe0543c7b1ef763",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023-signature/network-mobile-480.webp",
+      "sha256": "e478341024c258c330cc8a6fff2b65b0c87fb8395e7210e7e4a2fc62f01e274d",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023-signature/network-mobile-720.avif",
+      "sha256": "ba3b6c899c32ec62d6265d88d55ae1af56160d373406cd3613a9527235311dd3",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023-signature/network-mobile-720.webp",
+      "sha256": "82d53de5b6dc83df006125f287cd1e7d6589621642e956d82e402b55baa03ff5",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023-signature/security-desktop-1440.avif",
+      "sha256": "1b0b375d321570c53c43b70dcee2755cc92e330df2320cfc1a8501ec7f084f8b",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023-signature/security-desktop-1440.webp",
+      "sha256": "b82c98a926536b13b604f82dbe4bf8fa54071d9412010d379f4ec870b4ece102",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023-signature/security-desktop-1920.avif",
+      "sha256": "6341979ccbb374cf90afe0f5d7d6ac7fcc252f2d88fd00949f3c88c784daad5e",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023-signature/security-desktop-1920.webp",
+      "sha256": "df6e41d32a08ff55694f0c2853f8e4cb9346f047bc2348d3713a7d471404c276",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023-signature/security-desktop-960.avif",
+      "sha256": "e6f868b143409000ad68e45a6759fe3af8c9c3ae840efd323962f0523b093b0f",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023-signature/security-desktop-960.webp",
+      "sha256": "0da9a20b8a3af4129ad24ff14f100b2317ecce32c3f194dd2d68a54c3132164e",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023-signature/security-mobile-480.avif",
+      "sha256": "71384e4a827dc0060c5519a3d066114be9d21d904e07c731f4ed1ea69ad0403a",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023-signature/security-mobile-480.webp",
+      "sha256": "ae65d2f4e6ba89feca93931824974d23668dd1022e17a5fbf1a5ad07787b46cc",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023-signature/security-mobile-720.avif",
+      "sha256": "351e68cfcf703b42a8958047ebfea4287ac1f236c829f1f81fbcf901316ff8f3",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023-signature/security-mobile-720.webp",
+      "sha256": "f28548f4a69106c101562cf692d985594de139c996ae1b62c6449b441ed85509",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023-signature/website-desktop-1440.avif",
+      "sha256": "5c45d9039a5a59e70d43c3ab818327b824d1bbe1d908e5e2af7b5a92316327a9",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023-signature/website-desktop-1440.webp",
+      "sha256": "8f3121c837dac35e6f8cfd53db4404d07b9162df79d682d2b84d95c83e363636",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023-signature/website-desktop-1920.avif",
+      "sha256": "0ff6230745f2ca65b918072ff1c6fc1eb52ba7f08a9f4983110a42745bd91381",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023-signature/website-desktop-1920.webp",
+      "sha256": "7a16122a00d9d4d480c6dbb0de9699f1d3aa572bb102c9c40fe92d5fb1f75ba8",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023-signature/website-desktop-960.avif",
+      "sha256": "8b6192bf7833f916c239c2991d843514ff99c1a7a1404b078af431f3936e6d39",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023-signature/website-desktop-960.webp",
+      "sha256": "6f4a37927f90b72495e91ae88ad18fc2661202f179bfa8db5ea93c9e1f22b07e",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023-signature/website-mobile-480.avif",
+      "sha256": "0cf272fa9560bde70f1a07b56e8d2eb4e4b0c0accaa8077dcf93d4861fb2c3e8",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023-signature/website-mobile-480.webp",
+      "sha256": "e7499642a0b05dc6eb40bc3650d0f15331b0a26d95e4fc86e2167d3655e9867b",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023-signature/website-mobile-720.avif",
+      "sha256": "a7500b7801ae14e35e0acafa36bc48e5ada8c3ac245fb72a32fe66c694eb749c",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023-signature/website-mobile-720.webp",
+      "sha256": "51e999f526da90ed6d59330edf7f0b9387cef05f819beeff852f70f0b55edc1d",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/performance/styles-2b83e9f0aaa13f4c.css",
+      "sha256": "2b83e9f0aaa13f4cdadba83f01382839073033ab2bf9def2fb2ee98bb7efae04",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/performance/styles-9015399c18ff10c2.css",
+      "sha256": "9015399c18ff10c25cd609cea47eada59bf3f9e6fae81f7a45abcb00a2d1a36a",
+      "publicUpdate": false
+    },
+    {
+      "file": "scripts/package-signature-hero.py",
+      "sha256": "faaf66f6c27fc082386d14193f7824f86000402dd041bd272910c2bf964d7423",
+      "publicUpdate": false
+    },
+    {
+      "file": "scripts/test-signature-hero-package.mjs",
+      "sha256": "2514a0e6b49b8b7d6f7ebaafeeea2b5313d2bc0bb865bf5091d9296bda8f4419",
+      "publicUpdate": false
+    },
+    {
+      "file": "scripts/test-signature-hero.mjs",
+      "sha256": "2053b5b83ae9efb66f4876ddb5f9707bc6c95917ce920478fd8d4a8e2ac34e33",
+      "publicUpdate": false
+    }
+  ],
+  "generatedDocumentation": [
+    "FCG_SIGNATURE_HERO_REDESIGN_REPORT.md",
+    "docs/signature-hero-changed-files-2026-10-23.json"
+  ],
+  "deletions": []
+}

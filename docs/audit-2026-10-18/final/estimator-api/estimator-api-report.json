@@ -1,0 +1,9 @@
+{
+  "checks": [
+    "Shared schema, multiple services, cleaning-company conversation extraction, missing-only questions, safe field allowlist and disabled uploads",
+    "Server recalculation, malformed/price/answer tamper rejection, source attribution, changed-price review invalidation, status after price change, duplicate prevention across price revisions, two branded estimate emails, linked assessment booking, safe retry, uncertain SMTP suppression, no PII in dedupe storage"
+  ],
+  "smtpFixtureMessages": 5,
+  "liveSMTPAttempted": false,
+  "inboxReceiptVerified": false
+}

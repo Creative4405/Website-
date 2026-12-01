@@ -1,0 +1,104 @@
+{
+  "quote": [
+    "quote",
+    "quotation",
+    "estimate",
+    "enquiry",
+    "enquire",
+    "get a proposal"
+  ],
+  "price": [
+    "price",
+    "pricing",
+    "cost",
+    "how much",
+    "package",
+    "packages",
+    "rate",
+    "rates",
+    "monthly",
+    "budget",
+    "cheapest"
+  ],
+  "team": [
+    "speak to",
+    "human",
+    "contact",
+    "whatsapp",
+    "call you",
+    "sales team",
+    "talk to"
+  ],
+  "projects": [
+    "portfolio",
+    "projects",
+    "previous work",
+    "examples",
+    "showcase",
+    "past work"
+  ],
+  "company": [
+    "about you",
+    "your company",
+    "who are you",
+    "company background",
+    "about fcg",
+    "tell me about future creative group",
+    "about future creative group",
+    "what is future creative group",
+    "future creative group company information"
+  ],
+  "greeting": [
+    "hi",
+    "hello",
+    "hey",
+    "good morning",
+    "good afternoon"
+  ],
+  "thanks": [
+    "thanks",
+    "thank you",
+    "thankyou"
+  ],
+  "recommend": [
+    "recommend",
+    "best for",
+    "suitable",
+    "suggest",
+    "which package"
+  ],
+  "order": [
+    "order",
+    "checkout",
+    "basket",
+    "buy"
+  ],
+  "reviews": [
+    "client reviews",
+    "customer reviews",
+    "testimonials",
+    "customer feedback",
+    "client feedback",
+    "leave a review",
+    "submit a review",
+    "share my experience",
+    "share your experience",
+    "verified reviews",
+    "google reviews"
+  ],
+  "successStories": [
+    "success stories",
+    "client success",
+    "case studies",
+    "case study"
+  ],
+  "managedServices": [
+    "managed services",
+    "maintenance agreement",
+    "maintenance contract",
+    "monthly it support",
+    "monthly website maintenance",
+    "maintain my cctv",
+    "maintain my website"
+  ]
+}

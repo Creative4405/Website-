@@ -1,0 +1,377 @@
+/* Connected Systems — the maintained flagship homepage design layer. */
+.hp-nexus,.hp-nexus .hp2 { --hp-bg:#07141f; --hp-soft:#0c202e; --hp-panel:#102b3b; --hp-ink:#edf6fa; --hp-copy:#aec7d4; --hp-accent:#8bdfeb; --hp-line:#a1c8d12b; --nexus-ease:cubic-bezier(.22,1,.36,1); background:var(--hp-bg); }
+html.light .hp-nexus,html.light .hp-nexus .hp2 { --hp-bg:#f4f7f8; --hp-soft:#e9f0f3; --hp-panel:#fff; --hp-ink:#0d2b3e; --hp-copy:#466477; --hp-accent:#086b83; --hp-line:#1b4b6729; }
+.hp-nexus .hp2 { background:var(--hp-bg); color:var(--hp-copy); }
+.hp-nexus,.hp-nexus .hp2 { transition:background-color .22s,color .22s; }
+.hp-nexus .hp-container { width:min(1600px,calc(100% - 96px)); }
+.hp-nexus .hp2 h2 { color:var(--hp-ink); letter-spacing:-.055em; }
+.hp-nexus .hp2 :is(.hp-button,.pf-button) { border-radius:8px; min-height:54px; padding:15px 22px; font-size:13px; gap:28px; }
+.hp-nexus .hp2 .hp-button:not(.hp-button--quiet) { background:var(--hp-accent); border-color:var(--hp-accent); color:var(--hp-bg); }
+.hp-nexus .hp2 :is(.hp-kicker,.pf-kicker) { font-size:10px; letter-spacing:.16em; color:var(--hp-accent); }
+.hp-nexus .hp2 > section:not(#hero) { padding-block:112px !important; }
+.hp-nexus .hp2 :is(.hp-section-head,.pf-home-heading) { align-items:end; gap:48px; margin-bottom:56px; }
+.hp-nexus .hp2 :is(.hp-section-head h2,.pf-home-heading h2) { font-size:clamp(42px,4.2vw,72px); line-height:1.02; }
+
+/* A graphic stage with immediate 3D imagery, independent of WebGL. */
+.hp-nexus #hero.hp-hero-slider { min-height:0; background:var(--hp-bg); color:var(--hp-ink); border-bottom:1px solid var(--hp-line); overflow:hidden; }
+.hp-nexus #hero::before { content:''; position:absolute; inset:0; z-index:-1; pointer-events:none; background:radial-gradient(ellipse at 78% 40%,#24a7c51c,transparent 60%),linear-gradient(90deg,transparent 49.95%,var(--hp-line) 50%,transparent 50.05%); }
+.hp-nexus #hero .hp-hero-content { width:min(1680px,calc(100% - 96px)); display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.05fr); align-items:center; gap:40px; padding-top:145px; padding-bottom:48px; }
+.hp-nexus #hero .fcg-hero-copy { padding-block:25px; }
+.hp-nexus #hero h1 { font-size:clamp(66px,6.3vw,112px); line-height:.98; min-height:2.05em; max-width:none; margin:28px 0 30px; letter-spacing:-.07em; text-shadow:none; color:var(--hp-ink); }
+.hp-nexus #hero h1 span { display:block; }
+.hp-nexus #hero .hp-hero-accent { color:var(--hp-accent); }
+.hp-nexus #hero .hp-hero-description { min-height:3.7em; max-width:43ch; color:var(--hp-copy); font-size:16px; line-height:1.8; }
+.hp-nexus #hero .hp-hero-panels { min-height:180px; }
+.hp-nexus #hero .hp-actions { margin-top:26px; gap:20px; }
+.hp-nexus #hero .hp-button { background:var(--hp-accent); color:var(--hp-bg); border-color:var(--hp-accent); min-height:56px; border-radius:8px; }
+.hp-nexus #hero .hp-button--quiet { background:transparent; border-color:transparent; color:var(--hp-ink); padding-inline:0; }
+.hp-nexus #hero .hp2-location { color:var(--hp-copy); font-size:10px; margin-top:34px; }
+.hp-nexus #hero .fcg-hero-visual { position:relative; min-width:0; height:620px; isolation:isolate; }
+.hp-nexus #hero .nexus-visual-caption { position:absolute; top:20px; left:24px; right:24px; display:flex; justify-content:space-between; color:var(--hp-copy); font:500 10px/1.5 var(--font-mono,monospace); letter-spacing:.12em; z-index:3; }
+.hp-nexus #hero .nexus-orbits { position:absolute; inset:55px -30px 90px; pointer-events:none; background:radial-gradient(ellipse at 50% 55%,#3ca9b91b,transparent 64%); }
+.hp-nexus #hero .nexus-orbits::before,.hp-nexus #hero .nexus-orbits::after { content:''; position:absolute; inset:20% 7%; border:1px solid var(--hp-line); border-radius:50%; transform:rotate(-18deg); }
+.hp-nexus #hero .nexus-orbits::after { inset:12% 17%; transform:rotate(24deg); }
+.hp-nexus #hero .nexus-network { position:absolute; inset:48px 0 100px; width:100%; height:calc(100% - 148px); color:var(--hp-accent); opacity:.34; pointer-events:none; z-index:0; }
+.hp-nexus #hero .nexus-network-lines { opacity:.38; }
+.hp-nexus #hero .nexus-network-nodes { opacity:.7; }
+.hp-nexus #hero .nexus-hero-poster { position:absolute; top:65px; left:-4%; width:108%; height:calc(100% - 155px); object-fit:contain; z-index:1; pointer-events:none; }
+.hp-nexus #hero[data-machine=ready] .nexus-hero-poster,.hp-nexus #hero[data-visual=photo][data-photo-ready] .nexus-hero-poster { opacity:0; }
+.hp-nexus #hero .nexus-visual-label { position:absolute; left:24px; right:24px; bottom:100px; color:var(--hp-copy); font:500 10px/1.6 var(--font-mono,monospace); letter-spacing:.04em; text-align:center; }
+.hp-nexus #hero .hp-hero-images { display:none; inset:60px 0 132px; width:100%; height:auto; z-index:1; opacity:1; border-radius:30px; overflow:hidden; }
+.hp-nexus #hero[data-visual=photo] .hp-hero-images { display:block; }
+.hp-nexus #hero[data-visual=photo]:not([data-photo-ready]) .hp-hero-images { opacity:0; }
+.hp-nexus #hero .hp-hero-picture::after { background:linear-gradient(0deg,#07152144,transparent 70%); }
+.hp-nexus #hero .hp-hero-picture img { object-position:center; }
+.hp-nexus #hero .fcg-hero-machine { position:absolute; inset:40px 0 115px; height:auto; width:100%; margin:0; mask-image:none; }
+.hp-nexus #hero .fcg-machine-slot { position:absolute; inset:auto 10px 0; min-height:94px; z-index:4; }
+.hp-nexus #hero .fcg-machine-tools { justify-content:center; margin-top:0; color:var(--hp-copy); gap:8px; }
+.hp-nexus #hero .fcg-machine-tools :is(button,summary) { background:var(--hp-panel); color:var(--hp-ink); border-color:var(--hp-line); border-radius:7px; font-size:10px; }
+.hp-nexus #hero .fcg-machine-tools :is(button,summary):hover { border-color:var(--hp-accent); background:var(--hp-soft); }
+.hp-nexus #hero [data-machine-status] { text-align:center; max-width:none; flex-basis:100%; font-size:10px; }
+.hp-nexus #hero .fcg-machine-actions { flex-basis:auto; flex-direction:row; }
+.hp-nexus #hero .fcg-machine-options { bottom:55px; left:auto; right:0; text-align:left; }
+.hp-nexus #hero .hp-hero-footer { width:min(1680px,calc(100% - 96px)); padding:26px 0 28px; border-color:var(--hp-line); gap:20px 30px; min-height:120px; }
+.hp-nexus #hero .hp-hero-indicators { gap:16px; }
+.hp-nexus #hero .hp-hero-dot { color:var(--hp-copy); padding:16px 10px; max-width:none; border-radius:0; flex:1 1 0; min-width:0; width:auto; display:flex; align-items:center; justify-content:flex-start; gap:10px; }
+.hp-nexus #hero .hp-hero-selection,.hp-nexus #hero .hp-hero-indicators { width:100%; }
+.hp-nexus #hero .hp-hero-dot-label { font-size:10px; }
+.hp-nexus #hero .hp-hero-dot[aria-current=true] { color:var(--hp-ink); }
+.hp-nexus #hero .hp-hero-dot::after { background:var(--hp-line); }
+.hp-nexus #hero .hp-hero-dot::before { background:var(--hp-accent); }
+.hp-nexus #hero .hp-hero-dot::after { content:''; position:absolute; bottom:0; left:4px; right:4px; height:1px; opacity:1; }
+.hp-nexus #hero .hp-hero-dot::before { content:''; position:absolute; bottom:0; left:4px; right:4px; height:2px; transform:scaleX(0); transform-origin:left; }
+.hp-nexus #hero .hp-hero-dot[aria-current=true]::before { transform:scaleX(1); }
+.hp-nexus #hero[data-autoplay=playing] .hp-hero-dot[aria-current=true]::before { animation:nexus-progress 7s linear both; }
+@keyframes nexus-progress { from { transform:scaleX(0); } to { transform:scaleX(1); } }
+.hp-nexus #hero .hp-hero-control { background:var(--hp-panel); color:var(--hp-ink); border-color:var(--hp-line); }
+.hp-nexus #hero .hp-hero-control { border-radius:99px; }
+.hp-nexus #hero [data-hero-play] { display:flex; align-items:center; justify-content:center; width:90px; flex-basis:90px; gap:7px; }
+.hp-nexus #hero [data-hero-play-label] { font-size:10px; }
+.hp-nexus #hero :is(.hp-hero-discover,.hp-hero-footnote) { color:var(--hp-copy); }
+.hp-nexus #hero .hp-hero-footnote { font-size:10px; }
+
+/* A bold typographic bridge, followed by an architectural service composition. */
+.hp-nexus .hp2 > #about { padding-block:64px !important; border-bottom:1px solid var(--hp-line); background:var(--hp-soft); }
+.hp-nexus .hp2-credibility { grid-template-columns:1.2fr 1fr; gap:80px; }
+.hp-nexus .hp2-credibility h2 { font-size:clamp(34px,3vw,52px); line-height:1.08; }
+.hp-nexus .hp2-credentials { border-top:1px solid var(--hp-line); margin-top:42px; padding-top:28px; gap:36px; }
+.hp-nexus .hp2-credentials>span { border-left:1px solid var(--hp-line); padding-left:22px; color:var(--hp-copy); }
+.hp-nexus .hp2-credentials b { color:var(--hp-ink); font-size:15px; }
+.hp-nexus .hp2 #services { background:var(--hp-bg); }
+.hp-nexus .hp2 #services .hp-bento-grid { grid-template-columns:repeat(12,minmax(0,1fr)); gap:20px; align-items:stretch; }
+.hp-nexus .hp2 #services .hp-service { grid-column:span 4; grid-row:auto; }
+.hp-nexus .hp2 #services .hp-service:first-child { grid-column:span 7; grid-row:span 2; }
+.hp-nexus .hp2 #services .hp-service:nth-child(2),.hp-nexus .hp2 #services .hp-service:nth-child(3) { grid-column:span 5; }
+.hp-nexus .hp2 #services .hp-bento-link,.hp-nexus .hp2 #services .hp-service:is(:first-child,:last-child) .hp-bento-link { height:100%; min-height:270px; padding:30px; border:1px solid var(--hp-line); border-radius:20px; background:linear-gradient(135deg,color-mix(in srgb,var(--hp-panel) 85%,var(--hp-accent)),var(--hp-panel) 70%); overflow:hidden; isolation:isolate; }
+/* The supplied dashboard's varied, luminous tiles translated into the FCG
+   palette. These are service links, not financial metrics or live data. */
+.hp-nexus .hp2 #services .hp-service:nth-child(1) .hp-bento-link { background:radial-gradient(ellipse at 85% 95%,#1c71805c,transparent 58%),linear-gradient(145deg,#173c50,#0c2434); }
+.hp-nexus .hp2 #services .hp-service:nth-child(2) .hp-bento-link { background:linear-gradient(145deg,#1b5263,#102c3d 80%); }
+.hp-nexus .hp2 #services .hp-service:nth-child(3) .hp-bento-link { background:linear-gradient(145deg,#24475f,#14283d 80%); }
+.hp-nexus .hp2 #services .hp-service:nth-child(4) .hp-bento-link { background:linear-gradient(150deg,#163f50,#102b3b 80%); }
+.hp-nexus .hp2 #services .hp-service:nth-child(5) .hp-bento-link { background:linear-gradient(150deg,#245365,#102b3b 85%); }
+.hp-nexus .hp2 #services .hp-service:nth-child(6) .hp-bento-link { background:linear-gradient(150deg,#1d4960,#102b3b 85%); }
+html.light .hp-nexus .hp2 #services .hp-service:nth-child(n) .hp-bento-link { background:linear-gradient(145deg,#e0f1f3,#fff 85%); }
+html.light .hp-nexus .hp2 #services .hp-service:nth-child(1) .hp-bento-link { background:radial-gradient(ellipse at 85% 95%,#9cdae3a3,transparent 55%),linear-gradient(145deg,#d7eef1,#fff); }
+html.light .hp-nexus .hp2 #services .hp-service:nth-child(3n) .hp-bento-link { background:linear-gradient(145deg,#dceaf3,#fff 85%); }
+.hp-nexus .hp2 #services .hp-bento-link { box-shadow:inset 0 1px 0 #ffffff24,0 14px 38px #03162412; }
+.hp-nexus .hp2 #services .hp-bento-link,.hp-nexus .hp2 #services .hp-service:is(:first-child,:last-child) .hp-bento-link { display:flex; flex-direction:column; align-items:stretch; gap:0; }
+.hp-nexus .hp2 #services .hp-service:first-child .hp-bento-link { min-height:580px; padding:42px; }
+.hp-nexus .hp2 #services .hp-bento-head { margin-bottom:28px; }
+.hp-nexus .hp2 #services .hp-icon { width:48px; height:48px; border-radius:10px; background:var(--hp-bg); color:var(--hp-accent); }
+.hp-nexus .hp2 #services .hp-bento-index { font-size:12px; color:var(--hp-copy); }
+.hp-nexus .hp2 #services .hp-bento-copy h3 { max-width:16ch; font-size:27px; line-height:1.1; letter-spacing:-.045em; }
+.hp-nexus .hp2 #services .hp-service:first-child h3 { font-size:clamp(34px,3.5vw,55px); max-width:12ch; }
+.hp-nexus .hp2 #services .hp-bento-copy p { max-width:38ch; font-size:13px; line-height:1.8; color:var(--hp-copy); }
+.hp-nexus .hp2 #services .hp-bento-action { margin-top:28px; color:var(--hp-ink); }
+.hp-nexus .hp2 #services .hp-bento-link::before { top:0; left:20px; right:20px; }
+.hp-nexus .hp2 #services .hp-service:first-child .hp-bento-copy { margin-top:20px; max-width:50%; align-self:flex-start; }
+.hp-nexus .hp2 #services .hp-bento-action { margin-top:auto; padding-top:26px; }
+.hp-nexus .hp2-section-foot { border-top:1px solid var(--hp-line); margin-top:30px; padding-top:24px; }
+
+/* Selected work: one large feature, a pair, then an expansive closing case. */
+.hp-nexus .hp2 #projects { background:var(--hp-soft); }
+.hp-nexus .hp2 #projects .pf-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:28px; }
+.hp-nexus .hp2 #projects .pf-card,.hp-nexus .hp2 #projects .pf-card:nth-child(n+3) { display:flex; flex-direction:column; grid-column:auto; gap:0; padding:0; border:1px solid var(--hp-line); border-radius:22px; background:var(--hp-panel); overflow:hidden; }
+.hp-nexus .hp2 #projects .pf-card:is(:first-child,:last-child) { display:grid; grid-column:1/-1; grid-template-columns:1.3fr 1fr; align-items:center; gap:32px; }
+.hp-nexus .hp2 #projects .pf-card:nth-child(even) .pf-preview,.hp-nexus .hp2 #projects .pf-card:nth-child(even) .pf-card-copy { grid-column:auto; grid-row:auto; }
+.hp-nexus .hp2 #projects .pf-card:last-child .pf-preview { grid-column:2; grid-row:1; }
+.hp-nexus .hp2 #projects .pf-card:last-child .pf-card-copy { grid-column:1; grid-row:1; }
+.hp-nexus .hp2 #projects .pf-preview,.hp-nexus .hp2 #projects .pf-card:nth-child(n+3) .pf-preview { border:0; border-radius:0; padding:24px 24px 0; background:var(--hp-bg); width:100%; }
+.hp-nexus .hp2 #projects .pf-card:is(:first-child,:last-child) .pf-preview { padding:28px; }
+.hp-nexus .hp2 #projects .pf-browser-bar { border-radius:8px 8px 0 0; border:1px solid var(--hp-line); }
+.hp-nexus .hp2 #projects .pf-screen { border-radius:0 0 8px 8px; overflow:hidden; }
+.hp-nexus .hp2 #projects .pf-preview:focus-visible { outline:3px solid var(--hp-accent); outline-offset:-4px; }
+.hp-nexus .hp2 #projects .pf-card-copy,.hp-nexus .hp2 #projects .pf-card:nth-child(n+3) .pf-card-copy { padding:32px; }
+.hp-nexus .hp2 #projects .pf-card h3,.hp-nexus .hp2 #projects .pf-card:nth-child(n+3) h3 { font-size:clamp(30px,2.8vw,46px); line-height:1.05; }
+.hp-nexus .hp2 #projects .pf-card-meta { color:var(--hp-accent); margin-bottom:22px; }
+.hp-nexus .hp2 #projects .pf-card-copy>p { color:var(--hp-copy); font-size:14px; }
+.hp-nexus .hp2 #projects .pf-tags li { border-color:var(--hp-line); color:var(--hp-copy); }
+.hp-nexus .hp2 #projects .pf-collection-line { margin-bottom:28px; padding-block:18px; border-color:var(--hp-line); }
+
+/* A vertical process narrative rather than another card grid. */
+.hp-nexus .hp2 > #process { padding-block:120px !important; }
+.hp-nexus #process>.hp-container { display:grid; grid-template-columns:.9fr 1.1fr; gap:50px 90px; align-items:start; }
+.hp-nexus #process .hp-section-head { display:block; grid-column:1; grid-row:1; margin:0; }
+.hp-nexus #process .hp-timeline-intro { max-width:38ch; margin-top:30px; }
+.hp-nexus #process .hp-timeline-steps { grid-column:2; grid-row:1/span 2; display:grid; grid-template-columns:1fr; --timeline-node:70px; --timeline-gap:42px; gap:42px; }
+.hp-nexus #process .hp-timeline-step { display:grid; grid-template-columns:70px 1fr; gap:28px; padding-bottom:38px; border-bottom:1px solid var(--hp-line); }
+.hp-nexus #process .hp-timeline-step::after { display:none; }
+.hp-nexus #process .hp-timeline-marker { width:70px; height:70px; border:0; border-radius:0; box-shadow:none; background:transparent; color:var(--hp-accent); font-size:43px; font-weight:500; margin:0; }
+.hp-nexus #process .hp-timeline-step:hover .hp-timeline-marker { box-shadow:none; border:0; background:transparent; }
+.hp-nexus #process .hp-timeline-entry { padding:8px 0 0; text-align:left; }
+.hp-nexus #process .hp-timeline-entry h3 { justify-content:flex-start; font-size:34px; }
+.hp-nexus #process .hp-timeline-entry p { margin:0; max-width:40ch; font-size:14px; }
+.hp-nexus #process .hp-timeline-icon { display:none; }
+.hp-nexus #process .hp-timeline-footer { grid-column:1; margin:0; padding-top:28px; }
+.hp-nexus #process .hp-timeline-footer .hp-actions { flex-wrap:wrap; }
+
+/* Clear commercial and contact sections, deliberately quieter than the hero. */
+.hp-nexus .hp2 #package-preview { background:var(--hp-soft); border-block:1px solid var(--hp-line); }
+.hp-nexus .hp2 .hp-packages { gap:0; border:1px solid var(--hp-line); border-radius:20px; overflow:hidden; background:var(--hp-panel); }
+.hp-nexus .hp2 .hp-package { border:0; border-radius:0; padding:34px; background:transparent; }
+.hp-nexus .hp2 .hp-package+.hp-package { border-left:1px solid var(--hp-line); }
+.hp-nexus .hp2 .hp-package h3 { min-height:2.7em; font-size:24px; line-height:1.2; }
+.hp-nexus .hp2 .hp-price { font-size:48px; color:var(--hp-ink); letter-spacing:-.05em; }
+.hp-nexus .hp2 .hp-price span { font-size:12px; letter-spacing:0; color:var(--hp-copy); }
+.hp-nexus .hp2 .hp-package li { color:var(--hp-copy); border-color:var(--hp-line); }
+.hp-nexus .hp2 > #why-choose { padding-block:70px !important; }
+.hp-nexus .hp2 #contact { background:#092334; color:#bdd3de; border-top:1px solid #8dbdcb33; }
+.hp-nexus .hp2 #contact h2 { color:#f1f7fa; font-size:clamp(58px,7vw,110px); line-height:.98; }
+.hp-nexus .hp2 #contact h2 span { color:#8bdfeb; }
+.hp-nexus .hp2 #contact .hp-kicker { color:#8bdfeb; }
+.hp-nexus .hp2 #contact .hp-button:not(.hp-button--quiet) { background:#8bdfeb; border-color:#8bdfeb; color:#092334; }
+.hp-nexus .hp2 #contact :is(.hp-contact-links a,.hp-button--quiet) { color:#e8f5fa; border-color:#accbd53b; }
+.hp-nexus .hp2 #contact .hp-contact-top { grid-template-columns:1.3fr 1fr; gap:80px; }
+.hp-nexus .hp2 #contact .hp-contact-links { padding-top:26px; }
+.hp-nexus .hp2 .hp-quote { margin-top:64px; border:1px solid #a4c4d447; border-radius:16px; background:#0c2b3e; }
+.hp-nexus .hp2 .hp-quote>summary { padding:28px; color:#edf7fa; }
+
+@media(max-width:1199px) {
+  .hp-nexus .hp-container { width:calc(100% - 64px); }
+  .hp-nexus #hero .hp-hero-content { width:calc(100% - 64px); gap:15px; }
+  .hp-nexus #hero h1 { font-size:clamp(59px,6.5vw,80px); }
+  .hp-nexus #hero .fcg-hero-visual { height:570px; }
+  .hp-nexus #hero .hp-hero-footer { width:calc(100% - 64px); }
+  .hp-nexus #hero .hp-hero-discover { display:none; }
+  .hp-nexus .hp2 #services .hp-bento-link { padding:25px; }
+  .hp-nexus #process>.hp-container { gap:40px; }
+}
+@media(max-width:900px) {
+  .hp-nexus .hp2 > section:not(#hero) { padding-block:76px !important; }
+  .hp-nexus #hero .hp-hero-content { grid-template-columns:1fr; padding-top:128px; padding-bottom:20px; gap:0; }
+  .hp-nexus #hero .fcg-hero-copy { padding:0; max-width:650px; }
+  .hp-nexus #hero h1 { font-size:clamp(62px,9vw,88px); margin-block:24px; }
+  .hp-nexus #hero .hp-hero-description { min-height:0; max-width:47ch; }
+  .hp-nexus #hero .hp-hero-panels { min-height:160px; }
+  .hp-nexus #hero .hp2-location { margin-top:18px; }
+  .hp-nexus #hero .fcg-hero-visual { height:500px; margin-top:10px; }
+  .hp-nexus #hero .nexus-hero-poster { left:0; width:100%; }
+  .hp-nexus #hero .fcg-hero-machine { position:absolute; inset:45px 0 120px; width:100%; height:auto; margin:0; }
+  .hp-nexus #hero .fcg-machine-actions { flex-basis:auto; }
+  .hp-nexus #hero .hp-hero-footer { grid-template-columns:1fr auto; }
+  .hp-nexus .hp2-credibility { grid-template-columns:1fr; gap:28px; }
+  .hp-nexus .hp2 #services .hp-service:first-child { grid-column:span 6; min-width:0; }
+  .hp-nexus .hp2 #services .hp-service:first-child { grid-column:span 12; grid-row:auto; }
+  .hp-nexus .hp2 #services .hp-service:nth-child(2),.hp-nexus .hp2 #services .hp-service:nth-child(3) { grid-column:span 6; }
+  .hp-nexus .hp2 #services .hp-service:first-child .hp-bento-link { min-height:100%; padding:30px; }
+  .hp-nexus .hp2 #services .hp-service:first-child .hp-bento-link { min-height:420px; }
+  .hp-nexus .hp2 #services .hp-service:first-child h3 { font-size:38px; }
+  .hp-nexus .hp2 #services .hp-service:nth-child(n+4) { grid-column:span 4; }
+  .hp-nexus .hp2 #services .hp-bento-copy h3 { font-size:23px; }
+  .hp-nexus .hp2 #projects .pf-card:is(:first-child,:last-child) { grid-template-columns:1fr; gap:0; }
+  .hp-nexus .hp2 #projects .pf-card:last-child .pf-preview,.hp-nexus .hp2 #projects .pf-card:last-child .pf-card-copy { grid-column:auto; grid-row:auto; }
+  .hp-nexus #process>.hp-container { grid-template-columns:1fr; gap:40px; }
+  .hp-nexus #process .hp-timeline-steps { grid-column:1; grid-row:auto; }
+  .hp-nexus #process .hp-timeline-footer { grid-column:1; grid-row:auto; }
+  .hp-nexus .hp2 #contact .hp-contact-top { grid-template-columns:1fr; gap:32px; }
+  .hp-nexus .hp2 .hp-package { padding:24px; }
+  .hp-nexus .hp2 .hp-price { font-size:38px; }
+}
+@media(max-width:600px) {
+  .hp-nexus .hp-container,.hp-nexus #hero .hp-hero-content,.hp-nexus #hero .hp-hero-footer { width:calc(100% - 40px); }
+  .hp-nexus .hp2 > section:not(#hero) { padding-block:64px !important; }
+  .hp-nexus #hero .hp-hero-content { padding-top:116px; }
+  .hp-nexus #hero .fcg-hero-copy { display:contents; }
+  .hp-nexus #hero .hp-kicker { order:0; }
+  .hp-nexus #hero h1 { order:1; }
+  .hp-nexus #hero .fcg-hero-visual { order:2; }
+  .hp-nexus #hero .hp-hero-panels { order:3; }
+  .hp-nexus #hero .hp2-location { order:4; }
+  .hp-nexus #hero h1 { font-size:clamp(40px,12vw,68px); letter-spacing:-.06em; min-height:2.05em; }
+  .hp-nexus #hero .hp-kicker { font-size:8px; letter-spacing:.12em; }
+  .hp-nexus #hero .hp-hero-description { font-size:14px; line-height:1.7; min-height:5.1em; }
+  .hp-nexus #hero .hp-hero-panels { min-height:217px; }
+  .hp-nexus #hero .hp-actions { flex-wrap:wrap; margin-top:20px; gap:8px; }
+  .hp-nexus #hero .hp-button { width:100%; min-height:50px; font-size:12px; }
+  .hp-nexus #hero .hp-button--quiet { width:auto; min-height:44px; padding:8px 0; }
+  .hp-nexus #hero .hp2-location { font-size:9px; }
+  .hp-nexus #hero .fcg-hero-visual { height:300px; margin-top:4px; }
+  .hp-nexus #hero[data-machine=ready] .fcg-hero-visual { height:420px; }
+  .hp-nexus #hero .nexus-visual-caption { inset:8px 6px auto; font-size:8px; }
+  .hp-nexus #hero .nexus-hero-poster { top:25px; height:calc(100% - 102px); }
+  .hp-nexus #hero .fcg-hero-machine { inset:24px 0 120px; }
+  .hp-nexus #hero .nexus-visual-label { display:none; }
+  .hp-nexus #hero .fcg-machine-slot { left:0; right:0; bottom:0; min-height:100px; }
+  .hp-nexus #hero .fcg-machine-tools { justify-content:flex-start; }
+  .hp-nexus #hero .fcg-machine-actions { flex-basis:auto; }
+  .hp-nexus #hero [data-machine-status] { text-align:left; }
+  .hp-nexus #hero .fcg-machine-options { left:0; right:auto; }
+  .hp-nexus #hero .hp-hero-footer { grid-template-columns:1fr; padding-block:16px 24px; gap:16px; }
+  .hp-nexus #hero .hp-hero-indicators { gap:7px; }
+  .hp-nexus #hero .hp-hero-dot { padding:14px 4px; }
+  .hp-nexus #hero .hp-hero-dot-label { display:none; }
+  .hp-nexus #hero .hp-hero-navigation { justify-content:flex-start; }
+  .hp-nexus #hero .hp-hero-footnote { font-size:9px; padding-top:0; }
+  .hp-nexus .hp2 :is(.hp-section-head,.pf-home-heading) { display:block; margin-bottom:34px; }
+  .hp-nexus .hp2 :is(.hp-section-head h2,.pf-home-heading h2) { font-size:38px; }
+  .hp-nexus .hp2 :is(.hp-bento-intro,.pf-home-heading>p) { margin-top:24px; }
+  .hp-nexus .hp2-credentials { grid-template-columns:1fr; gap:22px; }
+  .hp-nexus .hp2 #services .hp-bento-grid { grid-template-columns:1fr; gap:14px; }
+  .hp-nexus .hp2 #services .hp-service:nth-child(n) { grid-column:auto; grid-row:auto; }
+  .hp-nexus .hp2 #services .hp-bento-link,.hp-nexus .hp2 #services .hp-service:is(:first-child,:last-child) .hp-bento-link { min-height:225px; padding:26px; border-width:1px; border-radius:16px; }
+  .hp-nexus .hp2 #services .hp-service:first-child .hp-bento-link { min-height:350px; }
+  .hp-nexus .hp2 #services .hp-service:first-child h3 { font-size:35px; max-width:12ch; }
+  .hp-nexus .hp2 #services .hp-service:first-child .hp-bento-copy { max-width:100%; }
+  .hp-nexus .hp2 #services .hp-service:first-child .hp-bento-copy { order:1; }
+  .hp-nexus .hp2 #services .hp-service:first-child .hp-bento-action { order:3; margin-top:12px; }
+  .hp-nexus .hp2 #services .hp-bento-copy p { max-width:31ch; }
+  .hp-nexus .hp2 #projects .pf-grid { grid-template-columns:1fr; gap:22px; }
+  .hp-nexus .hp2 #projects .pf-card:nth-child(n) { grid-column:auto; display:flex; }
+  .hp-nexus .hp2 #projects .pf-card:nth-child(n) .pf-preview { padding:16px 16px 0; }
+  .hp-nexus .hp2 #projects .pf-card:nth-child(n) .pf-card-copy { padding:26px; }
+  .hp-nexus .hp2 #projects .pf-card:nth-child(n) h3 { font-size:32px; }
+  .hp-nexus #process .hp-timeline-step { grid-template-columns:48px 1fr; gap:18px; padding-bottom:30px; }
+  .hp-nexus #process .hp-timeline-marker { width:48px; height:60px; font-size:33px; }
+  .hp-nexus #process .hp-timeline-entry h3 { font-size:28px; }
+  .hp-nexus .hp2 .hp-packages { grid-template-columns:1fr; }
+  .hp-nexus .hp2 .hp-package { padding:30px; }
+  .hp-nexus .hp2 .hp-package+.hp-package { border-left:0; border-top:1px solid var(--hp-line); }
+  .hp-nexus .hp2 .hp-package h3 { min-height:0; }
+  .hp-nexus .hp2 .hp-price { font-size:46px; }
+  .hp-nexus .hp2 #contact h2 { font-size:clamp(48px,13vw,72px); }
+  .hp-nexus .hp2 .hp-quote>summary { padding:22px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .hp-nexus,.hp-nexus .hp2 { transition:none; }
+}
+
+/* Paint the primary artwork immediately. Motion owns subsequent slide entrances. */
+
+/* Compact service cards retain their descriptions and direct links. */
+.hp-nexus .hp2 #services .hp-bento-grid { grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; }
+.hp-nexus .hp2 #services .hp-service:nth-child(n) { grid-column:auto; grid-row:auto; min-width:0; }
+.hp-nexus .hp2 #services .hp-service:nth-child(n) .hp-bento-link { display:flex; flex-direction:column; min-height:290px; padding:28px; border-radius:22px; }
+.hp-nexus .hp2 #services .hp-bento-head { flex-direction:row; gap:12px; margin:0 0 24px; }
+.hp-nexus .hp2 #services .hp-service:nth-child(n) .hp-bento-copy { order:1; align-self:stretch; max-width:none; margin:0; }
+.hp-nexus .hp2 #services .hp-service:nth-child(n) h3 { max-width:16ch; min-height:2.25em; font-size:clamp(23px,2vw,30px); line-height:1.12; }
+.hp-nexus .hp2 #services .hp-bento-copy p { font-size:14px; max-width:34ch; }
+.hp-nexus .hp2 #services .hp-service-labels { order:3; display:flex; flex-wrap:wrap; gap:8px; margin:12px 0 0; }
+.hp-nexus .hp2 #services .hp-service-labels span { display:inline-flex; align-items:center; min-height:28px; padding:5px 10px; border:1px solid var(--hp-line); border-radius:99px; color:var(--hp-copy); font-size:11px; line-height:1.3; font-weight:600; }
+.hp-nexus .hp2 #services .hp-service:nth-child(n) .hp-bento-action { order:4; width:100%; margin-top:auto; padding-top:20px; justify-content:space-between; }
+@media(max-width:900px) {
+  .hp-nexus .hp2 #services .hp-bento-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .hp-nexus .hp2 #services .hp-service:nth-child(n) .hp-bento-link { min-height:290px; }
+}
+@media(max-width:600px) {
+  .hp-nexus .hp2 #services .hp-bento-grid { grid-template-columns:minmax(0,1fr); gap:14px; }
+  .hp-nexus .hp2 #services .hp-service:nth-child(n) .hp-bento-link { min-height:0; padding:24px; border-radius:18px; }
+  .hp-nexus .hp2 #services .hp-service:nth-child(n) h3 { min-height:0; font-size:26px; }
+}
+
+/* A numbered service directory with a quiet technical rhythm. */
+.hp-nexus .hp2 #services .hp-bento-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+.hp-nexus .hp2 #services .hp-service:nth-child(n) .hp-bento-link { display:grid; grid-template-columns:56px minmax(0,1fr); grid-template-rows:auto auto 1fr; column-gap:24px; row-gap:0; min-height:250px; padding:34px; border-radius:14px; }
+.hp-nexus .hp2 #services .hp-service:nth-child(n) .hp-bento-head { grid-column:1; grid-row:1 / 4; align-items:flex-start; margin:0; }
+.hp-nexus .hp2 #services .hp-bento-index { color:var(--hp-accent); font:500 25px/1 var(--font-mono,monospace); letter-spacing:-.08em; }
+.hp-nexus .hp2 #services .hp-service:nth-child(n) .hp-bento-copy { grid-column:2; grid-row:1; }
+.hp-nexus .hp2 #services .hp-service:nth-child(n) h3 { min-height:0; max-width:23ch; font-size:clamp(24px,2.1vw,32px); }
+.hp-nexus .hp2 #services .hp-bento-copy p { max-width:46ch; }
+.hp-nexus .hp2 #services .hp-service:nth-child(n) .hp-service-labels { grid-column:2; grid-row:2; margin:20px 0 0; }
+.hp-nexus .hp2 #services .hp-service:nth-child(n) .hp-bento-action { grid-column:2; grid-row:3; align-self:end; margin-top:24px; padding:18px 0 0; border-top:1px solid var(--hp-line); }
+@media(max-width:760px) {
+  .hp-nexus .hp2 #services .hp-bento-grid { grid-template-columns:minmax(0,1fr); gap:12px; }
+  .hp-nexus .hp2 #services .hp-service:nth-child(n) .hp-bento-link { grid-template-columns:38px minmax(0,1fr); column-gap:16px; min-height:0; padding:24px 20px; }
+  .hp-nexus .hp2 #services .hp-bento-index { font-size:20px; }
+  .hp-nexus .hp2 #services .hp-service:nth-child(n) h3 { font-size:25px; }
+}
+
+/* A soft light follows the pointer on devices that support precise hover. */
+.hp-nexus .hp2 #services .hp-bento-link::before { content:''; position:absolute; inset:0; z-index:0; border-radius:inherit; pointer-events:none; opacity:0; background:radial-gradient(circle at var(--service-pointer-x,50%) var(--service-pointer-y,50%),color-mix(in srgb,var(--hp-accent) 18%,transparent),transparent 62%); transition:opacity .25s ease; }
+@media(hover:hover) and (pointer:fine) and (min-width:1100px) and (prefers-reduced-motion:no-preference) {
+  .hp-nexus .hp2 #services .hp-bento-link:hover::before { opacity:1; }
+}
+@media(prefers-reduced-motion:reduce) { .hp-nexus .hp2 #services .hp-bento-link::before { transition:none; } }
+
+/* A brief teal border sweep on deliberate mouse or keyboard interaction. */
+@property --fcg-beam-angle { syntax:'<angle>'; initial-value:0deg; inherits:false; }
+@keyframes fcg-service-beam { from { --fcg-beam-angle:0deg; } to { --fcg-beam-angle:360deg; } }
+.hp-nexus .hp2 #services .hp-bento-link::after {
+  content:''; position:absolute; inset:0; z-index:2; padding:2px; border-radius:inherit;
+  pointer-events:none; opacity:0; background:conic-gradient(from var(--fcg-beam-angle,0deg),transparent 0deg 235deg,#38a7bc 270deg,#baf7f5 305deg,transparent 340deg);
+  -webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);
+  -webkit-mask-composite:xor; mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0); mask-composite:exclude;
+}
+@media(prefers-reduced-motion:no-preference) {
+  .hp-nexus .hp2 #services .hp-bento-link:focus-visible::after { opacity:1; animation:fcg-service-beam 1.2s ease-out both; }
+  @media(hover:hover) { .hp-nexus .hp2 #services .hp-bento-link:hover::after { opacity:1; animation:fcg-service-beam 1.2s ease-out both; } }
+}
+
+/* One owner per animated property after Motion becomes available. */
+.hp-nexus .hp2[data-motion-ready] #hero .hp-hero-picture { transition:none; }
+.hp-nexus .hp2[data-motion-ready] #services .hp-bento-link { transition:background-color .2s,border-color .2s,box-shadow .2s; }
+.hp-nexus .hp2[data-motion-ready] #services .hp-bento-link:hover { transform:none; }
+.hp-nexus .hp2[data-motion-ready] #projects .pf-screen img { transition:none; }
+.hp-nexus .hp2[data-motion-ready] #projects .pf-preview:hover .pf-screen img { transform:none; }
+
+/* Immersive connected-systems stage. The artwork is visible on first paint;
+   optional live 3D and all carousel controls retain their existing behavior. */
+.hp-nexus #hero.hp-hero-slider { background:radial-gradient(ellipse at 77% 43%,#0d53644a,transparent 54%),var(--hp-bg); }
+html.light .hp-nexus #hero.hp-hero-slider { background:radial-gradient(ellipse at 77% 43%,#70c7d344,transparent 55%),var(--hp-bg); }
+.hp-nexus #hero::before { background:radial-gradient(ellipse at 75% 46%,color-mix(in srgb,var(--hp-accent) 9%,transparent),transparent 50%); opacity:.7; }
+.hp-nexus #hero .fcg-hero-copy { position:relative; z-index:3; }
+.hp-nexus #hero .fcg-hero-visual { isolation:isolate; }
+.hp-nexus #hero .fcg-hero-visual::before { content:'FCG'; position:absolute; inset:50% 0 auto; transform:translateY(-50%); text-align:center; font:800 clamp(160px,25vw,380px)/1 var(--font-body,'Manrope',sans-serif); letter-spacing:-.09em; color:var(--hp-ink); opacity:.035; pointer-events:none; z-index:-1; }
+.hp-nexus #hero .nexus-orbits { inset:8% -18% 16%; background:radial-gradient(ellipse at center,#46c1d927,transparent 58%),repeating-radial-gradient(ellipse at center,transparent 0 13%,color-mix(in srgb,var(--hp-accent) 12%,transparent) 13.1% 13.25%,transparent 13.4% 21%); mask-image:radial-gradient(ellipse at center,#000 25%,transparent 74%); }
+.hp-nexus #hero .nexus-orbits::before,.hp-nexus #hero .nexus-orbits::after { display:none; }
+.hp-nexus #hero .nexus-network { opacity:.15; }
+.hp-nexus #hero .nexus-hero-poster { left:-12%; width:124%; translate:var(--stage-depth-x,0px) var(--stage-depth-y,0px); transition:opacity .28s ease,translate .3s var(--nexus-ease); }
+.hp-nexus #hero .nexus-visual-caption { color:var(--hp-accent); }
+.hp-nexus #hero .nexus-visual-label { letter-spacing:.12em; text-transform:uppercase; }
+.hp-nexus #hero .fcg-machine-tools :is(button,summary) { border-radius:99px; padding-inline:16px; }
+@media(min-width:1200px) {
+  .hp-nexus #hero .fcg-hero-visual { height:680px; }
+  .hp-nexus #hero .nexus-hero-poster { top:25px; left:-15%; width:130%; height:calc(100% - 110px); }
+  .hp-nexus #hero .fcg-hero-machine { inset:12px -4% 105px; width:108%; }
+}
+@media(max-width:900px) {
+  .hp-nexus #hero .nexus-hero-poster { left:-5%; width:110%; }
+}
+@media(max-width:600px) {
+  .hp-nexus #hero .fcg-hero-visual::before { font-size:clamp(130px,40vw,200px); }
+  .hp-nexus #hero .nexus-orbits { inset:0 -12% 26%; }
+  .hp-nexus #hero .nexus-hero-poster { left:-3%; width:106%; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .hp-nexus #hero .nexus-hero-poster { translate:none; transition:none; }
+}

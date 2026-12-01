@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "googleReview": {
+    "url": "",
+    "verified": false
+  },
+  "retentionPolicy": {
+    "approved": false,
+    "days": null,
+    "approvedAt": "",
+    "evidence": ""
+  }
+}

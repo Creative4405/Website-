@@ -1,0 +1,286 @@
+{
+  "browser": "155.0.4283.45",
+  "layouts": [
+    {
+      "width": 320,
+      "route": "/projects/",
+      "overflow": false,
+      "broken": [],
+      "overflowing": 0
+    },
+    {
+      "width": 320,
+      "route": "/projects/cm-alarm-security/",
+      "overflow": false,
+      "broken": [],
+      "overflowing": 0
+    },
+    {
+      "width": 320,
+      "route": "/projects/muhluri-bee-holdings/",
+      "overflow": false,
+      "broken": [],
+      "overflowing": 0
+    },
+    {
+      "width": 320,
+      "route": "/projects/fcg-cloud/",
+      "overflow": false,
+      "broken": [],
+      "overflowing": 0
+    },
+    {
+      "width": 320,
+      "route": "/projects/sk-view-supplier/",
+      "overflow": false,
+      "broken": [],
+      "overflowing": 0
+    },
+    {
+      "width": 320,
+      "route": "/projects/xikalichani-brands/",
+      "overflow": false,
+      "broken": [],
+      "overflowing": 0
+    },
+    {
+      "width": 320,
+      "route": "/projects/ntsako-innovative/",
+      "overflow": false,
+      "broken": [],
+      "overflowing": 0
+    },
+    {
+      "width": 390,
+      "route": "/projects/",
+      "overflow": false,
+      "broken": [],
+      "overflowing": 0
+    },
+    {
+      "width": 390,
+      "route": "/projects/cm-alarm-security/",
+      "overflow": false,
+      "broken": [],
+      "overflowing": 0
+    },
+    {
+      "width": 390,
+      "route": "/projects/muhluri-bee-holdings/",
+      "overflow": false,
+      "broken": [],
+      "overflowing": 0
+    },
+    {
+      "width": 390,
+      "route": "/projects/fcg-cloud/",
+      "overflow": false,
+      "broken": [],
+      "overflowing": 0
+    },
+    {
+      "width": 390,
+      "route": "/projects/sk-view-supplier/",
+      "overflow": false,
+      "broken": [],
+      "overflowing": 0
+    },
+    {
+      "width": 390,
+      "route": "/projects/xikalichani-brands/",
+      "overflow": false,
+      "broken": [],
+      "overflowing": 0
+    },
+    {
+      "width": 390,
+      "route": "/projects/ntsako-innovative/",
+      "overflow": false,
+      "broken": [],
+      "overflowing": 0
+    },
+    {
+      "width": 768,
+      "route": "/projects/",
+      "overflow": false,
+      "broken": [],
+      "overflowing": 0
+    },
+    {
+      "width": 768,
+      "route": "/projects/cm-alarm-security/",
+      "overflow": false,
+      "broken": [],
+      "overflowing": 0
+    },
+    {
+      "width": 768,
+      "route": "/projects/muhluri-bee-holdings/",
+      "overflow": false,
+      "broken": [],
+      "overflowing": 0
+    },
+    {
+      "width": 768,
+      "route": "/projects/fcg-cloud/",
+      "overflow": false,
+      "broken": [],
+      "overflowing": 0
+    },
+    {
+      "width": 768,
+      "route": "/projects/sk-view-supplier/",
+      "overflow": false,
+      "broken": [],
+      "overflowing": 0
+    },
+    {
+      "width": 768,
+      "route": "/projects/xikalichani-brands/",
+      "overflow": false,
+      "broken": [],
+      "overflowing": 0
+    },
+    {
+      "width": 768,
+      "route": "/projects/ntsako-innovative/",
+      "overflow": false,
+      "broken": [],
+      "overflowing": 0
+    },
+    {
+      "width": 1440,
+      "route": "/projects/",
+      "overflow": false,
+      "broken": [],
+      "overflowing": 0
+    },
+    {
+      "width": 1440,
+      "route": "/projects/cm-alarm-security/",
+      "overflow": false,
+      "broken": [],
+      "overflowing": 0
+    },
+    {
+      "width": 1440,
+      "route": "/projects/muhluri-bee-holdings/",
+      "overflow": false,
+      "broken": [],
+      "overflowing": 0
+    },
+    {
+      "width": 1440,
+      "route": "/projects/fcg-cloud/",
+      "overflow": false,
+      "broken": [],
+      "overflowing": 0
+    },
+    {
+      "width": 1440,
+      "route": "/projects/sk-view-supplier/",
+      "overflow": false,
+      "broken": [],
+      "overflowing": 0
+    },
+    {
+      "width": 1440,
+      "route": "/projects/xikalichani-brands/",
+      "overflow": false,
+      "broken": [],
+      "overflowing": 0
+    },
+    {
+      "width": 1440,
+      "route": "/projects/ntsako-innovative/",
+      "overflow": false,
+      "broken": [],
+      "overflowing": 0
+    },
+    {
+      "width": 1920,
+      "route": "/projects/",
+      "overflow": false,
+      "broken": [],
+      "overflowing": 0
+    },
+    {
+      "width": 1920,
+      "route": "/projects/cm-alarm-security/",
+      "overflow": false,
+      "broken": [],
+      "overflowing": 0
+    },
+    {
+      "width": 1920,
+      "route": "/projects/muhluri-bee-holdings/",
+      "overflow": false,
+      "broken": [],
+      "overflowing": 0
+    },
+    {
+      "width": 1920,
+      "route": "/projects/fcg-cloud/",
+      "overflow": false,
+      "broken": [],
+      "overflowing": 0
+    },
+    {
+      "width": 1920,
+      "route": "/projects/sk-view-supplier/",
+      "overflow": false,
+      "broken": [],
+      "overflowing": 0
+    },
+    {
+      "width": 1920,
+      "route": "/projects/xikalichani-brands/",
+      "overflow": false,
+      "broken": [],
+      "overflowing": 0
+    },
+    {
+      "width": 1920,
+      "route": "/projects/ntsako-innovative/",
+      "overflow": false,
+      "broken": [],
+      "overflowing": 0
+    }
+  ],
+  "interactions": [
+    "All category filters, counts, keyboard activation and six card actions",
+    "Theme switching",
+    "Six galleries, arrow navigation, focus containment, Escape, focus restoration",
+    "Mobile menu and Projects navigation",
+    "Keyboard package dropdown",
+    "Homepage cards navigate to case studies; quote form and portal links present",
+    "No-JavaScript project content, links and hidden inactive filters"
+  ],
+  "errors": [],
+  "accessibility": [
+    {
+      "route": "/projects/",
+      "theme": "dark",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/projects/",
+      "theme": "light",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/projects/cm-alarm-security/",
+      "theme": "dark",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/projects/muhluri-bee-holdings/",
+      "theme": "light",
+      "width": 1440,
+      "violations": []
+    }
+  ]
+}

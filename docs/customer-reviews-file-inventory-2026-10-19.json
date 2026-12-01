@@ -1,0 +1,866 @@
+{
+  "date": "2026-10-19",
+  "status": "Local implementation only; NOT DEPLOYED",
+  "baseline": "External before-hashes.json from immutable737-file snapshot",
+  "protectedFilesUnchanged": 106,
+  "modifiedExistingFiles": 85,
+  "createdFiles": 37,
+  "removedFiles": [],
+  "inventoryFile": "docs/customer-reviews-file-inventory-2026-10-19.json",
+  "files": [
+    {
+      "file": "about/coverage/index.html",
+      "change": "modified",
+      "bytes": 39122,
+      "sha256": "2cdaebf6fa2d7b2a7883054d957e75ae14ccaf46991a367b26a4be2774ef00db",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "about/index.html",
+      "change": "modified",
+      "bytes": 49109,
+      "sha256": "68f47cfd3a00405d9a93297adc54e0f6afafd532864cfed0b90a8010d0da2040",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "assets/booking-form.mjs",
+      "change": "modified",
+      "bytes": 10791,
+      "sha256": "8719f24d14d19d57dd4f887561469766457d5a52c1cefbef62e0fd124a3d4d4d",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "assets/client-reviews.css",
+      "change": "created",
+      "bytes": 8082,
+      "sha256": "37b226af71d1863f6c1e79388f9fce3b19510c164879707d106228ccc4588ce0",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "assets/client-reviews.mjs",
+      "change": "created",
+      "bytes": 13532,
+      "sha256": "56d216271ff422959cdbb9870c1f4c419be0dbf289ec2ad0fc9481335c359a88",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "assets/enquiry.js",
+      "change": "modified",
+      "bytes": 5538,
+      "sha256": "3834c7745c8d4a69c3335e1b0cff16864de73ea4105226b23b9d8de5d8f0d85e",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "assets/estimator-handover.mjs",
+      "change": "modified",
+      "bytes": 2892,
+      "sha256": "6a243064651903728824b580d97d5ab04b7d0906fd1f4c50c727cf7cc0a1ba31",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "assets/homepage-bundle.css",
+      "change": "modified",
+      "bytes": 152206,
+      "sha256": "f9a7e4da84a164397a903bfc5cc1b91c5f13b02b68ee575c37bad501921a654f",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "assets/homepage-bundle.optimized.css",
+      "change": "modified",
+      "bytes": 97050,
+      "sha256": "a4064f29390f0df9d4800a91a1956a10f6b348c794f1553d5d307fb2f4ad03f3",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "assets/homepage.css",
+      "change": "modified",
+      "bytes": 19165,
+      "sha256": "e9b44f84bba0810fd5a73e27d3f223874ce2c4575ece72068d56d7e3d0a26599",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "assets/order-online.mjs",
+      "change": "modified",
+      "bytes": 23326,
+      "sha256": "3f0b0956715d6489b9378c9534279ef6c8ada37dae0c6bb5da45cda7e59f7113",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "assets/performance/knowledge-9d2632f32815ead3.json",
+      "change": "created",
+      "bytes": 64763,
+      "sha256": "9d2632f32815ead3fe1047a5323c4eab0e92a469a3543b05e84365a1edf63d80",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "assets/performance/knowledge-dc1dd451b441cc44.json",
+      "change": "created",
+      "bytes": 64736,
+      "sha256": "dc1dd451b441cc44ef8cfbaf12e3c4500f670344b262855f7baca5b727abf6fb",
+      "includedInPublicZip": false
+    },
+    {
+      "file": "assets/performance/styles-140f66b6836ce4da.css",
+      "change": "created",
+      "bytes": 130307,
+      "sha256": "140f66b6836ce4da58a3a9c3cac1c44a835bddcce6ae19b1ab52ac4a8c2a4c04",
+      "includedInPublicZip": false
+    },
+    {
+      "file": "assets/performance/styles-484ec27626dabca3.css",
+      "change": "created",
+      "bytes": 128863,
+      "sha256": "484ec27626dabca38e43ca0e22f23c2135a742c71730cf0abe0c670ae23cd51d",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "assets/performance/styles-53ea7e9b85c016f3.css",
+      "change": "created",
+      "bytes": 209497,
+      "sha256": "53ea7e9b85c016f3cd99c6aa04df6af76e816dcbf24584b68d86158bdb5b5652",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "assets/performance/styles-54876b809d5968c3.css",
+      "change": "created",
+      "bytes": 108560,
+      "sha256": "54876b809d5968c3e7c205254e836709922a84cfe46ec81ab7e7c10eae2167d7",
+      "includedInPublicZip": false
+    },
+    {
+      "file": "assets/performance/styles-5aba061fdcd05805.css",
+      "change": "created",
+      "bytes": 207864,
+      "sha256": "5aba061fdcd0580588e6f4a69c0400db5f3fbd6dbe5c7603a55cbf41dc0b2039",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "assets/performance/styles-6b2cb7ed583bec2f.css",
+      "change": "created",
+      "bytes": 131024,
+      "sha256": "6b2cb7ed583bec2f04f9e7e99a29c8ee1948acc9f9d81d3fd0c8a68d025d0226",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "assets/performance/styles-86bf4a7ee38ade0a.css",
+      "change": "created",
+      "bytes": 108628,
+      "sha256": "86bf4a7ee38ade0a733c5a11d708219d8da6cd7d1322e1fe620e6f464a280f9a",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "assets/performance/styles-b690928e5aeef4d9.css",
+      "change": "created",
+      "bytes": 128367,
+      "sha256": "b690928e5aeef4d9cb458f3d8b1ec678dfb47178eea914f28c054ebd23c0a59a",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "assets/performance/styles-bf36bcf8e6c750a7.css",
+      "change": "created",
+      "bytes": 129723,
+      "sha256": "bf36bcf8e6c750a7e53c4f7391fe1d6924933fd4d8cdbe9c0d2de6246ccdec74",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "assets/performance/styles-e58fbcac96d87819.css",
+      "change": "created",
+      "bytes": 124662,
+      "sha256": "e58fbcac96d878197fffcf9784860adbd4efbc2b474dd9a87407b004c81e73e5",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "assets/performance/styles-f8d7e9fbdb1682d7.css",
+      "change": "created",
+      "bytes": 108603,
+      "sha256": "f8d7e9fbdb1682d7a367b3c3e0c7114c6244a44ea54ba30d340875d88805d895",
+      "includedInPublicZip": false
+    },
+    {
+      "file": "assets/performance/styles-fb7a76f45372bc03.css",
+      "change": "created",
+      "bytes": 88902,
+      "sha256": "fb7a76f45372bc037049c6631a8d4fdcfe2d617dbed99ea18ce60d8415a96348",
+      "includedInPublicZip": false
+    },
+    {
+      "file": "assets/performance/styles-ff770bcec85aeb29.css",
+      "change": "created",
+      "bytes": 130146,
+      "sha256": "ff770bcec85aeb29132ea33ccba76e3f872fcb553dd86e3e7aae1299a28ddc9b",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "assets/price-estimator.mjs",
+      "change": "modified",
+      "bytes": 14096,
+      "sha256": "c2524ed0399dd7b91023d5ba07a8cfaa1f58ec12bf7e5698584a35d7f4e09338",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "assets/quotation-form.mjs",
+      "change": "modified",
+      "bytes": 21501,
+      "sha256": "1d038d435afe0310e36e8614013311b0cc63525bf93057239eb163de2baba102",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "assets/remote-support.mjs",
+      "change": "modified",
+      "bytes": 10290,
+      "sha256": "aab904b8f19002fa62cd4d5048715b6c84c1d2c62a04b9a14f11636ab86b1480",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "assets/site-polish.js",
+      "change": "modified",
+      "bytes": 12803,
+      "sha256": "8477a68f9d526a98d02c3675bb1062ffdfd877b46083611149ac33bd8a0730e2",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "book-consultation/index.html",
+      "change": "modified",
+      "bytes": 32286,
+      "sha256": "fd2bb5a9272cf29c404b2ff5330c02a0757181f9989cdfb76c8105a9ad5fe7e9",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "chatbot/.htaccess",
+      "change": "modified",
+      "bytes": 392,
+      "sha256": "cd57196b6f26a6a638bead25c3c1eade3e12a1da3ccea908130d7505b410f905",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "chatbot/api.php",
+      "change": "modified",
+      "bytes": 12558,
+      "sha256": "45003baab95b100c5cc13445bf22b0aacd551b613d46b59fd0cd75dc0eff8ab8",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "chatbot/booking.mjs",
+      "change": "modified",
+      "bytes": 3466,
+      "sha256": "6e30e15410911c0857f83402025d590059bc31c92cf1ee2448b711c9c934da71",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "chatbot/engine.mjs",
+      "change": "modified",
+      "bytes": 12862,
+      "sha256": "265705e5c79f8833a685c28aaf94f9a9d0c0b9da3c508414a17fc05e17f6ca5e",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "chatbot/knowledge/company.json",
+      "change": "modified",
+      "bytes": 1630,
+      "sha256": "ea0647b417e25e7e840d7ca29428bf9caa4bbbb796af6f8a7f351c12ffbce694",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "chatbot/knowledge/intents.json",
+      "change": "modified",
+      "bytes": 1644,
+      "sha256": "4fc7a1b229cc51d7c1559e0d36a4902080fe9759d5a99adfefea96525236356a",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "chatbot/loader.js",
+      "change": "modified",
+      "bytes": 2101,
+      "sha256": "9a868f76e6b554cbf5559220c6ff8d53f1c4ba5c4209af99d9f4d91521ae2794",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "chatbot/order.mjs",
+      "change": "modified",
+      "bytes": 3972,
+      "sha256": "725eddf711d0da286aa668c1a05d698d1fe4359f7e67d757724fc62cddde7020",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "chatbot/quotation.mjs",
+      "change": "modified",
+      "bytes": 10059,
+      "sha256": "22e0697ebafbd6ebe2903799ee158e02a0107620f468fb30247105a005ce445c",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "chatbot/review-cleanup.php",
+      "change": "created",
+      "bytes": 586,
+      "sha256": "046071d3ba881a46b0d2cb6cfe6b20b8eb78f6b2ee5f31e06f9a82e85a133499",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "chatbot/review-server.php",
+      "change": "created",
+      "bytes": 19839,
+      "sha256": "3e0d36ea794a9cc6999eee2a8f362375825b893e1b38fff96a36dc05221d8619",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "chatbot/review.json",
+      "change": "created",
+      "bytes": 2461,
+      "sha256": "f2acb1c433c3ea4793bc1ba07fc0bffa2bb2ecf07990c7877adf985772ca7d32",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "chatbot/server.php",
+      "change": "modified",
+      "bytes": 4971,
+      "sha256": "6d4fcc095da34df969761085e30ae0e4ca478c5f5d3f3e88423a5f536b3e3074",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "chatbot/widget.mjs",
+      "change": "modified",
+      "bytes": 12645,
+      "sha256": "48eea7ea88dec2b9700cee27d72c2b621f61520f4968c0f3b28fa4e9627d22bc",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "client-reviews/index.html",
+      "change": "created",
+      "bytes": 37045,
+      "sha256": "2e78b72e6feaa0398608fc89fa76a2da131a7ed2d4401be5ab8915833e9b6ffa",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "contact/index.html",
+      "change": "modified",
+      "bytes": 26839,
+      "sha256": "57ce758b003b68e6c3a501eff4938a78d9c28d0938f3274a9ba12dabed1d920c",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "cookie-policy/index.html",
+      "change": "modified",
+      "bytes": 25283,
+      "sha256": "465cdf7bb9594b573b69be2e37c44915eaf80a5cb204f934d61e974746f946f4",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "docs/customer-review-moderation.md",
+      "change": "created",
+      "bytes": 14927,
+      "sha256": "fcf2c613ed23993e7b0d7afa579824e8d9e609d63939c57fa13838273129fad8",
+      "includedInPublicZip": false
+    },
+    {
+      "file": "docs/customer-reviews-implementation-plan-2026-10-19.md",
+      "change": "created",
+      "bytes": 6979,
+      "sha256": "50e74fe6c359973a3d56cc1c41c090551e7c69a4a7ddc0ef9576fab31bdbc0ec",
+      "includedInPublicZip": false
+    },
+    {
+      "file": "docs/customer-reviews-release-2026-10-19.md",
+      "change": "created",
+      "bytes": 6592,
+      "sha256": "6240e02865d34e9d32447700905c13a0db558e851c84ad37b15ffc6f4867b324",
+      "includedInPublicZip": false
+    },
+    {
+      "file": "faq/index.html",
+      "change": "modified",
+      "bytes": 25918,
+      "sha256": "b279424a9c27dc0516d0c118626b0dd616e81c04c9a617f9237f7d6c0e672ab7",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "FCG_CUSTOMER_REVIEWS_IMPLEMENTATION_REPORT.md",
+      "change": "created",
+      "bytes": 15738,
+      "sha256": "a174ee356095aac00a514569ce32462de7224553dcc669980423fd1bdca52b5c",
+      "includedInPublicZip": false
+    },
+    {
+      "file": "index.html",
+      "change": "modified",
+      "bytes": 157135,
+      "sha256": "dd3953c256e3a5fa4f294ef25a33782225b0ec8ffbb52a3d130413d8100adb46",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "order-online/index.html",
+      "change": "modified",
+      "bytes": 25378,
+      "sha256": "4dcadfcbf93b68e64375caafa7fc8faf8bc637e58dc92898494767a0ac7cf950",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "package.json",
+      "change": "modified",
+      "bytes": 1518,
+      "sha256": "73970cbdf37b2587ad3744eb33b00f9ea3a82a036e18a46d4c0ebc91038d6f72",
+      "includedInPublicZip": false
+    },
+    {
+      "file": "packages/access-control-intercom.html",
+      "change": "modified",
+      "bytes": 36940,
+      "sha256": "6f434fc8f10973b5785012eb639be8f13d98057d018e7a6dc27fff734ec5f729",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "packages/cctv-packages.html",
+      "change": "modified",
+      "bytes": 40234,
+      "sha256": "a19006eafbdd82b1d9964ae5d91978a3339e5e18020861c84a3bd5238677f181",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "packages/digital-marketing.html",
+      "change": "modified",
+      "bytes": 36667,
+      "sha256": "207390d8d9e9a7fc4bfbf99f767f249c043372a3923b08838a95bc927b6bd57f",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "packages/email-hosting.html",
+      "change": "modified",
+      "bytes": 28207,
+      "sha256": "c2a800d7554b5c5147b406a5ff6a361d58b6d8032e7f5078fe2217d93308ceec",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "packages/fanvil-voip-devices.html",
+      "change": "modified",
+      "bytes": 26125,
+      "sha256": "15c5c33ce00620e357031cae0be80f667293066a37d06c89bc2b3af58b67944b",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "packages/graphic-design.html",
+      "change": "modified",
+      "bytes": 37050,
+      "sha256": "6fee7ef0246177dc8690349833ebe94fa0fd5626926995c38381091e8446a06d",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "packages/it-support.html",
+      "change": "modified",
+      "bytes": 40867,
+      "sha256": "d5ed8f786b0dc15cac9fe50343c86acb2f37c46864e41fd7d73da69e645c1df1",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "packages/networking-wifi.html",
+      "change": "modified",
+      "bytes": 36948,
+      "sha256": "6facb3609cae18a73da692433826a1ba1f8e7b720b16b716f0cda3af6a30ebea",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "packages/voip-packages.html",
+      "change": "modified",
+      "bytes": 42720,
+      "sha256": "aef5b0f7e6fa857172624ed1cc6d5a64b2dc4b98ac74ca9d649db45147d9a971",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "packages/website-design.html",
+      "change": "modified",
+      "bytes": 38907,
+      "sha256": "7fcc3b476a0e5edc74137510986872fd3f505873ebe49d0c2ab67788d0b6f034",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "packages/website-hosting.html",
+      "change": "modified",
+      "bytes": 28161,
+      "sha256": "84eb69e74a8eb98bdc5f76d7b50247505ec6f0f2a7761796b6f57b6b14684d55",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "packages/website-redesign.html",
+      "change": "modified",
+      "bytes": 36955,
+      "sha256": "de3642286b4ab2848dfd49781b1e7f8f2ac8d3d4bfc54a2aa4e30385b2fe5790",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "packages.html",
+      "change": "modified",
+      "bytes": 32479,
+      "sha256": "b35e33026858e117d2c7330da56f2171563688d2d0d413941e0646b96bed948a",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "paia/index.html",
+      "change": "modified",
+      "bytes": 29146,
+      "sha256": "76411e87ad3c43e97402bf9eeae27951f15defed4c86afa6d141eae3a3fbfa09",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "phone-catalogue/index.html",
+      "change": "modified",
+      "bytes": 151642,
+      "sha256": "9d61b6ca78ccfdf8ed767b13c7b6447bfc0f225d50d2bbc7912f134301f586c4",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "portal-acceptable-use/index.html",
+      "change": "modified",
+      "bytes": 25593,
+      "sha256": "66c0aed053f2528fdb58de360be1f53bb85b7b9f1f9fe1170f7d5092a9ee91fa",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "price-estimator/index.html",
+      "change": "modified",
+      "bytes": 24299,
+      "sha256": "1c4e5cd78f9fad8166759700803ce6956abb3a33143e8ac7c9eea58ce90309a8",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "pricing/index.html",
+      "change": "modified",
+      "bytes": 28235,
+      "sha256": "42ebd6bd58164171202aaf73dc0b4bd0b94fd602d4e969dc26c7d347539189ed",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "privacy/index.html",
+      "change": "modified",
+      "bytes": 32691,
+      "sha256": "57ee665d46b320e1c20e1e06cd1e9639a3a6c7d1678f56532185411a2a233773",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "projects/cm-alarm-security/index.html",
+      "change": "modified",
+      "bytes": 33081,
+      "sha256": "8bf2e87bb481c3c733823608b74bd65bf03734a84f36d5f6c37da01104202a3d",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "projects/fcg-cloud/index.html",
+      "change": "modified",
+      "bytes": 31627,
+      "sha256": "d80b8fb86721b2b51cb274797ec7ffcd3b3c94aa5168553b6a6da4d9a76746c5",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "projects/index.html",
+      "change": "modified",
+      "bytes": 39886,
+      "sha256": "30b7924cb2a740382f1ee990c9fac9044152031d0932c79d277866911bb4d640",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "projects/muhluri-bee-holdings/index.html",
+      "change": "modified",
+      "bytes": 33257,
+      "sha256": "ac2257b33cb6b99936019bad0a2a5a0002c05439490f0970238442ba1badd126",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "projects/ntsako-innovative/index.html",
+      "change": "modified",
+      "bytes": 32823,
+      "sha256": "0b13b566821f013a9a3825c1b093ef30cab0d27ae646201c1c4243feedbd73d6",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "projects/sk-view-supplier/index.html",
+      "change": "modified",
+      "bytes": 32543,
+      "sha256": "51c144ef7003c83b22fefacd668ab47eadcace10e19ef3a5f0abbb6faf53efdf",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "projects/xikalichani-brands/index.html",
+      "change": "modified",
+      "bytes": 32519,
+      "sha256": "d50f5b6e52bd9422b4af03a876973d7476771d5b955558fe8437675649b6bc23",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "remote-support/index.html",
+      "change": "modified",
+      "bytes": 34303,
+      "sha256": "eec93d95652e250a3b7f83e72f73a7b5eb1324766a47f0009c4c37fcccffc3af",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "scripts/build-booking.mjs",
+      "change": "modified",
+      "bytes": 12719,
+      "sha256": "dd103cefc0c053f8d7cc83d59e6ac612a44683e122e2dd589030742eecb9548f",
+      "includedInPublicZip": false
+    },
+    {
+      "file": "scripts/build-estimator.mjs",
+      "change": "modified",
+      "bytes": 9791,
+      "sha256": "b67fd2ba6a5f35c328e9bbf96597e62db754c5b86538661a8c552e5a2b7e59cb",
+      "includedInPublicZip": false
+    },
+    {
+      "file": "scripts/build-homepage.mjs",
+      "change": "modified",
+      "bytes": 26675,
+      "sha256": "d3c9e85e87f86a649802332daf668d9d72246c9fa9c1cc83457210fee6851104",
+      "includedInPublicZip": false
+    },
+    {
+      "file": "scripts/build-ordering.mjs",
+      "change": "modified",
+      "bytes": 10692,
+      "sha256": "8b4ea8dea1d07261ab82c3c43c4b005b3e8a21bef998831e60d4b64715131377",
+      "includedInPublicZip": false
+    },
+    {
+      "file": "scripts/build-projects.mjs",
+      "change": "modified",
+      "bytes": 20704,
+      "sha256": "c3155003e8f83f4e6736a5882b21df6b7f08e1bda50a1348af2a4dcaeb57f51f",
+      "includedInPublicZip": false
+    },
+    {
+      "file": "scripts/build-reviews.mjs",
+      "change": "created",
+      "bytes": 22098,
+      "sha256": "a9fc812960d3b23e8578aa8aa9e8c42670003aaca3841c5555b79d9c91ac5ee2",
+      "includedInPublicZip": false
+    },
+    {
+      "file": "scripts/build-seo.mjs",
+      "change": "modified",
+      "bytes": 13941,
+      "sha256": "fde7c131e0b41c0d3654353049587cd479414b841de20c287d967fe80e94ea7a",
+      "includedInPublicZip": false
+    },
+    {
+      "file": "scripts/build-support.mjs",
+      "change": "modified",
+      "bytes": 15429,
+      "sha256": "fd1d3f2dcbd999db8aa1b8db37d04e8c2b44a5b560d449f6eeef37ebeed223b0",
+      "includedInPublicZip": false
+    },
+    {
+      "file": "scripts/package-reviews.py",
+      "change": "created",
+      "bytes": 4957,
+      "sha256": "8b6d0388619f1ea719d9325bf1e5329f15ac6b3b040b6dda9f6afcbfe3e94e3e",
+      "includedInPublicZip": false
+    },
+    {
+      "file": "scripts/review-moderation.mjs",
+      "change": "created",
+      "bytes": 32097,
+      "sha256": "37746f4866ccaa392fdbd338a7939bf96749b44831efac123d7d32e673237fda",
+      "includedInPublicZip": false
+    },
+    {
+      "file": "scripts/review-test-fixture.mjs",
+      "change": "created",
+      "bytes": 1834,
+      "sha256": "e3de280d19de8f1032a48252e08ee4aeac7fd8ca248cd13ede5eb5b87fb7bfc1",
+      "includedInPublicZip": false
+    },
+    {
+      "file": "scripts/test-helper-access.mjs",
+      "change": "modified",
+      "bytes": 880,
+      "sha256": "354b9f885019a147ab07181e9fb6d9b3dc710362bab4a0ca31046cb0cb4d0f4b",
+      "includedInPublicZip": false
+    },
+    {
+      "file": "scripts/test-review-api.mjs",
+      "change": "created",
+      "bytes": 10299,
+      "sha256": "b7387583531e26624a16213c2e42f63dbf9faeb64b41838a7f6b0041b06c2f6a",
+      "includedInPublicZip": false
+    },
+    {
+      "file": "scripts/test-review-moderation.mjs",
+      "change": "created",
+      "bytes": 14991,
+      "sha256": "106bae780a9429b61062beb60aa5806ae83c6ed614f69f0b56c0705ccc22d17e",
+      "includedInPublicZip": false
+    },
+    {
+      "file": "scripts/test-review-storage.mjs",
+      "change": "created",
+      "bytes": 3785,
+      "sha256": "e4300f3d795941087f0d9bc298c020340da47ebbcc2e10c1b865957308828bd0",
+      "includedInPublicZip": false
+    },
+    {
+      "file": "scripts/test-reviews-browser.mjs",
+      "change": "created",
+      "bytes": 13985,
+      "sha256": "0618cce274216707e7233995644c236c87739bf894d2609c36f80d0f5b9118f1",
+      "includedInPublicZip": false
+    },
+    {
+      "file": "scripts/test-reviews-integrations.mjs",
+      "change": "created",
+      "bytes": 3713,
+      "sha256": "d86a48a0a5b59b040178e3d36905ec008add1ebf66e84aa858a1353ed0a33644",
+      "includedInPublicZip": false
+    },
+    {
+      "file": "scripts/test-reviews-package.mjs",
+      "change": "created",
+      "bytes": 3795,
+      "sha256": "baea02000e93d35a7b3dbe215d8f4716be635a20cb4b1bf92f2bee9afcd5bec5",
+      "includedInPublicZip": false
+    },
+    {
+      "file": "service-terms/index.html",
+      "change": "modified",
+      "bytes": 27832,
+      "sha256": "0945b2f2b3df39264f0e4ed0ae2e2deb5b5010d024e8a75415e476750b698435",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "services/branding-digital/index.html",
+      "change": "modified",
+      "bytes": 37389,
+      "sha256": "a10f5d3d6fe85b2875d83192da012966ad7a01d29c02173c044a66b83b67b0ba",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "services/cloud-hosting/index.html",
+      "change": "modified",
+      "bytes": 25845,
+      "sha256": "4e4ad390526b1111dab887a4ddef9c52fb8ae241778308b9477c54025caba9ee",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "services/index.html",
+      "change": "modified",
+      "bytes": 25982,
+      "sha256": "2c18fb76cd8a74a5beee72b8d8b73ae37199ba77700dab77e753d2c51c3d675f",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "services/it-support/index.html",
+      "change": "modified",
+      "bytes": 24919,
+      "sha256": "23983bcff3325b8183fe70d7050f23df3edc49029b100bfbe9c213b3d3d1250d",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "services/networking/index.html",
+      "change": "modified",
+      "bytes": 24264,
+      "sha256": "da58cc0ef64672097b0ff006f8e5b777305a8638022a467837852bd08c0af11b",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "services/security/index.html",
+      "change": "modified",
+      "bytes": 24671,
+      "sha256": "7b51b3a577f9edcdcede211586d71a05d9fe1801d1296b0f9eabc56ad39fc310",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "services/voip/index.html",
+      "change": "modified",
+      "bytes": 47912,
+      "sha256": "949b8d4750a50761521905c1d0046f9f68ae1f0a4ce3b672d4ff510a2b4d03ab",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "services/website-development/index.html",
+      "change": "modified",
+      "bytes": 33641,
+      "sha256": "e0536f7746c9780dc4694f906ea2bc8c50d24adbae5737c27cffaddc94c64679",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "sitemap.xml",
+      "change": "modified",
+      "bytes": 5350,
+      "sha256": "24e988f2e85650117ecf0d806990e8b67a259e7934172ce73b21416480bce100",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "src/client-reviews-public.json",
+      "change": "created",
+      "bytes": 36,
+      "sha256": "553a4f749e67f0d2ea177c31c682befb4df407e5ab45d80bd5fb070946f25c44",
+      "includedInPublicZip": false
+    },
+    {
+      "file": "src/client-reviews-settings.json",
+      "change": "created",
+      "bytes": 191,
+      "sha256": "0f95517f74a10dd8f37f5b13de7d12148a17c045e64e52c35b452783dfb30823",
+      "includedInPublicZip": false
+    },
+    {
+      "file": "src/homepage-original-sections.json",
+      "change": "modified",
+      "bytes": 143611,
+      "sha256": "5905386feeca6abc1e8940178a79ee067450d1271fc1fb741dcb3d9687d5e58d",
+      "includedInPublicZip": false
+    },
+    {
+      "file": "src/seo-pages.json",
+      "change": "modified",
+      "bytes": 21927,
+      "sha256": "b7473620c5e14cb011039f612879147865ea0011b8ea2a35e2be4b7061ff8083",
+      "includedInPublicZip": false
+    },
+    {
+      "file": "src/seo-state.json",
+      "change": "modified",
+      "bytes": 6926,
+      "sha256": "e2cba51636ef0b9c330d013d9384660087f1ddfa8f553837c1c387da9d69a537",
+      "includedInPublicZip": false
+    },
+    {
+      "file": "src/seo.json",
+      "change": "modified",
+      "bytes": 12483,
+      "sha256": "674add528edd2c8de154e7a3562a1b105b263481b79915463c24c21ae2a0cb1f",
+      "includedInPublicZip": false
+    },
+    {
+      "file": "src/site-footer.html",
+      "change": "modified",
+      "bytes": 5280,
+      "sha256": "742f33a0a5fd013c47ca2e6fbdc4ecee590693bec6bee4ce817b54a55cac4a04",
+      "includedInPublicZip": false
+    },
+    {
+      "file": "src/site-header.html",
+      "change": "modified",
+      "bytes": 8371,
+      "sha256": "0cfcf4930603d707b1504e4002958794d53c59b2c22575455d7b3b51dc94b8a4",
+      "includedInPublicZip": false
+    },
+    {
+      "file": "voip-signup.html",
+      "change": "modified",
+      "bytes": 110584,
+      "sha256": "382795de144548d9c77686c9ca38510e60875eccebf63f2097b3996abfa6fae0",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "warranty-returns/index.html",
+      "change": "modified",
+      "bytes": 26071,
+      "sha256": "9ffeafc008f2931d0302c180f49de07aaa0b79807769206ccc2af3268122340d",
+      "includedInPublicZip": true
+    },
+    {
+      "file": "website-terms/index.html",
+      "change": "modified",
+      "bytes": 25782,
+      "sha256": "4edb1bf148c933f1198bbe37ca51c6d207169b65249ed067ccd0f8f1f2006731",
+      "includedInPublicZip": true
+    }
+  ]
+}

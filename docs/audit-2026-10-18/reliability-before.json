@@ -1,0 +1,32 @@
+[
+  {
+    "name": "VoIP review renders customer markup as literal text",
+    "status": "FAIL",
+    "error": "Expected values to be strictly equal:\n\n1 !== 0\n"
+  },
+  {
+    "name": "VoIP one click selects one add-on; keyboard toggling stays consistent",
+    "status": "FAIL",
+    "error": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  {\n    checked: true,\n+   selected: 0\n-   selected: 1\n  }\n"
+  },
+  {
+    "name": "VoIP repeated submit creates only one provider navigation",
+    "status": "FAIL",
+    "error": "Expected values to be strictly equal:\n\n2 !== 1\n"
+  },
+  {
+    "name": "VoIP return URL never claims verified application or mailbox acceptance",
+    "status": "FAIL",
+    "error": "The expression evaluated to a falsy value:\n\n  assert(!/application has been received|already reviewing|successfully submitted/i.test(await page.locator('#suc').textContent()))\n"
+  },
+  {
+    "name": "Phone catalogue provider rejection preserves customer details and basket",
+    "status": "FAIL",
+    "error": "Expected values to be strictly equal:\n+ actual - expected\n\n+ ''\n- 'qa@example.test'\n"
+  },
+  {
+    "name": "Quotation missing pricing preserves one mounted form and a retryable transfer",
+    "status": "FAIL",
+    "error": "Expected values to be strictly equal:\n\n2 !== 1\n"
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "checkedAt": "2026-10-18T23:00:27.332749+00:00",
+  "files": [
+    {
+      "file": "assets/remote-support.mjs",
+      "status": 200,
+      "sha256": "a7915d8638c930de5b9057f64320341d669224673ca1da004075a2a3ec05b3b2",
+      "matchesPreAuditProductionSource": true,
+      "matchesCurrentCandidate": false,
+      "contentType": "text/javascript"
+    },
+    {
+      "file": "assets/quotation-form.mjs",
+      "status": 200,
+      "sha256": "47411852e89d645c8e864659e65a10eea03fca38408eac1e3cccf971efc26776",
+      "matchesPreAuditProductionSource": true,
+      "matchesCurrentCandidate": false,
+      "contentType": "text/javascript"
+    },
+    {
+      "file": "chatbot/quotation.mjs",
+      "status": 200,
+      "sha256": "b2bd542788c2dfa1f4447b18775a6494a93596f13df7636e320e9e65fd985794",
+      "matchesPreAuditProductionSource": true,
+      "matchesCurrentCandidate": false,
+      "contentType": "text/javascript"
+    }
+  ]
+}

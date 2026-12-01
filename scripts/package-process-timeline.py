@@ -1,0 +1,77 @@
+"""Create immutable public runtime ZIPs against the reviewed Services Bento base.
+
+This prepares review artifacts only. It does not deploy or include private state.
+"""
+from pathlib import Path
+import hashlib
+import json
+import posixpath
+import re
+import subprocess
+import zipfile
+
+root = Path(__file__).resolve().parent.parent
+release = root.parent / 'hosting-upload-process-timeline-2026-10-22'
+base = root.parent / 'hosting-upload-services-bento-2026-10-22/fcg-services-bento-candidate-2026-10-22-v1.zip'
+sha = lambda data: hashlib.sha256(data).hexdigest()
+assert sha(base.read_bytes()) == 'efd81311ebb886073e64ab9c4f0a584eba30eb0780bc1e6a606d8d440e58989f'
+with zipfile.ZipFile(base) as archive:
+    assert archive.testzip() is None
+    original = {name: archive.read(name) for name in archive.namelist()}
+
+home = (root / 'index.html').read_bytes().decode('utf8')
+style = re.search(r'data-fcg-home-css="([^"]+)"', home)[1]
+names = set(original) | {style}
+assert not any(
+    name.startswith(('/', '\\')) or '..' in name.split('/')
+    or name.split('/')[0] in ['src', 'scripts', 'docs', 'portal', 'fcgportal', 'auth', 'node_modules', 'private', 'public']
+    or re.search(r'chatbot/config|\.env|\.bak|\.backup|uploads/|receipts|ledger|\.(?:md|py|zip)$', name)
+    for name in names
+)
+data = {name: (root / name).read_bytes() for name in sorted(names)}
+assert {'.htaccess', 'chatbot/.htaccess'} <= names
+assert re.search(r'<style data-fcg-home-css="[^"]+">([\s\S]*?)</style>', home)[1].encode() == data[style]
+assert 'HOW_WE_WORK_TIMELINE:START' in home
+for name, body in data.items():
+    if name.endswith(('.js', '.mjs')):
+        for value in re.findall(r"(?:from\s*|import\s*\()\s*['\"]([^'\"]+)['\"]", body.decode('utf8')):
+            if not value.startswith(('/', '.')):
+                continue
+            value = value.split('?')[0].split('#')[0]
+            dependency = value.lstrip('/') if value.startswith('/') else posixpath.normpath(posixpath.join(posixpath.dirname(name), value))
+            assert dependency in data, (name, dependency)
+catalogue = json.loads(data['chatbot/order-catalogue.json'])
+for source, digest in catalogue['sources'].items():
+    assert sha((root / source).read_bytes()) == digest
+
+# Inspect configured passwords privately, never logging their contents.
+private = Path('C:/Users/admin/.codex/private/fcg-quotation-20261016/fcg-assistant.php')
+assert private.is_file()
+php = '$v=require ' + json.dumps(private.as_posix()) + ';$out=[];$scan=function($a)use(&$scan,&$out){foreach($a as$k=>$x){if(is_array($x))$scan($x);elseif(preg_match("/pass(?:word)?/i",(string)$k)&&is_string($x)&&strlen($x))$out[]=$x;}};$scan($v);echo json_encode($out);'
+result = subprocess.run(['php', '-r', php], capture_output=True)
+assert result.returncode == 0
+secrets = json.loads(result.stdout)
+assert secrets
+assert all(not any(secret.encode() in body for secret in secrets) for body in data.values()), 'Private value found in proposed public candidate'
+
+changes = {name: body for name, body in data.items() if original.get(name) != body}
+assert set(changes) == {'index.html', 'assets/homepage-bundle.css', 'assets/homepage-bundle.optimized.css', 'assets/homepage2.css', style}, set(changes)
+release.mkdir(exist_ok=True)
+for kind, content in [('candidate', data), ('update', changes)]:
+    target = release / f'fcg-process-timeline-{kind}-2026-10-22-v1.zip'
+    with zipfile.ZipFile(target, 'x', zipfile.ZIP_DEFLATED) as archive:
+        for name, body in content.items():
+            archive.writestr(name, body)
+    with zipfile.ZipFile(target) as archive:
+        assert archive.testzip() is None and len(archive.namelist()) == len(set(archive.namelist()))
+        assert all(archive.read(name) == body for name, body in content.items())
+    manifest = {
+        'releaseStatus': 'HOLD: review, explicit approval, fresh hosting backup and applicable release gates required; not deployed',
+        'base': {'file': base.name, 'sha256': sha(base.read_bytes()), 'requirement': 'Minimal update requires this exact reviewed Services Bento base; live site currently differs'},
+        'zip': target.name, 'bytes': target.stat().st_size, 'sha256': sha(target.read_bytes()),
+        'files': [{'file': name, 'bytes': len(body), 'sha256': sha(body)} for name, body in content.items()],
+        'deletions': [], 'protectedPathsExcluded': True, 'privateLeakScan': 'PASS', 'catalogueUnchanged': True,
+    }
+    (release / f'process-timeline-{kind}-manifest.json').write_text(json.dumps(manifest, indent=2) + '\n', encoding='utf8')
+    (release / (target.stem + '.sha256')).write_text(manifest['sha256'] + '  ' + target.name + '\n', encoding='utf8')
+    print(json.dumps({key: value for key, value in manifest.items() if key != 'files'} | {'files': len(content)}))

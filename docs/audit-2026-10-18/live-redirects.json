@@ -1,0 +1,67 @@
+[
+  {
+    "url": "http://futurecreativegroup.co.za/",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/",
+    "redirects": [
+      {
+        "from": "http://futurecreativegroup.co.za/",
+        "status": 301,
+        "to": "https://futurecreativegroup.co.za/"
+      },
+      {
+        "from": "https://futurecreativegroup.co.za/",
+        "status": 301,
+        "to": "https://www.futurecreativegroup.co.za/"
+      }
+    ]
+  },
+  {
+    "url": "https://futurecreativegroup.co.za/",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/",
+    "redirects": [
+      {
+        "from": "https://futurecreativegroup.co.za/",
+        "status": 301,
+        "to": "https://www.futurecreativegroup.co.za/"
+      }
+    ]
+  },
+  {
+    "url": "http://www.futurecreativegroup.co.za/",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/",
+    "redirects": [
+      {
+        "from": "http://www.futurecreativegroup.co.za/",
+        "status": 301,
+        "to": "https://www.futurecreativegroup.co.za/"
+      }
+    ]
+  },
+  {
+    "url": "https://www.futurecreativegroup.co.za/services",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/services/",
+    "redirects": [
+      {
+        "from": "https://www.futurecreativegroup.co.za/services",
+        "status": 301,
+        "to": "https://www.futurecreativegroup.co.za/services/"
+      }
+    ]
+  },
+  {
+    "url": "https://www.futurecreativegroup.co.za/services/index.html",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/services/",
+    "redirects": [
+      {
+        "from": "https://www.futurecreativegroup.co.za/services/index.html",
+        "status": 301,
+        "to": "https://www.futurecreativegroup.co.za/services/"
+      }
+    ]
+  }
+]

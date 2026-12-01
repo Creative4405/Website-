@@ -1,0 +1,46 @@
+{
+  "date": "2026-10-16",
+  "publicPages": 45,
+  "sitemapUrls": 43,
+  "canonicalOrigin": "https://www.futurecreativegroup.co.za",
+  "baselineIssues": {
+    "metadata": 37,
+    "no_schema": 24,
+    "image_dimensions": 11,
+    "heading_skip": 7
+  },
+  "finalStaticIssues": {},
+  "duplicateTitlesOrDescriptions": false,
+  "brokenLocalLinks": false,
+  "tests": {
+    "staticSEO": "PASS: 45 pages, metadata/schema contracts, headings, canonical/sitemap/robots, images and references",
+    "homepage": "PASS: 65 responsive layouts, navigation/routing/themes and 4 accessibility scans",
+    "finalThemeInteractionRecheck": "PASS: navigation, routing, legacy fragments, themes and 4 accessibility scans after theme optimization",
+    "portfolio": "PASS: 35 responsive layouts, 7 interaction groups and 4 accessibility scans",
+    "quotationAndAssistant": "PASS: full API/SMTP fixture/browser regression",
+    "booking": "PASS: all 5 types, date/address validation, review/edit/cancel/submit, acknowledgement/retry/dedup/status, assistant prefill, Android/iPhone emulation and accessibility",
+    "SEOContentBrowser": "PASS: 7 mobile service FAQ pages, dark/light new-content accessibility, contact page and catalogue WebP/runtime schema",
+    "preservation": "PASS: all existing controls/actions, HTML tables and catalogue prices preserved",
+    "rebuild": "PASS: identical SEO rebuild leaves pages and lastmod unchanged"
+  },
+  "unchangedProtectedFiles": 113,
+  "existingFilesDeleted": false,
+  "productionDeployed": false,
+  "googleVerification": "Existing public DNS Google verification TXT preserved; account ownership/submission unverified",
+  "realEmailSentBySEOSuite": false,
+  "remainingChecks": [
+    "Apache redirect and header execution, live HTTPS/caching and hosted form smoke tests (production probes blocked by Cloudflare 403)",
+    "Search Console account access, sitemap submission, indexing/field reports and selected canonical",
+    "Business Profile ownership/verification, current categories and real address/storefront eligibility",
+    "Google-hosted Rich Results Test and Schema.org validation after deployment",
+    "Production Core Web Vitals/INP; homepage lab blocking time did not improve",
+    "Physical Android/iPhone and native Safari checks"
+  ],
+  "performanceReport": "seo-performance.json",
+  "hostingArchive": {
+    "name": "fcg-seo-update-2026-10-16.zip",
+    "bytes": 1573345,
+    "files": 130,
+    "sha256": "6382eb817da0e49961b2372ea75ab5b1f281dd2d94102065fe0a8ec170ca01e5"
+  }
+}

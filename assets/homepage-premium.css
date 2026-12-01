@@ -1,0 +1,169 @@
+/* Homepage presentation only. Bundled by build-homepage.mjs after the base
+   styles; no shared navigation, forms, pricing or case-study page overrides. */
+
+/* A quiet editorial canvas gives the copy and real photography their own space. */
+#hero .hp-container { width: min(1280px, calc(100% - 64px)); }
+#hero h1 > .hp-hero-accent { color: #9ed5e6; }
+#hero .hp-kicker { margin-bottom: 26px; }
+#hero .hp-hero-panels { max-width: 570px; }
+#hero .hp-hero-description { margin-bottom: 28px; }
+#hero .hp-actions { gap: 12px 24px; }
+#hero .hp-button {
+  background: #9ed5e6;
+  border-color: #9ed5e6;
+  color: #082331;
+  border-radius: 8px;
+  font-size: 13px;
+  min-height: 52px;
+  padding: 14px 22px;
+}
+#hero .hp-button:hover { background: #c0e5ef; border-color: #c0e5ef; color: #082331; }
+#hero .hp-button--quiet {
+  background: transparent;
+  border-color: transparent;
+  color: #e4eef5;
+  padding-inline: 0;
+  border-radius: 0;
+  gap: 16px;
+}
+#hero .hp-button--quiet:hover {
+  background: transparent;
+  border-color: transparent;
+  color: #b9e6f2;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+#hero .hp2-location { margin-top: 24px; }
+#hero .hp-hero-footer {
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 12px 24px;
+}
+#hero .hp-hero-indicators { gap: 10px; }
+#hero .hp-hero-dot {
+  display: flex;
+  justify-content: flex-start;
+  gap: 9px;
+  width: auto;
+  flex: 1 1 0;
+  min-width: 44px;
+  padding: 10px 10px 15px;
+}
+#hero .hp-hero-dot::after { left: 10px; right: 10px; bottom: 0; }
+#hero .hp-hero-dot-label { font: 600 11px/1.4 var(--font-body, 'Manrope', sans-serif); }
+#hero .hp-hero-dot[aria-current=true] { color: #c3ebf5; }
+#hero .hp-hero-control { border-radius: 50%; }
+#hero [data-hero-play] { border-radius: 24px; }
+#hero .hp-hero-discover { grid-column: 2; grid-row: 2; font-size: 11px; }
+#hero .hp-hero-footnote {
+  grid-column: 1;
+  grid-row: 2;
+  justify-content: flex-start;
+  gap: 24px;
+  font-size: 10px;
+}
+@media (min-width: 1100px) {
+  #hero .hp-hero-images {
+    overflow: hidden;
+  }
+}
+@media (min-width: 601px) and (max-width: 1099px) {
+  #hero .hp-hero-dot-label { display: none; }
+  #hero .hp-hero-dot { justify-content: center; }
+  #hero .hp-hero-footnote { flex-direction: row; }
+}
+@media (max-width: 600px) {
+  #hero .hp-container { width: calc(100% - 40px); }
+  #hero .hp-kicker { font-size: 9px; margin-bottom: 22px; }
+  #hero .hp-hero-description { margin-bottom: 22px; }
+  #hero .hp-hero-panels { min-height: 196px; }
+  #hero .hp-actions { gap: 4px; }
+  #hero .hp-button { font-size: 12px; min-height: 50px; padding: 13px 18px; }
+  #hero .hp-button--quiet { min-height: 44px; width: auto; align-self: flex-start; padding: 10px 0; }
+  #hero .hp2-location { margin-top: 18px; }
+  #hero .hp-hero-footer { grid-template-columns: auto minmax(0, 1fr); gap: 12px; }
+  #hero .hp-hero-indicators { gap: 8px; }
+  #hero .hp-hero-dot { width: 100%; justify-content: center; padding-inline: 4px; }
+  #hero .hp-hero-dot::after { left: 4px; right: 4px; }
+  #hero .hp-hero-dot-label { display: none; }
+  #hero .hp-hero-footnote { grid-column: 1/-1; grid-row: 3; justify-content: space-between; gap: 8px; font-size: 9px; }
+  #hero .hp-hero-discover { font-size: 10px; }
+}
+@media (max-width: 359px) {
+  #hero .hp-container { width: calc(100% - 32px); }
+  #hero .hp-hero-panels { min-height: 220px; }
+  #hero .hp-hero-indicators { gap: 4px; }
+}
+
+/* Six connected services: keep the semantic whole-card links and reading order. */
+.hp2 #services { --bento-radius: 16px; --bento-tint: color-mix(in srgb, var(--hp-panel) 89%, var(--hp-accent)); }
+.hp2 #services .hp-bento-link {
+  transition: transform .2s, border-color .2s, background-color .2s, box-shadow .2s;
+}
+.hp2 #services .hp-bento-link:hover { transform: translateY(-2px); }
+.hp2 #services .hp-icon { background: transparent; }
+.hp2 #services .hp-bento-index { color: var(--bento-accent); }
+.hp2 #services .hp-bento-copy h3 { font-weight: 600; letter-spacing: -.03em; }
+.hp2 #services .hp-bento-action { font-weight: 700; }
+.hp2 #services .hp-bento-arrow { font-size: 19px; }
+@media (min-width: 1200px) {
+  .hp2 #services .hp-bento-link { padding: 28px; min-height: 338px; }
+  .hp2 #services .hp-bento-copy { margin-top: 24px; }
+  .hp2 #services .hp-bento-visual { top: 23px; right: 18px; width: 90px; height: 50px; }
+  .hp2 #services .hp-service:is(:first-child,:last-child) .hp-bento-link {
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, .65fr);
+  }
+  .hp2 #services .hp-service:is(:first-child,:last-child) h3 { font-size: clamp(25px, 2.05vw, 29px); }
+  .hp2 #services .hp-service:is(:first-child,:last-child) .hp-bento-visual { width: 100%; height: auto; }
+}
+
+/* Give every real client project a consistent, legible image and action area. */
+.hp2 #projects .pf-home-heading { grid-template-columns: 1.25fr 1fr; }
+.hp2 #projects .pf-collection-line { display: flex; font-size: 10px; }
+.hp2 #projects .pf-card,
+.hp2 #projects .pf-card:nth-child(n+3) {
+  flex-direction: column;
+  border-color: var(--hp-line);
+}
+.hp2 #projects .pf-preview,
+.hp2 #projects .pf-card:nth-child(n+3) .pf-preview {
+  display: block;
+}
+.hp2 #projects .pf-screen,
+.hp2 #projects .pf-card:nth-child(n+3) .pf-screen { min-height: 0; flex: none; border-radius: 0; }
+.hp2 #projects .pf-browser-bar,
+.hp2 #projects .pf-card:nth-child(n+3) .pf-browser-bar { font-size: 10px; padding: 10px 12px; gap: 12px; }
+.hp2 #projects .pf-card:nth-child(n+3) .pf-dots { display: flex; }
+.hp2 #projects .pf-card-copy,
+.hp2 #projects .pf-card:nth-child(n+3) .pf-card-copy { display: flex; flex-direction: column; flex: 1; }
+.hp2 #projects .pf-card h3,
+.hp2 #projects .pf-card:nth-child(n+3) h3 { font-weight: 600; margin-bottom: 14px; }
+.hp2 #projects .pf-card-copy > p,
+.hp2 #projects .pf-card:nth-child(n+3) .pf-card-copy > p { line-height: 1.8; min-height: 0; margin-bottom: 22px; }
+.hp2 #projects .pf-tags,
+.hp2 #projects .pf-card:nth-child(n+3) .pf-tags { display: flex; flex-wrap: wrap; margin: 0 0 24px; }
+.hp2 #projects .pf-tags li { border-radius: 5px; padding: 5px 9px; }
+.hp2 #projects .pf-card-actions { padding-top: 20px; }
+.hp2 #projects .pf-card .pf-button { background: transparent; color: var(--hp-ink); border-color: var(--hp-line); }
+.hp2 #projects .pf-card .pf-button:hover { background: var(--hp-soft); border-color: var(--hp-accent); }
+.hp2 #projects .pf-live { color: var(--hp-copy); }
+@media (max-width: 760px) {
+  .hp2 #projects .pf-home-heading { grid-template-columns: 1fr; }
+  .hp2 #projects .pf-collection-line { font-size: 9px; gap: 20px; }
+  .hp2 #projects .pf-tags,
+  .hp2 #projects .pf-card:nth-child(n+3) .pf-tags { margin-bottom: 20px; gap: 6px; }
+  .hp2 #projects .pf-tags li { font-size: 9px; }
+  .hp2 #projects .pf-card-actions { gap: 10px 12px; }
+  .hp2 #projects .pf-live { font-size: 11px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #hero *, .hp2 #services *, .hp2 #projects * { animation: none !important; transition: none !important; }
+  .hp2 #services .hp-bento-link:hover { transform: none; }
+  .hp2 #projects .pf-preview:hover img { transform: none; }
+}
+
+/* Disable only the effects replaced by Motion after its bundle is ready. */
+.hp2[data-motion-ready] #hero .hp-hero-picture { transition: none; }
+.hp2[data-motion-ready] #services .hp-bento-link { transition: border-color .2s, background-color .2s, box-shadow .2s; }
+.hp2[data-motion-ready] #services .hp-bento-link:hover { transform: none; }
+.hp2[data-motion-ready] #projects .pf-screen img { transition: none; }
+.hp2[data-motion-ready] #projects .pf-preview:hover .pf-screen img { transform: none; }

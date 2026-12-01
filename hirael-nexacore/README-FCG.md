@@ -1,0 +1,1 @@
+NexaCore source from https://hirael.com/r/nexacore.json (MIT; see LICENSE). These React/shadcn files are separate for review and are not integrated into the PHP/HTML/vanilla JavaScript website. Registry dependencies: lucide-react and the shadcn button component.

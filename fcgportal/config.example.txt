@@ -22,15 +22,3 @@ FCG_SMTP_PORT=587
 FCG_SMTP_TLS=1
 FCG_SMTP_USER=info@futurecreativegroup.co.za
 FCG_SMTP_PASSWORD=replace-with-mailbox-password
-
-# Optional approved-user OAuth login.
-# Buttons appear only when the matching provider is fully configured.
-GOOGLE_CLIENT_ID=
-GOOGLE_CLIENT_SECRET=
-GOOGLE_REDIRECT_URI=https://futurecreativegroup.co.za/portal/auth/google/callback
-
-APPLE_CLIENT_ID=
-APPLE_TEAM_ID=
-APPLE_KEY_ID=
-APPLE_PRIVATE_KEY=
-APPLE_REDIRECT_URI=https://futurecreativegroup.co.za/portal/auth/apple/callback

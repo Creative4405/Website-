@@ -39,37 +39,6 @@ FCG_SMTP_PASSWORD
 
 If SMTP is not configured, support tickets are still saved to the SQLite database, but email alerts will be skipped.
 
-## Optional Google and Apple Login
-
-The portal keeps the existing email/access-code login and can add OAuth buttons when provider credentials are present.
-
-Google callback URL:
-
-```text
-https://futurecreativegroup.co.za/portal/auth/google/callback
-```
-
-Apple callback URL:
-
-```text
-https://futurecreativegroup.co.za/portal/auth/apple/callback
-```
-
-Add these environment variables only on the server. Do not place secrets in frontend code:
-
-```text
-GOOGLE_CLIENT_ID
-GOOGLE_CLIENT_SECRET
-GOOGLE_REDIRECT_URI
-APPLE_CLIENT_ID
-APPLE_TEAM_ID
-APPLE_KEY_ID
-APPLE_PRIVATE_KEY
-APPLE_REDIRECT_URI
-```
-
-Google and Apple users are never auto-created. The verified OAuth email or existing provider ID must match an approved active account in `fcgportal/data/portal-users.json`.
-
 ## Portal Accounts
 
 Live portal accounts should be managed in:

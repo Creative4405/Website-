@@ -1,0 +1,27 @@
+{
+  "system": {
+    "width": 1127,
+    "height": 685,
+    "smallHeight": 438
+  },
+  "digital": {
+    "width": 1789,
+    "height": 1392,
+    "smallHeight": 560
+  },
+  "security": {
+    "width": 1837,
+    "height": 1326,
+    "smallHeight": 520
+  },
+  "infrastructure": {
+    "width": 1863,
+    "height": 1134,
+    "smallHeight": 438
+  },
+  "cloud": {
+    "width": 1651,
+    "height": 1229,
+    "smallHeight": 536
+  }
+}

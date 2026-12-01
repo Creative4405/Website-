@@ -1,0 +1,206 @@
+{
+  "/about/coverage/": {
+    "hash": "406d4398c71133b1a85aa0a5d94ae241964813710a26a5c1e4d644877dbcf8e7",
+    "lastmod": "2026-10-29"
+  },
+  "/about/": {
+    "hash": "052a0b4b591b098f908034fb83d625de145d01525c4d7efffae47dc187e9e2a6",
+    "lastmod": "2026-10-29"
+  },
+  "/book-consultation/": {
+    "hash": "1cf05c9e915c755cf9c5d8f99918830f6d44d54b7becd8333393d9fd4fffc85a",
+    "lastmod": "2026-10-29"
+  },
+  "/contact/": {
+    "hash": "ea936f0b072a4f5383b95da022ddf1a70260435bb10fab1638a78f1863d60b2a",
+    "lastmod": "2026-10-29"
+  },
+  "/cookie-policy/": {
+    "hash": "8f82df0aeb87524c992581f5cb78df5b4aee068f0b27f4c10d084cfa40f2b8a4",
+    "lastmod": "2026-10-29"
+  },
+  "/faq/": {
+    "hash": "577a1ca892793c7f329ddd2e94b86812e6916b2aba8639356bede7c8b6779859",
+    "lastmod": "2026-10-29"
+  },
+  "/": {
+    "hash": "d742e4b2edf30fd16d643b9aa9f604b85c9fd97d485ebe1dbc0caf2be80d8ab4",
+    "lastmod": "2026-11-02"
+  },
+  "/packages/access-control-intercom.html": {
+    "hash": "3eb4bbbde35e6dc71b2b0295ff0f0d209d954485ea25fcac91fc27f1ecee60d8",
+    "lastmod": "2026-10-29"
+  },
+  "/packages/cctv-packages.html": {
+    "hash": "0e9899fa31fa19ba1b7e8bbce6afc1fa3ee6f506ffe41483518e98769860aeeb",
+    "lastmod": "2026-10-29"
+  },
+  "/packages/digital-marketing.html": {
+    "hash": "03ab27e523e2e756d12ddf761de71c65aaf2c28e11c39d96929b45158cbd4e2e",
+    "lastmod": "2026-10-29"
+  },
+  "/packages/email-hosting.html": {
+    "hash": "89e6cab823ce9d53fb6d2b4eabf8fccfa1dc8a97c618c2db70daec58cc19ee05",
+    "lastmod": "2026-10-29"
+  },
+  "/packages/fanvil-voip-devices.html": {
+    "hash": "6092e816feb1b0c63b0040969c6d3994c95b51607244210321252a159ba6af48",
+    "lastmod": "2026-10-29"
+  },
+  "/packages/graphic-design.html": {
+    "hash": "45b32998ae92ea7ff4c133c6ce16c19009e213078ef9de7c10ae9fd304031de5",
+    "lastmod": "2026-10-29"
+  },
+  "/packages/it-support.html": {
+    "hash": "61f770166ab07119ba6a3288ceee28cc5ecec38e16b8f839db881db095cf9dc7",
+    "lastmod": "2026-10-29"
+  },
+  "/packages/networking-wifi.html": {
+    "hash": "e3c3bfc55b9748e465efe093a81502edcc5ac0baaf960c99c58180026fdf3954",
+    "lastmod": "2026-10-29"
+  },
+  "/packages/voip-packages.html": {
+    "hash": "7e61da329d913a00a0e178a679370ee42aad027a227726441f0174706cbf0234",
+    "lastmod": "2026-10-29"
+  },
+  "/packages/website-design.html": {
+    "hash": "b8f52b20f76749cbfdb7984280d49a5a6f6869508bf6605e600dfd52ab6340aa",
+    "lastmod": "2026-10-29"
+  },
+  "/packages/website-hosting.html": {
+    "hash": "fc77455efc7c8124c987fb912088e6a7ad141ed2b293701d6155e92bd08ee266",
+    "lastmod": "2026-10-29"
+  },
+  "/packages/website-redesign.html": {
+    "hash": "9b6dc916d6674e5257da2b24c0c8410d9a2b3cddab00d28fa4120ac57dc9e2b5",
+    "lastmod": "2026-10-29"
+  },
+  "/packages.html": {
+    "hash": "3f7a939b50f90d15af80dc801470f85b1480a3c236b323346cc8f1202b997604",
+    "lastmod": "2026-10-29"
+  },
+  "/paia/": {
+    "hash": "7c823203bd19166a0daddbe64ff0f753de05f7337a0abdd4a0e32d29e6b096f6",
+    "lastmod": "2026-10-29"
+  },
+  "/phone-catalogue/": {
+    "hash": "33197abad2c5c9a9684f239a3111ed4c574f9bc9edd0964f6f393dc01dde087a",
+    "lastmod": "2026-10-29"
+  },
+  "/portal-acceptable-use/": {
+    "hash": "e7b8face78addc68f4948515874cfd15b7df51ff970a8c3ada75101d0fe94854",
+    "lastmod": "2026-10-29"
+  },
+  "/pricing/": {
+    "hash": "d6cf23469c16c26659f9d1a80e7e128551476280385dccb83362fc7e423b6b0e",
+    "lastmod": "2026-10-29"
+  },
+  "/privacy/": {
+    "hash": "f3ec8576c0788606c39d150c39d1137ee3fbb58b570d7e6d836b35dfa79ba787",
+    "lastmod": "2026-10-29"
+  },
+  "/projects/cm-alarm-security/": {
+    "hash": "5e69222bff023dbc5d109481fb354120ca73d41b4cc2f118773e548f6c762f1b",
+    "lastmod": "2026-10-29"
+  },
+  "/projects/fcg-cloud/": {
+    "hash": "0f2e9a9a3567ff1fa2d63b35bdb830353ebf733e8a43308a4940dce48d801bae",
+    "lastmod": "2026-10-29"
+  },
+  "/projects/": {
+    "hash": "29b3923ea43095281244de2fbd21355c8612adc9fab868a13e3369b08e04eb3e",
+    "lastmod": "2026-10-29"
+  },
+  "/projects/muhluri-bee-holdings/": {
+    "hash": "73ccf6bd672e51f1ee43d7a3d80ba1d4c8cec5e9ac3326d5a00a712abedf8eaf",
+    "lastmod": "2026-10-29"
+  },
+  "/projects/ntsako-innovative/": {
+    "hash": "abafbe028228bdbb7baa144922f86632c4c6d0867899e1c1bf52d6be18260e3b",
+    "lastmod": "2026-10-29"
+  },
+  "/projects/sk-view-supplier/": {
+    "hash": "184be7a0359ed2f9e95cb723924af3650803dd2931eaab07866831bc66db17d9",
+    "lastmod": "2026-10-29"
+  },
+  "/projects/xikalichani-brands/": {
+    "hash": "cd74b9d988f14f5ae5b537c15c29572c862f77fec1f010cfdba19ac19407a4c1",
+    "lastmod": "2026-10-29"
+  },
+  "/service-terms/": {
+    "hash": "65c433e738e0e848a673fc7219b2ab22443b658a2dd07fb02cd30a4cfdc890be",
+    "lastmod": "2026-10-29"
+  },
+  "/services/branding-digital/": {
+    "hash": "ff2bdf2c752dc0c2b3fc63daebccb5fd89f9c5e752a360f5764e6a430f1b15f4",
+    "lastmod": "2026-10-29"
+  },
+  "/services/cloud-hosting/": {
+    "hash": "78ea4a9b79cf228efe85fb48db329eec41a68848722782b191bcf5fadf3acb99",
+    "lastmod": "2026-10-29"
+  },
+  "/services/": {
+    "hash": "abc22bcd9115a434e1ad84f8e90f2054681d58131cba80e9a0aa0126d2a42884",
+    "lastmod": "2026-10-29"
+  },
+  "/services/it-support/": {
+    "hash": "9b32adaef9d0fa4821fa7d7f205cbec601093511002848786b3e7afe65a92c5b",
+    "lastmod": "2026-10-29"
+  },
+  "/services/networking/": {
+    "hash": "f78ccb4aea0272e44ca96ec394c9d44d1d46ccc8b9eaa2ffa9eefc686e2c0857",
+    "lastmod": "2026-10-29"
+  },
+  "/services/security/": {
+    "hash": "7116e8adb9cdd0cb031a82fa11156c36b929c6aac1e1f1c03f8b1d6db7bef6a9",
+    "lastmod": "2026-10-29"
+  },
+  "/services/voip/": {
+    "hash": "8e812c0c9c07c63d8c8dd6144039632013fa7a5dc92afa4c5de3e1dab8f0d9e6",
+    "lastmod": "2026-10-29"
+  },
+  "/services/website-development/": {
+    "hash": "33a5db489f8c910961ccc95cfacb4aa00dce0c3a54310a1d127d5ed32bf936c2",
+    "lastmod": "2026-10-29"
+  },
+  "/thankyou.html": {
+    "hash": "b55ae52c41156b75c213dab71c6a9d9d53284c547616fd73720f8366ac754236",
+    "lastmod": "2026-10-17"
+  },
+  "/voip-signup.html": {
+    "hash": "7619aca55433674a98f857fb4942ae887900ffe27a0485f725ae346434ed67db",
+    "lastmod": "2026-10-29"
+  },
+  "/warranty-returns/": {
+    "hash": "7c44867fdb565f996354508fa430f6013f4aa4a7b5481ac01bedac66881fdb8a",
+    "lastmod": "2026-10-29"
+  },
+  "/website-terms/": {
+    "hash": "9f3ef80317f8def5af2e646a26e9b817581d91d1a687359ca39ed9b427b96dd6",
+    "lastmod": "2026-10-29"
+  },
+  "/price-estimator/": {
+    "hash": "72fce4d39ec5df8dd117be2567b6908d02796c7b7efd0877b6a9ecbeff650461",
+    "lastmod": "2026-10-29"
+  },
+  "/remote-support/": {
+    "hash": "f7c7cf36bddf8f2f9f32f8d9a3f02f2c56e780d3dd6d7e6ed0f8176b26f6cace",
+    "lastmod": "2026-10-29"
+  },
+  "/order-online/": {
+    "hash": "855a2b2e344daad9e0c6c3fcbca0f1cfb686a36edf29567046400d71ef1ffeb2",
+    "lastmod": "2026-10-29"
+  },
+  "/client-reviews/": {
+    "hash": "a1a70463df6959a241f76fd5f6bd5c9026ff0f49f8fb301efd0acb31a15aa1b0",
+    "lastmod": "2026-10-29"
+  },
+  "/managed-services/": {
+    "hash": "c011ee6a8eebfd21cc9b5ef324b22e11aef8f5dc7d895a1e6c621a4fdd1b1ec2",
+    "lastmod": "2026-10-29"
+  },
+  "/smart-workspace/": {
+    "hash": "1395e8c12346ff27f5ba6afe607de8bb5b3d3684dae43f2fa14172ba210b19c1",
+    "lastmod": "2026-11-02"
+  }
+}

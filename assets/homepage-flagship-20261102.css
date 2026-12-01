@@ -1,0 +1,150 @@
+/* FCG flagship: editorial technology, grounded in the existing content. */
+.hp-nexus .hp2 { --flagship-radius:16px; }
+.hp-nexus .hp2 > section:not(#hero) { padding-block:clamp(80px,9vw,144px)!important; }
+.hp-nexus .hp2 :is(.hp-section-head h2,.pf-home-heading h2) { font-size:clamp(44px,4.8vw,78px); letter-spacing:-.065em; line-height:1; }
+.hp-nexus .hp2 :is(.hp-section-head,.pf-home-heading) { gap:56px; margin-bottom:clamp(42px,5vw,76px); }
+
+/* One luminous stage, with typography and actions in the foreground. */
+.hp-nexus #hero.hp-hero-slider { background:radial-gradient(ellipse at 74% 44%,#185c6c55,transparent 50%),var(--hp-bg); }
+html.light .hp-nexus #hero.hp-hero-slider { background:radial-gradient(ellipse at 76% 44%,#a6dce466,transparent 52%),var(--hp-bg); }
+.hp-nexus #hero .hp-hero-content { padding-top:clamp(118px,10vw,150px); }
+.hp-nexus #hero h1 { font-size:clamp(68px,6.5vw,116px); letter-spacing:-.075em; line-height:.97; }
+.hp-nexus #hero .hp-hero-description { font-size:clamp(15px,1.15vw,17px); max-width:44ch; }
+.hp-nexus #hero .nexus-orbits { opacity:.85; }
+.hp-nexus #hero .nexus-hero-poster { filter:drop-shadow(0 25px 34px #00142130); }
+.hp-nexus #hero .nexus-visual-caption { font-size:10px; letter-spacing:.16em; }
+.hp-nexus #hero .hp-hero-footer { border-top:1px solid var(--hp-line); }
+.hp-nexus #hero .hp-hero-control { transition:background-color .2s,border-color .2s,color .2s; }
+.hp-nexus #hero .hp-hero-control:is(:hover,:focus-visible) { border-color:var(--hp-accent); }
+.hp-nexus #hero .fcg-stage-caption { position:absolute; z-index:3; left:8%; bottom:10%; pointer-events:none; color:var(--hp-accent); }
+.hp-nexus #hero .fcg-stage-caption-inner { display:inline-flex; align-items:center; gap:8px; padding:8px 12px; border:1px solid var(--hp-line); border-radius:99px; background:var(--hp-panel); font:500 10px/1.2 var(--font-mono,monospace); letter-spacing:.04em; }
+.hp-nexus #hero .fcg-stage-caption-line { width:16px; height:1px; background:currentColor; }
+
+/* Company introduction: a graphic pause between the hero and services. */
+.hp-nexus .hp2 > #about { padding-block:clamp(76px,7vw,110px)!important; background:var(--hp-soft); }
+.hp-nexus .hp2-credibility { grid-template-columns:1.08fr .92fr; gap:clamp(40px,7vw,110px); }
+.hp-nexus .hp2-credibility h2 { font-size:clamp(42px,4.3vw,70px); letter-spacing:-.06em; line-height:1.02; }
+.hp-nexus .hp2-credibility>div:last-child { max-width:52ch; padding-top:12px; }
+.hp-nexus .hp2-credentials { margin-top:56px; padding-top:28px; }
+
+/* Services: six distinct, verified offerings, with no decorative stock claims. */
+.hp-nexus .hp2 #services .hp-bento-grid { gap:14px; }
+.hp-nexus .hp2 #services .hp-service:nth-child(n) .hp-bento-link { border-radius:var(--flagship-radius); border-color:var(--hp-line); min-height:265px; }
+.hp-nexus .hp2 #services .hp-service:nth-child(n) h3 { font-size:clamp(25px,2.2vw,34px); line-height:1.06; }
+.hp-nexus .hp2 #services .hp-bento-index { letter-spacing:-.04em; font-size:26px; }
+.hp-nexus .hp2 #services .hp-service-labels span { border-radius:5px; font-size:10px; letter-spacing:.035em; text-transform:uppercase; }
+.hp-nexus .hp2 #services .hp-bento-action { font-size:12px; }
+
+/* Real project imagery takes priority in a generous case-study composition. */
+.hp-nexus .hp2 #projects { background:var(--hp-soft); }
+.hp-nexus .hp2 #projects .pf-grid { gap:24px; }
+.hp-nexus .hp2 #projects .pf-card:nth-child(n) { border-radius:var(--flagship-radius); }
+.hp-nexus .hp2 #projects .pf-card:is(:first-child,:last-child) { grid-template-columns:1.4fr 1fr; gap:0; }
+.hp-nexus .hp2 #projects .pf-card:is(:first-child,:last-child) .pf-preview { padding:24px; }
+.hp-nexus .hp2 #projects .pf-card-copy { padding:clamp(28px,3vw,48px); }
+.hp-nexus .hp2 #projects .pf-card h3 { letter-spacing:-.055em; }
+.hp-nexus .hp2 #projects .pf-screen { box-shadow:0 18px 50px #00142222; }
+
+/* An editorial process and a clear comparison of published packages. */
+.hp-nexus #process .hp-timeline-steps { gap:0; }
+.hp-nexus #process .hp-timeline-step { padding:30px 0; border-top:1px solid var(--hp-line); border-bottom:0; }
+.hp-nexus #process .hp-timeline-step:last-child { border-bottom:1px solid var(--hp-line); }
+.hp-nexus #process .hp-timeline-marker { font-size:42px; }
+.hp-nexus #process .hp-timeline-entry h3 { font-size:clamp(30px,3vw,44px); letter-spacing:-.05em; }
+.hp-nexus .hp2 .hp-packages { border-radius:var(--flagship-radius); }
+.hp-nexus .hp2 .hp-package { padding:clamp(28px,3vw,44px); }
+.hp-nexus .hp2 .hp-price { font-size:clamp(38px,3.4vw,52px); }
+
+/* The final enquiry and footer stay readable and functional. */
+.hp-nexus .hp2 #contact { background:radial-gradient(ellipse at 80% 30%,#1f6f7d55,transparent 55%),#092334; }
+.hp-nexus .hp2 #contact h2 { letter-spacing:-.065em; }
+.hp-nexus .hp2 .hp-quote { border-radius:var(--flagship-radius); }
+.hp-home.fcg-connected footer { border-top-color:#8bb4c344; }
+.hp-home.fcg-connected .site-footer-brand strong { letter-spacing:.09em; }
+
+/* Entrances never hide content or delay interaction. */
+@media(prefers-reduced-motion:no-preference) {
+  .hp-home #nav .fcg-header-inner { animation:flagship-nav .36s ease-out both; }
+  .hp-nexus #hero .hp-kicker { animation:flagship-enter .42s ease-out both; }
+  .hp-nexus #hero h1 { animation:flagship-enter .54s cubic-bezier(.22,1,.36,1) both; }
+  @keyframes flagship-enter { from { transform:translateY(8px); } to { transform:translateY(0); } }
+  @keyframes flagship-nav { from { transform:translateY(-6px); } to { transform:translateY(0); } }
+}
+@media(max-width:900px) {
+  .hp-nexus #hero h1 { font-size:clamp(62px,9vw,88px); }
+  .hp-nexus .hp2-credibility { grid-template-columns:1fr; gap:28px; }
+  .hp-nexus .hp2 #projects .pf-card:is(:first-child,:last-child) { grid-template-columns:1fr; }
+  .hp-nexus #hero .fcg-stage-caption { left:4%; bottom:8%; }
+}
+@media(max-width:600px) {
+  .hp-nexus .hp2 > section:not(#hero) { padding-block:68px!important; }
+  .hp-nexus #hero .hp-hero-content { padding-top:112px; }
+  .hp-nexus #hero h1 { font-size:clamp(40px,12vw,68px); }
+  .hp-nexus #hero .hp-hero-description { font-size:14px; }
+  .hp-nexus .hp2-credibility h2 { font-size:40px; }
+  .hp-nexus .hp2 #services .hp-service:nth-child(n) .hp-bento-link { min-height:0; }
+  .hp-nexus .hp2 #projects .pf-card:is(:first-child,:last-child) .pf-preview { padding:16px 16px 0; }
+  .hp-nexus #process .hp-timeline-step { padding:24px 0; }
+  .hp-nexus .hp2 .hp-package { padding:28px; }
+}
+@media(prefers-reduced-motion:reduce) { .hp-nexus #hero .hp-hero-control { transition:none; } }
+
+/* Keep the enlarged project section in normal layout to avoid overlapping the timeline. */
+.hp-nexus .hp2 #projects{content-visibility:visible;contain-intrinsic-block-size:none}
+
+@media (min-width:601px) and (max-width:900px){.hp-nexus #hero .hp-hero-panels{min-height:200px}}
+
+/* The selected module has a direct, keyboard-accessible path to its service. */
+.hp-nexus #hero .fcg-machine-service-link{display:inline-flex;align-items:center;min-height:44px;color:var(--hp-accent);font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.hp-nexus #hero .fcg-machine-service-link:focus-visible{outline:3px solid var(--hp-accent);outline-offset:3px}
+
+.hp-nexus #hero .fcg-machine-service-link[hidden]{display:none}
+
+/* The 3D controls use a dark surface in both themes. */
+html .hp-nexus #hero .fcg-machine-service-link{color:#8bdfeb}
+html .hp-nexus #hero .fcg-machine-service-link:focus-visible{outline-color:#8bdfeb}
+
+.hp-workspace-preview{padding:clamp(70px,8vw,130px) 0;background:#071b26;color:#e8f6fa}.hp-workspace-preview-inner{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);align-items:center;gap:clamp(30px,5vw,80px)}.hp-workspace-preview h2{font-size:clamp(40px,4.3vw,72px);letter-spacing:-.06em;line-height:1.04;margin:18px 0 24px}.hp-workspace-preview h2 span{color:#8bdfeb}.hp-workspace-preview p:not(.hp-kicker){max-width:48ch;color:#c4dce3;line-height:1.7;margin-bottom:28px}.hp-workspace-preview img{display:block;width:100%;height:auto;border:1px solid #8bdfeb2b;border-radius:18px}@media(max-width:760px){.hp-workspace-preview-inner{grid-template-columns:1fr}.hp-workspace-preview{padding:68px 0}.hp-workspace-preview h2{font-size:40px}}
+
+/* Flagship polish: the existing content remains the visual hierarchy. */
+.hp-nexus #hero.hp-hero-slider{background:radial-gradient(ellipse at 78% 43%,#1d68744f,transparent 49%),radial-gradient(ellipse at 23% 4%,#1e48572b,transparent 52%),var(--hp-bg)}
+html.light .hp-nexus #hero.hp-hero-slider{background:radial-gradient(ellipse at 78% 43%,#9ad7de66,transparent 50%),var(--hp-bg)}
+.hp-nexus #hero .nexus-hero-poster{filter:drop-shadow(0 35px 38px #00111c38)}
+.hp-nexus #hero .hp-hero-footer{border-color:color-mix(in srgb,var(--hp-accent) 24%,transparent)}
+.hp-nexus #hero .hp-hero-dot{transition:color .2s,background-color .2s}
+
+/* The workspace is a distinct, full-width editorial moment. */
+.hp-workspace-preview{position:relative;overflow:hidden;padding:clamp(90px,10vw,160px) 0;background:radial-gradient(ellipse at 65% 44%,#164858 0%,#0a2735 42%,#061822 85%);color:#e8f6fa}
+.hp-workspace-preview-inner{grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);gap:clamp(36px,5vw,90px)}
+.hp-workspace-preview h2{font-size:clamp(42px,4.5vw,76px);max-width:12ch;line-height:1.02}
+.hp-workspace-preview p:not(.hp-kicker){font-size:clamp(15px,1.1vw,17px);max-width:44ch}
+.hp-workspace-visual{position:relative;display:block;overflow:hidden;border:1px solid #8bdfeb3b;border-radius:20px;background:#061b26;box-shadow:0 32px 90px #00101866,inset 0 1px #ffffff18;isolation:isolate}
+.hp-workspace-visual::after{content:'';position:absolute;inset:0;background:linear-gradient(160deg,#8bdfeb0b,transparent 36%,#00081933);pointer-events:none}
+.hp-workspace-preview .hp-workspace-visual img{border:0;border-radius:0;transform:scale(1.5);transition:transform .65s cubic-bezier(.22,1,.36,1);will-change:auto}
+.hp-workspace-visual-label{position:absolute;z-index:1;left:22px;right:22px;bottom:18px;display:flex;justify-content:space-between;color:#d1eef3;font:600 10px/1.3 monospace;letter-spacing:.14em}
+.hp-workspace-visual-label b{font-size:18px;color:#8bdfeb}
+.hp-workspace-visual:focus-visible{outline:3px solid #8bdfeb;outline-offset:5px}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.hp-workspace-visual:hover img,.hp-workspace-visual:focus-visible img{transform:scale(1.56)}}
+
+/* Quiet depth and individual color across services and portfolio. */
+.hp-nexus .hp2 #services .hp-service:nth-child(n) .hp-bento-link{box-shadow:inset 0 1px #ffffff24,0 18px 45px #03162418;border-color:color-mix(in srgb,var(--hp-accent) 20%,var(--hp-line));transition:border-color .25s,box-shadow .25s}
+.hp-nexus .hp2 #services .hp-bento-link:is(:hover,:focus-visible){border-color:var(--hp-accent);box-shadow:inset 0 1px #ffffff30,0 22px 50px #00162426}
+.hp-nexus .hp2 #services .hp-bento-index{font-variant-numeric:tabular-nums;color:var(--hp-accent)}
+.hp-nexus .hp2 #projects .pf-card:nth-child(n){border-color:color-mix(in srgb,var(--hp-accent) 16%,var(--hp-line));box-shadow:0 20px 55px #00131d12;transition:border-color .25s,box-shadow .25s}
+.hp-nexus .hp2 #projects .pf-card:focus-within,.hp-nexus .hp2 #projects .pf-card:hover{border-color:color-mix(in srgb,var(--hp-accent) 65%,var(--hp-line));box-shadow:0 24px 60px #00131d28}
+.hp-nexus .hp2 #projects .pf-screen{border-radius:8px;overflow:hidden;box-shadow:0 24px 55px #00121c4a}
+
+/* Process, packages and final enquiry form a clear closing sequence. */
+.hp-nexus #process{background:radial-gradient(ellipse at 5% 30%,#3d9bad12,transparent 48%),var(--hp-bg)}
+.hp-nexus #process .hp-timeline-marker{font-weight:600;letter-spacing:-.06em}
+.hp-nexus #process .hp-timeline-step{border-color:color-mix(in srgb,var(--hp-accent) 26%,var(--hp-line))}
+.hp-nexus .hp2 .hp-packages{box-shadow:0 25px 70px #00162218}
+.hp-nexus .hp2 .hp-package:nth-child(2){background:linear-gradient(155deg,color-mix(in srgb,var(--hp-accent) 11%,var(--hp-panel)),var(--hp-panel) 72%)}
+.hp-nexus .hp2 .hp-package .hp-price{letter-spacing:-.06em}
+.hp-nexus .hp2 #contact{background:radial-gradient(ellipse at 85% 15%,#2a7f895c,transparent 48%),linear-gradient(140deg,#071d2b,#0a3040 72%,#061b2a)}
+.hp-nexus .hp2 .hp-quote{border:1px solid #a2d2de40;box-shadow:0 25px 70px #00131b30}
+@media(max-width:760px){.hp-workspace-preview-inner{grid-template-columns:1fr}.hp-workspace-preview{padding:76px 0}.hp-workspace-preview h2{max-width:15ch;font-size:clamp(39px,10vw,54px)}.hp-workspace-visual-label{left:16px;right:16px;bottom:14px}}
+@media(prefers-reduced-motion:reduce){.hp-workspace-preview .hp-workspace-visual img,.hp-nexus .hp2 #projects .pf-card,.hp-nexus .hp2 #services .hp-bento-link{transition:none}}
+/* This feature uses a dark stage in both themes. */
+html.light .hp-workspace-preview h2{color:#e8f6fa}
+html.light .hp-workspace-preview .hp-kicker{color:#8bdfeb}

@@ -1,0 +1,48 @@
+{
+  "completeCssBytes": 108535,
+  "byteExactCss": "PASS",
+  "comparisons": [
+    {
+      "width": 320,
+      "theme": "dark",
+      "status": "PASS"
+    },
+    {
+      "width": 320,
+      "theme": "light",
+      "status": "PASS"
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "status": "PASS"
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "status": "PASS"
+    },
+    {
+      "width": 768,
+      "theme": "dark",
+      "status": "PASS"
+    },
+    {
+      "width": 768,
+      "theme": "light",
+      "status": "PASS"
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "status": "PASS"
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "status": "PASS"
+    }
+  ],
+  "noJavaScript": "PASS",
+  "separateHomepageCssRequest": "none"
+}

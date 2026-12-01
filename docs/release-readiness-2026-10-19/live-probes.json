@@ -1,0 +1,251 @@
+{
+  "checkedAt": "2026-10-18T22:36:17.397718+00:00",
+  "requests": [
+    {
+      "url": "https://www.futurecreativegroup.co.za/",
+      "finalUrl": "https://www.futurecreativegroup.co.za/",
+      "status": 200,
+      "bytes": 48117,
+      "sha256": "9941a754851abb8299a14924ad24b214cf7e9fd8fd681d0dc17430cf327cf28a",
+      "headers": {
+        "Content-Type": "text/html",
+        "Server": "cloudflare",
+        "cf-cache-status": "DYNAMIC",
+        "CF-RAY": "a4cb05537ef97415-JNB"
+      },
+      "title": "Future Creative Group | IT, Security &amp; Digital Solutions",
+      "runtimeVersions": [
+        "20261015-1",
+        "20261015-2",
+        "20261017-rs1"
+      ]
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/chatbot/api.php",
+      "finalUrl": "https://www.futurecreativegroup.co.za/chatbot/api.php",
+      "status": 200,
+      "bytes": 278,
+      "sha256": "3ac6800a1b3faf4c1b9a7abc34d4ca92d2df53c8bbe9c58f20539807990a5270",
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Cache-Control": "no-store, no-cache, must-revalidate",
+        "Server": "cloudflare",
+        "cf-cache-status": "DYNAMIC",
+        "CF-RAY": "a4cb05540ec5a44f-JNB"
+      },
+      "publicApiSettings": {
+        "today": "2026-10-19",
+        "timezone": "Africa/Johannesburg",
+        "supportUploads": {
+          "maxFileBytes": 2097152,
+          "maxTotalBytes": 6291456,
+          "maxFiles": 3,
+          "retentionMinutes": 30,
+          "imagesAvailable": true,
+          "uploadsAvailable": true
+        }
+      },
+      "cookieFlags": {
+        "secure": true,
+        "httpOnly": true,
+        "sameSiteStrict": true
+      }
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/chatbot/server.php",
+      "finalUrl": "https://www.futurecreativegroup.co.za/chatbot/server.php",
+      "status": 200,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "headers": {
+        "Content-Type": "text/html; charset=UTF-8",
+        "Server": "cloudflare",
+        "cf-cache-status": "DYNAMIC",
+        "CF-RAY": "a4cb05537fdfaa15-JNB"
+      }
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/chatbot/support-cleanup.php",
+      "finalUrl": "https://www.futurecreativegroup.co.za/chatbot/support-cleanup.php",
+      "status": 403,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "headers": {
+        "Content-Type": "text/html; charset=UTF-8",
+        "Server": "cloudflare",
+        "cf-cache-status": "DYNAMIC",
+        "CF-RAY": "a4cb0553894aaf0f-JNB"
+      }
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/chatbot/estimator-server.php",
+      "finalUrl": "https://www.futurecreativegroup.co.za/chatbot/estimator-server.php",
+      "status": 200,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "headers": {
+        "Content-Type": "text/html; charset=UTF-8",
+        "Server": "cloudflare",
+        "cf-cache-status": "DYNAMIC",
+        "CF-RAY": "a4cb05545c8f7402-JNB"
+      }
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/chatbot/support-server.php",
+      "finalUrl": "https://www.futurecreativegroup.co.za/chatbot/support-server.php",
+      "status": 200,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "headers": {
+        "Content-Type": "text/html; charset=UTF-8",
+        "Server": "cloudflare",
+        "cf-cache-status": "DYNAMIC",
+        "CF-RAY": "a4cb05553ef49997-JNB"
+      }
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/chatbot/config.example.php",
+      "finalUrl": "https://www.futurecreativegroup.co.za/chatbot/config.example.php",
+      "status": 200,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "headers": {
+        "Content-Type": "text/html; charset=UTF-8",
+        "Server": "cloudflare",
+        "cf-cache-status": "DYNAMIC",
+        "CF-RAY": "a4cb0555390e90cf-JNB"
+      }
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/chatbot/remote-support.mjs",
+      "finalUrl": "https://www.futurecreativegroup.co.za/chatbot/remote-support.mjs",
+      "status": 404,
+      "bytes": 1616,
+      "sha256": "b58bd3b53fde78a1b5a3eee781eb9a4d0df90f5336e3d7d8a98086b00026e96a",
+      "headers": {
+        "Content-Type": "text/html",
+        "Cache-Control": "private, no-cache, max-age=0",
+        "Server": "cloudflare",
+        "cf-cache-status": "DYNAMIC",
+        "CF-RAY": "a4cb05553a93d0e9-JNB"
+      },
+      "title": "404 Not Found",
+      "interpretation": "Unlinked diagnostic path entered incorrectly; actual runtime path is /assets/remote-support.mjs. Not counted as a broken website link."
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/chatbot/quotation.mjs",
+      "finalUrl": "https://www.futurecreativegroup.co.za/chatbot/quotation.mjs",
+      "status": 200,
+      "bytes": 9979,
+      "sha256": "b2bd542788c2dfa1f4447b18775a6494a93596f13df7636e320e9e65fd985794",
+      "headers": {
+        "Content-Type": "text/javascript",
+        "Server": "cloudflare",
+        "cf-cache-status": "DYNAMIC",
+        "CF-RAY": "a4cb0555bc7473c6-JNB"
+      }
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/chatbot/estimator-pricing.json",
+      "finalUrl": "https://www.futurecreativegroup.co.za/chatbot/estimator-pricing.json",
+      "status": 200,
+      "bytes": 36139,
+      "sha256": "82e8c9278a04dc4f7d9482ae689cc602859f5a5256d3bf090fd17323d3af2808",
+      "headers": {
+        "Content-Type": "application/json",
+        "Server": "cloudflare",
+        "cf-cache-status": "DYNAMIC",
+        "CF-RAY": "a4cb0555ca592fcb-JNB"
+      }
+    },
+    {
+      "url": "https://fcgcloud.co.za/",
+      "finalUrl": "https://fcgcloud.co.za/",
+      "status": 200,
+      "bytes": 4079,
+      "sha256": "55969fcaa45823b10be61dfd22d66f6bee5a9ccc3f25890f3a71dbb9fa5b44db",
+      "headers": {
+        "content-type": "text/html",
+        "server": "LiteSpeed"
+      },
+      "title": "Webway - webway.host - Website hosting, Reseller Hosting, VPS/Cloud Hosting",
+      "suspensionNotice": true
+    },
+    {
+      "url": "https://portal.fcgcloud.co.za/",
+      "finalUrl": "https://portal.fcgcloud.co.za/",
+      "status": 200,
+      "bytes": 4079,
+      "sha256": "55969fcaa45823b10be61dfd22d66f6bee5a9ccc3f25890f3a71dbb9fa5b44db",
+      "headers": {
+        "content-type": "text/html",
+        "server": "LiteSpeed"
+      },
+      "title": "Webway - webway.host - Website hosting, Reseller Hosting, VPS/Cloud Hosting",
+      "suspensionNotice": true
+    },
+    {
+      "url": "https://fcgcloud.co.za/hosting",
+      "finalUrl": "https://fcgcloud.co.za/hosting",
+      "status": 404,
+      "bytes": 1249,
+      "sha256": "679e7e62b81267c93d0778083ae0fd0efe24172ff0ac581835b54165b3d9ed43",
+      "headers": {
+        "content-type": "text/html",
+        "cache-control": "private, no-cache, max-age=0",
+        "server": "LiteSpeed"
+      },
+      "title": "404 Not Found"
+    },
+    {
+      "url": "https://fcgcloud.co.za/email-hosting",
+      "finalUrl": "https://fcgcloud.co.za/email-hosting",
+      "status": 404,
+      "bytes": 1249,
+      "sha256": "679e7e62b81267c93d0778083ae0fd0efe24172ff0ac581835b54165b3d9ed43",
+      "headers": {
+        "content-type": "text/html",
+        "cache-control": "private, no-cache, max-age=0",
+        "server": "LiteSpeed"
+      },
+      "title": "404 Not Found"
+    },
+    {
+      "url": "https://fcgcloud.co.za/domains",
+      "finalUrl": "https://fcgcloud.co.za/domains",
+      "status": 404,
+      "bytes": 1249,
+      "sha256": "679e7e62b81267c93d0778083ae0fd0efe24172ff0ac581835b54165b3d9ed43",
+      "headers": {
+        "content-type": "text/html",
+        "cache-control": "private, no-cache, max-age=0",
+        "server": "LiteSpeed"
+      },
+      "title": "404 Not Found"
+    },
+    {
+      "url": "https://fcgcloud.co.za/client-login",
+      "finalUrl": "https://fcgcloud.co.za/client-login",
+      "status": 404,
+      "bytes": 1249,
+      "sha256": "679e7e62b81267c93d0778083ae0fd0efe24172ff0ac581835b54165b3d9ed43",
+      "headers": {
+        "content-type": "text/html",
+        "cache-control": "private, no-cache, max-age=0",
+        "server": "LiteSpeed"
+      },
+      "title": "404 Not Found"
+    },
+    {
+      "url": "https://zada140.webway.host:2222/evo/",
+      "finalUrl": "https://zada140.webway.host:2222/evo/",
+      "status": 200,
+      "bytes": 16066,
+      "sha256": "7aae9195ac1bde4a258b969bd13798551cbff85fc714cdf4111fa5c0ebd01fd5",
+      "headers": {
+        "Cache-Control": "no-cache",
+        "Content-Type": "text/html; charset=utf-8"
+      }
+    }
+  ]
+}

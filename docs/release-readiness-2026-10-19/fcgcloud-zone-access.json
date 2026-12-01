@@ -1,0 +1,8 @@
+{
+  "dateLocal": "2026-10-19",
+  "readOnly": true,
+  "query": "GET /zones?name=fcgcloud.co.za",
+  "httpStatus": 200,
+  "accessibleMatchingZones": 0,
+  "interpretation": "No matching zone is available through the connected Cloudflare account. This does not establish whether the domain uses Cloudflare elsewhere, nor the cause of its hosting suspension. No DNS or zone changes were made."
+}

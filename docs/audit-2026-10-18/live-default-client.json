@@ -1,0 +1,214 @@
+[
+  {
+    "route": "/about/coverage/",
+    "status": 403
+  },
+  {
+    "route": "/about/",
+    "status": 403
+  },
+  {
+    "route": "/book-consultation/",
+    "status": 403
+  },
+  {
+    "route": "/contact/",
+    "status": 403
+  },
+  {
+    "route": "/cookie-policy/",
+    "status": 403
+  },
+  {
+    "route": "/faq/",
+    "status": 403
+  },
+  {
+    "route": "/",
+    "status": 403
+  },
+  {
+    "route": "/packages/access-control-intercom.html",
+    "status": 403
+  },
+  {
+    "route": "/packages/cctv-packages.html",
+    "status": 403
+  },
+  {
+    "route": "/packages/digital-marketing.html",
+    "status": 403
+  },
+  {
+    "route": "/packages/email-hosting.html",
+    "status": 403
+  },
+  {
+    "route": "/packages/fanvil-voip-devices.html",
+    "status": 403
+  },
+  {
+    "route": "/packages/graphic-design.html",
+    "status": 403
+  },
+  {
+    "route": "/packages/it-support.html",
+    "status": 403
+  },
+  {
+    "route": "/packages/networking-wifi.html",
+    "status": 403
+  },
+  {
+    "route": "/packages/voip-packages.html",
+    "status": 403
+  },
+  {
+    "route": "/packages/website-design.html",
+    "status": 403
+  },
+  {
+    "route": "/packages/website-hosting.html",
+    "status": 403
+  },
+  {
+    "route": "/packages/website-redesign.html",
+    "status": 403
+  },
+  {
+    "route": "/packages.html",
+    "status": 403
+  },
+  {
+    "route": "/paia/",
+    "status": 403
+  },
+  {
+    "route": "/phone-catalogue/",
+    "status": 403
+  },
+  {
+    "route": "/portal-acceptable-use/",
+    "status": 403
+  },
+  {
+    "route": "/price-estimator/",
+    "status": 403
+  },
+  {
+    "route": "/pricing/",
+    "status": 403
+  },
+  {
+    "route": "/privacy/",
+    "status": 403
+  },
+  {
+    "route": "/projects/cm-alarm-security/",
+    "status": 403
+  },
+  {
+    "route": "/projects/fcg-cloud/",
+    "status": 403
+  },
+  {
+    "route": "/projects/",
+    "status": 403
+  },
+  {
+    "route": "/projects/muhluri-bee-holdings/",
+    "status": 403
+  },
+  {
+    "route": "/projects/ntsako-innovative/",
+    "status": 403
+  },
+  {
+    "route": "/projects/sk-view-supplier/",
+    "status": 403
+  },
+  {
+    "route": "/projects/xikalichani-brands/",
+    "status": 403
+  },
+  {
+    "route": "/remote-support/",
+    "status": 403
+  },
+  {
+    "route": "/service-terms/",
+    "status": 403
+  },
+  {
+    "route": "/services/branding-digital/",
+    "status": 403
+  },
+  {
+    "route": "/services/cloud-hosting/",
+    "status": 403
+  },
+  {
+    "route": "/services/",
+    "status": 403
+  },
+  {
+    "route": "/services/it-support/",
+    "status": 403
+  },
+  {
+    "route": "/services/networking/",
+    "status": 403
+  },
+  {
+    "route": "/services/security/",
+    "status": 403
+  },
+  {
+    "route": "/services/voip/",
+    "status": 403
+  },
+  {
+    "route": "/services/website-development/",
+    "status": 403
+  },
+  {
+    "route": "/thankyou.html",
+    "status": 403
+  },
+  {
+    "route": "/voip-signup.html",
+    "status": 403
+  },
+  {
+    "route": "/warranty-returns/",
+    "status": 403
+  },
+  {
+    "route": "/website-terms/",
+    "status": 403
+  },
+  {
+    "route": "/chatbot/server.php",
+    "status": 403
+  },
+  {
+    "route": "/chatbot/support-cleanup.php",
+    "status": 403
+  },
+  {
+    "route": "/package.json",
+    "status": 403
+  },
+  {
+    "route": "/src/seo.json",
+    "status": 403
+  },
+  {
+    "route": "/assets/remote-support.mjs?v=20261017-rs1",
+    "status": 403
+  },
+  {
+    "route": "/chatbot/estimator-pricing.json",
+    "status": 403
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "file": "assets/remote-support.mjs",
+    "status": 200,
+    "matchesBaseline": true,
+    "matchesAuditUpdate": false,
+    "cache": null,
+    "contentEncoding": null
+  },
+  {
+    "file": "assets/quotation-form.mjs",
+    "status": 200,
+    "matchesBaseline": true,
+    "matchesAuditUpdate": false,
+    "cache": null,
+    "contentEncoding": null
+  },
+  {
+    "file": "chatbot/quotation.mjs",
+    "status": 200,
+    "matchesBaseline": true,
+    "matchesAuditUpdate": false,
+    "cache": null,
+    "contentEncoding": null
+  },
+  {
+    "file": "assets/portfolio.js",
+    "status": 200,
+    "matchesBaseline": true,
+    "matchesAuditUpdate": false,
+    "cache": "max-age=14400",
+    "contentEncoding": null
+  },
+  {
+    "file": "chatbot/estimator-pricing.json",
+    "status": 200,
+    "matchesBaseline": true,
+    "matchesAuditUpdate": true,
+    "cache": null,
+    "contentEncoding": null
+  }
+]

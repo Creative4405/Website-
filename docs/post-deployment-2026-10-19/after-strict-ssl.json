@@ -1,0 +1,41 @@
+{
+  "checkedAt": "2026-10-19T00:57:22.215619+00:00",
+  "cloudflareSsl": "Full (strict), after validated origin certificate checks for both proxied hostnames",
+  "checks": [
+    {
+      "path": "/",
+      "http": 200,
+      "bytes": 157308,
+      "cacheStatus": "DYNAMIC",
+      "cacheControl": null
+    },
+    {
+      "path": "/order-online/",
+      "http": 200,
+      "bytes": 26166,
+      "cacheStatus": "DYNAMIC",
+      "cacheControl": null
+    },
+    {
+      "path": "/chatbot/api.php",
+      "http": 200,
+      "bytes": 278,
+      "cacheStatus": "DYNAMIC",
+      "cacheControl": "no-store, no-cache, must-revalidate"
+    },
+    {
+      "path": "/portal/",
+      "http": 200,
+      "bytes": 31040,
+      "cacheStatus": "DYNAMIC",
+      "cacheControl": "no-store"
+    },
+    {
+      "path": "/chatbot/config.example.php",
+      "http": 404,
+      "bytes": 1616,
+      "cacheStatus": "DYNAMIC",
+      "cacheControl": "private, no-cache, max-age=0"
+    }
+  ]
+}

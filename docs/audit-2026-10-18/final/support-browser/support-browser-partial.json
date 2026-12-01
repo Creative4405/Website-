@@ -1,0 +1,66 @@
+{
+  "layouts": [
+    {
+      "width": 320,
+      "stage": "form"
+    },
+    {
+      "width": 390,
+      "stage": "form"
+    },
+    {
+      "width": 768,
+      "stage": "form"
+    },
+    {
+      "width": 1440,
+      "stage": "form"
+    },
+    {
+      "width": 1920,
+      "stage": "form"
+    },
+    {
+      "width": 320,
+      "stage": "review"
+    },
+    {
+      "width": 390,
+      "stage": "review"
+    },
+    {
+      "width": 768,
+      "stage": "review"
+    },
+    {
+      "width": 1440,
+      "stage": "review"
+    },
+    {
+      "width": 1920,
+      "stage": "review"
+    },
+    {
+      "device": "Pixel 7",
+      "stage": "file-selection"
+    },
+    {
+      "device": "iPhone 13",
+      "stage": "file-selection"
+    }
+  ],
+  "accessibility": [
+    "support-form-false",
+    "support-form-true",
+    "support-review-false",
+    "support-review-true",
+    "support-success"
+  ],
+  "errors": [],
+  "checks": [
+    "All support categories, validation, review/edit/cancel, basic and business submission, optional acknowledgement, private PNG/PDF upload and removal, unsupported/oversized files, reference display, safe SMTP retry and uncertain status-only handling",
+    "Five viewport widths, Android/iPhone emulation, keyboard order, light/dark form/review/success accessibility, client portal and approved download links",
+    "Assistant support quick link and issue/category routing; no automatic vendor download and no support payload on homepage; no-JS contact fallback"
+  ],
+  "smtpFixtureMessages": 5
+}

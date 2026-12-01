@@ -1,0 +1,58 @@
+{
+  "checks": [
+    "All five booking types; website consultation, telephone contact, CCTV address and networking survey; shared quote/booking endpoint and independent review tokens; two emails per opted-in request; reference stability and duplicate suppression",
+    "Today accepted and past/impossible dates rejected in Johannesburg time; address and dynamic field validation; acknowledgement opt-out and acknowledgement failure independent of sales; safe SMTP retry and uncertain-send suppression; CSRF, spam, injection and hash-only state",
+    "Browser: multi-service review/edit/cancel/submit, references, SMTP retry UI, request cards after success, type-specific fields, invalid email, assistant CCTV/location prefill and editing, 320/390/768/1440 layouts, Android/iPhone emulation and dark/light/review accessibility",
+    "Rate limits and clean PHP diagnostics"
+  ],
+  "smtpFixtureMessages": 22,
+  "productionDeployed": false,
+  "hardwarePhonesTested": false,
+  "date": "2026-10-16",
+  "newPage": "/book-consultation/",
+  "workflow": "request, review, explicit submit, SMTP acceptance, Request Received; staff confirm appointments",
+  "portalFilesChanged": false,
+  "existingRegression": {
+    "quotationAndAssistant": "PASS: API/SMTP/browser regression",
+    "homepage": "PASS: 65 layouts, routing, navigation, themes, 4 accessibility scans",
+    "portfolio": "PASS: 35 layouts, 7 interaction groups, 4 accessibility scans",
+    "staticReferences": "PASS: homepage and portfolio structure, references, anchors, SEO"
+  },
+  "liveSMTP": {
+    "accepted": true,
+    "reference": "FCG-BKG-2026-DFA0FE3E1C6A3C0CEB6140095C30FE70",
+    "status": "Request Received",
+    "acknowledgement": "accepted",
+    "recipient": "sales@futurecreativegroup.co.za",
+    "expectedMessages": 2,
+    "inboxReceiptVerified": true,
+    "duplicateSuppressed": true,
+    "scope": "Local PHP endpoint using real SMTP; hosted PHP is not tested",
+    "salesMessagesInInbox": 1,
+    "acknowledgementsInInbox": 1,
+    "matchingTestMessages": 2,
+    "verificationMethod": "Read-only IMAP search for this test reference, then only matching message subject headers; message flags unchanged"
+  },
+  "finalAPIRegression": {
+    "checks": [
+      "All five booking types; website consultation, telephone contact, CCTV address and networking survey; shared quote/booking endpoint and independent review tokens; two emails per opted-in request; reference stability and duplicate suppression",
+      "Today accepted and past/impossible dates rejected in Johannesburg time; address and dynamic field validation; acknowledgement opt-out and acknowledgement failure independent of sales; safe SMTP retry and uncertain-send suppression; CSRF, spam, injection and hash-only state",
+      "Rate limits and clean PHP diagnostics"
+    ],
+    "smtpFixtureMessages": 15,
+    "productionDeployed": false,
+    "hardwarePhonesTested": false
+  },
+  "limitations": [
+    "Hosting upload and hosted PHP booking submission remain to be verified",
+    "Android/iPhone emulation only; physical devices and native iOS Safari not tested",
+    "No live availability or automatic appointment confirmation",
+    "Unverified gate motor/fibre requests use Other availability enquiry"
+  ],
+  "hostingArchive": {
+    "name": "fcg-booking-update-2026-10-16.zip",
+    "bytes": 423288,
+    "files": 74,
+    "sha256": "77ad263395379ac9f926a06a15af506cf1f48e749dba99ca40e753aeb90da724"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "checkedAt": "2026-10-18T23:12:19.482660+00:00",
+  "method": "Read-only native browser inspection of the existing authenticated DirectAdmin session",
+  "account": "futurec2",
+  "domain": "futurecreativegroup.co.za",
+  "diskUsed": "1.15 GB",
+  "diskQuota": "3 GB",
+  "emailAccounts": 9,
+  "cronJobs": {
+    "status": "FAIL",
+    "configuredJobs": 0,
+    "displayedResult": "No items to show"
+  },
+  "phpSettingsView": {
+    "status": "PARTIAL",
+    "viewOpened": true,
+    "effectivePhpVersion": "NOT VERIFIED",
+    "note": "Add New Override defaults are not proof of applied PHP settings"
+  },
+  "productionBackup": "BLOCKED: Backup/Restore contents and actual rollback archive not inspected",
+  "storage": "BLOCKED: actual private upload path, permissions and deletion not inspected",
+  "computerUseEnd": {
+    "status": "BLOCKED",
+    "action": "Navigate to the PHP version/extensions selector URL observed in DirectAdmin",
+    "reason": "Current browser URL could not be determined confidently enough to enforce policy; computer use stopped for this turn"
+  },
+  "hostingConfigurationChangesMade": false
+}

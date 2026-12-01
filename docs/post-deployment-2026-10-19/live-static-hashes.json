@@ -1,0 +1,861 @@
+{
+  "checkedAt": "2026-10-19T00:54:13.767111+00:00",
+  "scope": "All packaged static files except HTML, PHP and server rules; Cloudflare alters HTML email links and analytics so HTML byte hashes are not compared over HTTP. PHP is exercised by real workflows, never downloaded as source.",
+  "files": [
+    {
+      "file": "apple-touch-icon.png",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/booking-form.css",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/booking-form.mjs",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/css/icon-fixes.css",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/enquiry.js",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/estimator-handover.mjs",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/12sip-colour-screen-wifi6/angle-1.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/12sip-colour-screen-wifi6/angle-2.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/12sip-colour-screen-wifi6/angle-3.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/12sip-colour-screen-wifi6/angle-4.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/20sip-gigabit-wifi5/angle-1.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/20sip-gigabit-wifi5/angle-2.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/20sip-gigabit-wifi5/angle-3.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/20sip-gigabit-wifi5/angle-4.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/2sip-gigabit-poe-r850/angle-1.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/2sip-gigabit-poe-r850/angle-2.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/2sip-gigabit-poe-r850/angle-3.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/2sip-gigabit-poe-r850/angle-4.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/2sip-gigabit-poe-r955/angle-1.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/2sip-gigabit-poe-r955/angle-2.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/2sip-gigabit-poe-r955/angle-3.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/2sip-gigabit-poe-r955/angle-4.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/2sip-wifi-4-phone/angle-1.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/2sip-wifi-4-phone/angle-2.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/2sip-wifi-4-phone/angle-3.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/2sip-wifi-4-phone/angle-4.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/4sip-dect-base-station/angle-1.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/4sip-dect-base-station/angle-2.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/4sip-dect-base-station/angle-3.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/4sip-dect-base-station/angle-4.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/4sip-fast-ethernet-wifi6/angle-1.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/4sip-fast-ethernet-wifi6/angle-2.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/4sip-fast-ethernet-wifi6/angle-3.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/4sip-fast-ethernet-wifi6/angle-4.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/4sip-portable-dect/angle-1.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/4sip-portable-dect/angle-2.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/4sip-portable-dect/angle-3.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/4sip-portable-dect/angle-4.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/8sip-portable-wifi6/angle-1.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/8sip-portable-wifi6/angle-2.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/8sip-portable-wifi6/angle-3.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/8sip-portable-wifi6/angle-4.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/fanvil-12sip-colour-screen-phone.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/fanvil-20sip-gigabit-phone.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/fanvil-2sip-gigabit-poe-phone-r955.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/fanvil-2sip-gigabit-poe-phone.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/fanvil-2sip-wifi-4-phone.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/fanvil-4sip-dect-base-station.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/fanvil-4sip-dect-handset.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/fanvil-4sip-wifi6-phone.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/fanvil-8sip-portable-wifi-phone.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/fanvil-rj9-headset.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/fanvil-wall-mount.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/rj9-headset/angle-1.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/wall-mount-accessory/angle-1.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/wall-mount-accessory/angle-2.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fanvil-products/wall-mount-accessory/angle-3.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/fcg-logo-trimmed.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/homepage-bundle.css",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/homepage-bundle.optimized.css",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/homepage-fragments.json",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/homepage-portfolio.css",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/homepage.css",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/homepage.js",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/legal-pages.css",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/navigation.css",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/order-handover.mjs",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/order-online.css",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/order-online.mjs",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/package-pages.css",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/package-pages.js",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/performance-monitor.mjs",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/performance/fonts/ibm-plex-mono-600.woff2",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/performance/fonts/ibmplexmono-OFL.txt",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/performance/fonts/inter-300-600.woff2",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/performance/fonts/inter-OFL.txt",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/performance/fonts/outfit-500-800.woff2",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/performance/fonts/outfit-OFL.txt",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/performance/fonts/playfair-display-700-800.woff2",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/performance/fonts/playfairdisplay-OFL.txt",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/performance/knowledge-0e4811b7057f5156.json",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/performance/styles-136bc55011f09e22.css",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/performance/styles-1f2de58480c6967e.css",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/performance/styles-3354c5f3bd1039e6.css",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/performance/styles-526df774fa1394cb.css",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/performance/styles-5ba0eaa2fb270e61.css",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/performance/styles-5ec40598f316e0a4.css",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/performance/styles-67487385feb60b5c.css",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/performance/styles-6e2da25974b05e4e.css",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/performance/styles-6ede2ffe5f1ce71f.css",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/performance/styles-7287c5254e7be053.css",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/performance/styles-97c5cce6010abf45.css",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/performance/styles-a695d69d233aed94.css",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/performance/styles-b3caca7ce9e3df01.css",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/performance/styles-c78f13a8db82e9ba.css",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/performance/styles-e8c0f2088596f5c8.css",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/performance/styles-ed89d01c34edd1b1.css",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/portfolio-fonts.css",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/portfolio.css",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/portfolio.js",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/premium-motion.css",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/premium-motion.js",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/price-estimator.css",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/price-estimator.mjs",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/projects/cm-alarm-security-1600.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/projects/cm-alarm-security-800.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/projects/cm-alarm-security-mobile.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/projects/fcg-cloud-1600.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/projects/fcg-cloud-800.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/projects/fonts/archivo-500-800.woff2",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/projects/fonts/archivo-OFL.txt",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/projects/fonts/ibm-plex-mono-400.woff2",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/projects/fonts/ibm-plex-mono-500.woff2",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/projects/fonts/ibmplexmono-OFL.txt",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/projects/fonts/manrope-400-800.woff2",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/projects/fonts/manrope-OFL.txt",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/projects/fonts/playfair-display-700.woff2",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/projects/fonts/playfairdisplay-OFL.txt",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/projects/muhluri-bee-holdings-1600.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/projects/muhluri-bee-holdings-800.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/projects/muhluri-bee-holdings-mobile.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/projects/ntsako-innovative-1600.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/projects/ntsako-innovative-800.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/projects/ntsako-innovative-mobile.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/projects/sk-view-supplier-1600.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/projects/sk-view-supplier-800.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/projects/xikalichani-brands-1600.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/projects/xikalichani-brands-800.webp",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/quotation-form.css",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/quotation-form.mjs",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/remote-support.css",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/remote-support.mjs",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/seo.css",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/service-details.css",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/service-details.js",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/site-fonts.css",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/site-navigation.js",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/site-polish.css",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/site-polish.js",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/thankyou-fonts.css",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/theme.css",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/vendor/web-vitals-6.2.3.mjs",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "assets/vendor/web-vitals-LICENSE.txt",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "chatbot/booking.json",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "chatbot/booking.mjs",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "chatbot/engine.mjs",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "chatbot/estimator-pricing.json",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "chatbot/estimator.mjs",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "chatbot/knowledge/company.json",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "chatbot/knowledge/faq.json",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "chatbot/knowledge/intents.json",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "chatbot/knowledge/languages.json",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "chatbot/knowledge/packages.json",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "chatbot/knowledge/projects.json",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "chatbot/knowledge/services.json",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "chatbot/knowledge/synonyms.json",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "chatbot/launcher.css",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "chatbot/loader.js",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "chatbot/order-catalogue.json",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "chatbot/order.mjs",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "chatbot/quotation.json",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "chatbot/quotation.mjs",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "chatbot/support.json",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "chatbot/widget.css",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "chatbot/widget.mjs",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "favicon-16x16.png",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "favicon-36x36.png",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "favicon.ico",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "logo.png",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "robots.txt",
+      "http": 200,
+      "sha256Match": true
+    },
+    {
+      "file": "sitemap.xml",
+      "http": 200,
+      "sha256Match": true
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+# BEGIN FCG SEO - retain any additional hosting/PHP handler rules when merging.
+# Public website SEO. Application authentication and SMTP configuration stay separate.
+Options -Indexes
+AddType text/javascript .mjs
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  # Development sources and local tooling are not public website content.
+  RewriteRule ^(?:src|scripts|docs|\.git)(?:/|$) - [F,L,NC]
+
+  # Only actual public GET/HEAD URLs are canonicalized. Preserve POST bodies,
+  # portal/auth/API routes, localhost previews and certificate validation paths.
+  RewriteCond %{HTTP_HOST} ^(?:www\.)?futurecreativegroup\.co\.za$ [NC]
+  RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+  RewriteCond %{REQUEST_URI} !^/(?:portal|fcgportal|auth|chatbot|api|\.well-known)(?:/|$) [NC]
+  RewriteCond %{REQUEST_FILENAME} -f
+  RewriteCond %{THE_REQUEST} \s/+(.*/)?index\.html(?:[?\s]) [NC]
+  RewriteRule ^ https://www.futurecreativegroup.co.za/%1 [R=301,L,NE]
+
+  RewriteCond %{HTTP_HOST} ^(?:www\.)?futurecreativegroup\.co\.za$ [NC]
+  RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+  RewriteCond %{REQUEST_URI} !^/(?:portal|fcgportal|auth|chatbot|api|\.well-known)(?:/|$) [NC]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteCond %{REQUEST_URI} !/$
+  RewriteRule ^ https://www.futurecreativegroup.co.za%{REQUEST_URI}/ [R=301,L,NE]
+
+  RewriteCond %{HTTP_HOST} ^futurecreativegroup\.co\.za$ [NC]
+  RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+  RewriteCond %{REQUEST_URI} !^/(?:portal|fcgportal|auth|chatbot|api|\.well-known)(?:/|$) [NC]
+  RewriteRule ^ https://www.futurecreativegroup.co.za%{REQUEST_URI} [R=301,L,NE]
+
+  # CF-Visitor is used ONLY to avoid public-page redirect loops at the CDN.
+  # It is never treated as proof of HTTPS by the enquiry API or portal.
+  # Keep Cloudflare Full (strict) and Always Use HTTPS enabled at deployment.
+  RewriteCond %{HTTP_HOST} ^www\.futurecreativegroup\.co\.za$ [NC]
+  RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+  RewriteCond %{REQUEST_URI} !^/(?:portal|fcgportal|auth|chatbot|api|\.well-known)(?:/|$) [NC]
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:CF-Visitor} !https [NC]
+  RewriteRule ^ https://www.futurecreativegroup.co.za%{REQUEST_URI} [R=301,L,NE]
+</IfModule>
+
+<FilesMatch "(?i)^(?:\.env(?:\..*)?|composer\.(?:json|lock)|package(?:-lock)?\.json)$">
+  Require all denied
+</FilesMatch>
+
+<IfModule mod_setenvif.c>
+  SetEnvIf Request_URI "^/(portal|fcgportal|auth)(/|$)" fcg_private=1
+  SetEnvIf Request_URI "^/chatbot/api\.php$" fcg_private=1
+  SetEnvIf Request_URI "^/api(/|$)" fcg_private=1
+</IfModule>
+<IfModule mod_headers.c>
+  Header always set X-Robots-Tag "noindex, nofollow, nosnippet" env=fcg_private
+  <FilesMatch "^(thankyou|voip-signup)\.html$">
+    Header always set X-Robots-Tag "noindex, follow"
+  </FilesMatch>
+  <FilesMatch "\.(css|js|mjs|woff2?|png|jpe?g|webp|avif|svg|ico)$">
+    Header set Cache-Control "public, max-age=604800" env=!fcg_private
+  </FilesMatch>
+</IfModule>
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/css text/javascript application/javascript image/svg+xml
+</IfModule>
+# END FCG SEO

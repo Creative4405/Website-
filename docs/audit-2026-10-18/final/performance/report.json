@@ -1,0 +1,41 @@
+{
+  "checks": [
+    "No closed-form/chat payload on first load; responsive launcher, first open, reopen caching, one shared schema, preserved editable form draft, Android/iPhone viewport emulation",
+    "Opt-in Web Vitals diagnostic reports numeric values/ratings only, with no collector or persisted visitor/form data",
+    "Direct quotation URL still loads the form; existing non-sales routing is preserved",
+    "Temporary lazy-form stylesheet failure is recoverable on reopen and preserves draft fields"
+  ],
+  "errors": [],
+  "visits": [
+    {
+      "device": "Pixel 7",
+      "engine": "Chromium/Edge emulation; not physical hardware or Safari",
+      "knowledgeRequests": 1,
+      "schemaRequests": 1
+    },
+    {
+      "device": "iPhone 13",
+      "engine": "Chromium/Edge emulation; not physical hardware or Safari",
+      "knowledgeRequests": 1,
+      "schemaRequests": 1
+    }
+  ],
+  "localVisitMetrics": {
+    "FCP": {
+      "value": 296,
+      "rating": "good"
+    },
+    "LCP": {
+      "value": 296,
+      "rating": "good"
+    },
+    "CLS": {
+      "value": 0.05469668058817965,
+      "rating": "good"
+    },
+    "TTFB": {
+      "value": 6.0999999940395355,
+      "rating": "good"
+    }
+  }
+}

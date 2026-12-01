@@ -1,0 +1,57 @@
+/* On-demand hero scene. Typography, text contrast and native controls remain
+   independent of WebGL. No new fonts or global component resets. */
+#hero .fcg-hero-machine { position: absolute; inset: 0; z-index: 0; visibility: hidden; opacity: 0; pointer-events: none; overflow: hidden; font-family: inherit; }
+#hero .fcg-hero-machine[hidden], #hero .fcg-machine-tools[hidden], #hero .fcg-machine-actions[hidden] { display: none !important; }
+#hero .hp-hero-content > :not(.fcg-hero-machine) { position: relative; z-index: 1; }
+#hero[data-machine=ready] { overflow-anchor: none; }
+#hero[data-machine=ready] .fcg-hero-machine { visibility: visible; opacity: 1; pointer-events: auto; transition: opacity .3s ease; }
+#hero[data-machine=ready] .hp-hero-images { opacity: .18; }
+#hero .fcg-hero-machine > :first-child, #hero .fcg-hero-machine canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+#hero .fcg-hero-machine canvas { touch-action: pan-y !important; }
+@media (min-width: 1100px) {
+  #hero .fcg-hero-machine { mask-image: linear-gradient(90deg, transparent 40%, #000 55%); }
+}
+#hero .fcg-machine-tools { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 16px; margin-top: 18px; color: #d3e4eb; font-size: 11px; max-width: 100%; }
+#hero .fcg-machine-tools button, #hero .fcg-machine-tools summary { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 10px 14px; border: 1px solid #a8d2df66; border-radius: 6px; background: #102c3b; color: #dff4fa; font: inherit; font-size: 11px; font-weight: 600; line-height: 1.4; cursor: pointer; }
+#hero .fcg-machine-tools button:hover, #hero .fcg-machine-tools summary:hover { background: #19485b; border-color: #a8e5f4; }
+#hero .fcg-machine-tools :is(button,summary,select,a):focus-visible { outline: 3px solid #a8e5f4; outline-offset: 4px; }
+#hero .fcg-machine-tools button:disabled { opacity: .6; cursor: default; }
+#hero .fcg-machine-actions { display: flex; gap: 8px; align-items: center; }
+#hero .fcg-machine-tools details { position: relative; }
+#hero .fcg-machine-options { position: absolute; inset: auto auto 52px 0; z-index: 6; width: min(300px, calc(100vw - 40px)); padding: 18px; border: 1px solid #8cb8c9; border-radius: 8px; background: #0c2433; box-shadow: 0 14px 40px #0006; }
+#hero .fcg-machine-options label { display: grid; gap: 6px; margin-bottom: 14px; color: #deebf3; font-size: 12px; }
+#hero .fcg-machine-options select { width: 100%; min-height: 44px; font: inherit; padding: 8px; background: #153e50; border: 1px solid #779daf; border-radius: 4px; color: #fff; color-scheme: dark; }
+#hero .fcg-machine-options p { font-size: 11px; line-height: 1.6; color: #c1d7e2; margin: 10px 0 0; }
+#hero .fcg-machine-credit a { text-decoration: underline; color: #a8e5f4; }
+#hero [data-machine-status] { max-width: 260px; line-height: 1.6; }
+#hero #fcg-machine-labels { position: absolute; inset: 0; pointer-events: none; }
+#hero .fcg-hero-machine .station-label { position: absolute; top: 0; left: 0; opacity: 0; pointer-events: none; color: #e9f7fa; font-size: 11px; }
+#hero .fcg-hero-machine .station-label.visible { opacity: 1; }
+#hero .fcg-hero-machine .label-card { background: #102c3bf0; border: 1px solid #26adc488; border-radius: 4px; padding: 8px 10px; }
+#hero .fcg-hero-machine .label-title span { color: #94e1ed; margin-right: 8px; }
+#hero .fcg-hero-machine .label-meta { font-size: 9px; margin-top: 4px; }
+#hero #fcg-machine-tooltip { position: absolute; z-index: 1; opacity: 0; pointer-events: none; max-width: 210px; padding: 10px; border: 1px solid #598e9e; border-radius: 5px; background: #0c2433ee; color: #dff4fa; font-size: 11px; }
+#hero #fcg-machine-tooltip.visible { opacity: 1; }
+#hero #fcg-machine-tooltip p { margin: 5px 0 0; font-size: 10px; }
+#hero .fcg-machine-slot { display: flow-root; min-height: 62px; }
+html.no-js #hero .fcg-machine-slot { display: none; }
+@media (max-width: 1099px) {
+  #hero[data-machine=ready] .fcg-hero-machine { position: relative; inset: auto; height: clamp(230px, 58vw, 390px); width: 100%; margin: -12px 0 20px; }
+  #hero .fcg-machine-tools { gap: 8px; }
+  #hero .fcg-machine-tools { position: relative; }
+  #hero .fcg-machine-tools details { position: static; }
+  #hero .fcg-machine-options { left: 0; right: auto; }
+  #hero [data-machine-status] { flex-basis: 100%; max-width: none; }
+  #hero .fcg-hero-machine .station-label { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #hero .fcg-hero-machine, #hero .fcg-machine-tools * { transition: none !important; animation: none !important; }
+}
+/* Keep new controls in the open left side of small screens, clear of the
+   existing fixed contact actions at the lower right. */
+@media (max-width: 600px) {
+  #hero .fcg-machine-actions { flex-basis: 100%; }
+}
+@media (max-width: 359px) {
+  #hero .fcg-machine-actions { flex-direction: column; align-items: flex-start; }
+}

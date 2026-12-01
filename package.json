@@ -1,0 +1,46 @@
+{
+  "name": "future-creative-group-public-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check-homepage.mjs && node scripts/check-portfolio.mjs && node scripts/test-seo.mjs && node scripts/test-estimator-calculations.mjs",
+    "test:navigation": "node scripts/test-navigation.mjs",
+    "test:header": "node scripts/test-header-refinement.mjs",
+    "test:header-polish": "node scripts/test-header-polish.mjs",
+    "test:homepage2": "node scripts/test-homepage2.mjs",
+    "test:services-bento": "node scripts/test-services-bento.mjs",
+    "test:process-timeline": "node scripts/test-process-timeline.mjs",
+    "test:hero-slider": "node scripts/test-hero-slider.mjs",
+    "test:tech-header-2": "node scripts/test-tech-header-2.mjs",
+    "test:signature-header": "node scripts/test-signature-header.mjs",
+    "test:flagship-header": "node scripts/test-flagship-header.mjs",
+    "test:footer": "node scripts/test-footer.mjs",
+    "test:experiences": "node scripts/test-client-experiences.mjs",
+    "test:estimator": "node scripts/test-estimator-calculations.mjs && node scripts/test-estimator-api.mjs && node scripts/test-estimator-browser.mjs",
+    "test:support": "node scripts/test-support-api.mjs && node scripts/test-support-browser.mjs",
+    "test:audit": "node scripts/test-audit-reliability.mjs && node scripts/test-public-actions.mjs",
+    "audit:performance": "node scripts/audit-performance.mjs",
+    "test:performance": "node scripts/test-performance.mjs",
+    "test:reviews": "node scripts/test-review-moderation.mjs && node scripts/test-review-api.mjs && node scripts/test-review-storage.mjs && node scripts/test-reviews-integrations.mjs && node scripts/test-reviews-browser.mjs",
+    "test:orders": "node scripts/test-order-calculations.mjs && node scripts/test-order-api.mjs && node scripts/test-order-browser.mjs && node scripts/test-order-reliability.mjs && node scripts/test-order-integrations.mjs && node scripts/test-order-storage.mjs",
+    "test:managed": "node scripts/test-managed-calculations.mjs && node scripts/test-managed-api.mjs && node scripts/test-managed-browser.mjs",
+    "test:signature-hero": "node scripts/test-signature-hero.mjs",
+    "test:homepage-motion": "node scripts/test-homepage-motion.mjs",
+    "test:hero-machine": "node scripts/test-hero-machine.mjs",
+    "test:nexus": "node scripts/test-nexus.mjs"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.13.0",
+    "esbuild": "0.28.2",
+    "lighthouse": "13.5.0",
+    "playwright": "1.63.0",
+    "postcss": "8.5.30"
+  },
+  "dependencies": {
+    "motion": "14.7.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "0.186.1"
+  }
+}

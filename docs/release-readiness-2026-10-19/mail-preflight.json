@@ -1,0 +1,19 @@
+{
+  "checkedAt": "2026-10-18T22:35:32.307018+00:00",
+  "configurationSource": "Existing local private configuration; successful live authentication verifies these SMTP credentials, not the production configuration file location or storage path",
+  "settings": {
+    "host": "mail.futurecreativegroup.co.za",
+    "port": 465,
+    "username": "sales@futurecreativegroup.co.za",
+    "encryption": "ssl",
+    "from": "sales@futurecreativegroup.co.za",
+    "storage": "C:\\Users\\admin\\.codex\\private\\fcg-quotation-20261016/fcg-assistant-state",
+    "passwordPresent": true
+  },
+  "smtpAuthentication": "PASS; authenticated with validated TLS; no message sent by preflight",
+  "inboxAccess": {
+    "status": "PASS",
+    "mailbox": "sales@futurecreativegroup.co.za",
+    "readOnly": true
+  }
+}

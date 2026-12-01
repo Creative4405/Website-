@@ -1,0 +1,104 @@
+[
+  {
+    "id": "corporate",
+    "label": "Corporate introduction",
+    "headline": "Your business. Connected.",
+    "lines": [
+      "Your business.",
+      "Connected."
+    ],
+    "description": "Integrated IT, security, networking and digital solutions to help South African businesses operate confidently and grow.",
+    "ctas": [
+      {
+        "label": "Explore Our Services",
+        "href": "/services/"
+      },
+      {
+        "label": "Get a Quotation",
+        "href": "#quote-form"
+      }
+    ]
+  },
+  {
+    "id": "website",
+    "label": "Website development",
+    "headline": "Digital ideas. Built to work.",
+    "lines": [
+      "Digital ideas.",
+      "Built to work."
+    ],
+    "description": "Professional website design and development that helps businesses build a stronger digital presence.",
+    "ctas": [
+      {
+        "label": "Explore Website Services",
+        "href": "/services/website-development/"
+      },
+      {
+        "label": "Request a Website Quote",
+        "href": "#quote-form",
+        "service": "Website Design & Development",
+        "message": "I would like a quotation for a website design and development project."
+      }
+    ]
+  },
+  {
+    "id": "security",
+    "label": "CCTV & security",
+    "headline": "Security. By design.",
+    "lines": [
+      "Security.",
+      "By design."
+    ],
+    "description": "Professional CCTV, alarm and security solutions for homes and businesses.",
+    "ctas": [
+      {
+        "label": "Explore Security Solutions",
+        "href": "/services/security/"
+      },
+      {
+        "label": "Calculate CCTV Estimate",
+        "href": "/price-estimator/?type=cctv"
+      }
+    ]
+  },
+  {
+    "id": "network",
+    "label": "IT support & networking",
+    "headline": "IT support. Connected.",
+    "lines": [
+      "IT support.",
+      "Connected."
+    ],
+    "description": "Reliable IT assistance, business networking and Wi-Fi infrastructure solutions.",
+    "ctas": [
+      {
+        "label": "Explore IT & Networking",
+        "href": "/services/it-support/"
+      },
+      {
+        "label": "Request IT Support",
+        "href": "/remote-support/"
+      }
+    ]
+  },
+  {
+    "id": "cloud",
+    "label": "Cloud, hosting & VoIP",
+    "headline": "Cloud ready. Business ready.",
+    "lines": [
+      "Cloud ready.",
+      "Business ready."
+    ],
+    "description": "Professional hosting, business email, cloud services and VoIP communications.",
+    "ctas": [
+      {
+        "label": "Explore Cloud Services",
+        "href": "/services/cloud-hosting/"
+      },
+      {
+        "label": "Explore VoIP Solutions",
+        "href": "/services/voip/"
+      }
+    ]
+  }
+]

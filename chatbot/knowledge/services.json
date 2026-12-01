@@ -1,0 +1,91 @@
+[
+  {
+    "id": "website",
+    "label": "Website Development",
+    "url": "/services/website-development/",
+    "description": "Business and corporate websites explain your services and generate enquiries. E-commerce websites add products, checkout and order management. FCG also offers redesign, rescue work, responsive design, SEO setup and custom features. Domains, hosting, email and ongoing maintenance can be scoped with your quote.",
+    "followup": "What type of website do you need: a business site, an online store or a redesign?",
+    "packagePages": [
+      "website-design",
+      "website-redesign"
+    ],
+    "source": "/services/website-development/",
+    "reviewedOn": "2026-10-15"
+  },
+  {
+    "id": "security",
+    "label": "CCTV & Security",
+    "url": "/services/security/",
+    "description": "CCTV installation and maintenance, DVR/NVR systems, remote viewing, alarms, access control and intercoms. Published options include 4, 8, 16 and 32-channel systems and a Hikvision 4MP solar 4G camera. Equipment, cabling and installation scope depend on the site assessment.",
+    "followup": "Is this for a home, office or larger property, and roughly how many cameras or entrances?",
+    "packagePages": [
+      "cctv-packages",
+      "access-control-intercom"
+    ],
+    "source": "/services/security/",
+    "reviewedOn": "2026-10-15"
+  },
+  {
+    "id": "it",
+    "label": "IT Support",
+    "url": "/services/it-support/",
+    "description": "Desktop and laptop troubleshooting, diagnostics, computer repairs, software installation, email support, printers, hardware configuration and business IT maintenance. Larger support scopes include server, backup, security and infrastructure guidance. Support contracts range from small teams to multi-site businesses.",
+    "followup": "How many devices need support, and what problem are you experiencing?",
+    "packagePages": [
+      "it-support"
+    ],
+    "source": "/services/it-support/",
+    "reviewedOn": "2026-10-15"
+  },
+  {
+    "id": "networking",
+    "label": "Wi-Fi & Networking",
+    "url": "/services/networking/",
+    "description": "Wi-Fi installation, LAN and structured cabling, routers, switches, wireless access points, rack setup and network monitoring. Office network and multi-area coverage packages include assessment, configuration and handover. Equipment is selected and quoted for the site.",
+    "followup": "What type of property is it, how many users need access, and where is coverage weak?",
+    "packagePages": [
+      "networking-wifi"
+    ],
+    "source": "/services/networking/",
+    "reviewedOn": "2026-10-15"
+  },
+  {
+    "id": "hosting",
+    "label": "Hosting & Business Email",
+    "url": "/services/cloud-hosting/",
+    "description": "FCG Cloud provides website hosting, domain registration, DNS, SSL and professional domain-based business email. Email setup, migration requirements, renewals and ongoing maintenance can be discussed with the team. Current hosting and email prices are maintained on FCG Cloud.",
+    "followup": "Do you need website hosting, email accounts, a domain or help with an existing service?",
+    "packagePages": [
+      "website-hosting",
+      "email-hosting"
+    ],
+    "source": "/services/cloud-hosting/",
+    "reviewedOn": "2026-10-15"
+  },
+  {
+    "id": "voip",
+    "label": "VoIP Solutions",
+    "url": "/services/voip/",
+    "description": "Business landlines, usage-based or unlimited VoIP lines, SIP trunks and hosted switchboards. Cloud PBX supports extensions, call routing, IVR, ring groups and queues. Phones, internet, on-site installation and call recording are quoted separately.",
+    "followup": "How many telephone users or extensions do you need, and do you want to keep an existing number?",
+    "packagePages": [
+      "voip-packages",
+      "fanvil-voip-devices"
+    ],
+    "source": "/services/voip/",
+    "reviewedOn": "2026-10-15"
+  },
+  {
+    "id": "digital",
+    "label": "Digital Marketing",
+    "url": "/services/branding-digital/",
+    "description": "Logo and graphic design, corporate branding, company profiles, promotional designs, business stationery, social media, SEO, PPC, email and content marketing. Software development and business systems are also listed under IT services; custom scope needs a quotation.",
+    "followup": "Do you need a brand identity, design materials or ongoing marketing support?",
+    "packagePages": [
+      "digital-marketing",
+      "graphic-design"
+    ],
+    "source": "/services/branding-digital/",
+    "reviewedOn": "2026-10-15"
+  }
+]

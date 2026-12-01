@@ -1,0 +1,11 @@
+// NexaCore from Hirael <https://hirael.com/templates/nexacore>
+// MIT Â· Mohammad Shehadeh Â· https://github.com/MohammadShehadeh/hirael
+
+import { Plus_Jakarta_Sans } from 'next/font/google';
+
+export const jakarta = Plus_Jakarta_Sans({
+  variable: '--font-nexacore-sans',
+  subsets: ['latin'],
+  weight: ['400', '500', '600', '700'],
+  display: 'swap',
+});

@@ -1,0 +1,116 @@
+{
+  "snapshot": "C:/Users/admin/.codex/tmp/fcg-bento-services-20261022/before.zip",
+  "modifiedExisting": [
+    {
+      "file": "assets/homepage-bundle.css",
+      "kind": "modified",
+      "beforeSha256": "41992b53f71dbf440925cc0a3d08658b5032fc09d4233e93439867664759238b",
+      "afterSha256": "0bf3499cc57b3e3a1ad25da8fe8ea26979547848227b6595503b473b9b007a84",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/homepage-bundle.optimized.css",
+      "kind": "modified",
+      "beforeSha256": "2b68400f4e25a358b0751a5937478a50813f1e2337aa4bc53b353339fccea1b1",
+      "afterSha256": "4634a2e7fa4d710beeacb4f98d91ecc873cfdc6bc208958a6080f8836f3ca2f7",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/homepage2.css",
+      "kind": "modified",
+      "beforeSha256": "946bbb956a5a79941c095ddc2b155f59e888a07df2fc5a04c448caf7bc658adc",
+      "afterSha256": "b73266e2aa2c0b4aa5e9c280f30da7ec3ef75bd4d0eb0addf3f454476e3db911",
+      "publicUpdate": true
+    },
+    {
+      "file": "index.html",
+      "kind": "modified",
+      "beforeSha256": "ba51d1b7f310f7bae054eadd503dcec7ff6f8cd719edf9c1ea30f33d4a95388c",
+      "afterSha256": "ece62c43ad261ea3f129b97959e661f3e7fb988352f29011651411b02b47aebe",
+      "publicUpdate": true
+    },
+    {
+      "file": "package.json",
+      "kind": "modified",
+      "beforeSha256": "74284306680337fba555f5e881ed6d403b71469620a2969713fa83cdcb774be8",
+      "afterSha256": "f23fa7f59f0cf68a2f89ee73834eef060b84bc0738aa6fce4bd4075b034f76b0",
+      "publicUpdate": false
+    },
+    {
+      "file": "scripts/homepage2.mjs",
+      "kind": "modified",
+      "beforeSha256": "b8da7359e5a6a92a7ba81ec679e3a700f37441be63ebfb8fde78b0ee4989bc45",
+      "afterSha256": "54cf1d608251209ef90d4c8f2b4e9dc2fdb99776ef788e2b96ca1979356c3486",
+      "publicUpdate": false
+    },
+    {
+      "file": "src/seo-state.json",
+      "kind": "modified",
+      "beforeSha256": "c2abc7f29d1c8bbe6ad0820cd685034ec7317761177fee8003594fccb01421df",
+      "afterSha256": "67d2a9e4fabebeff43aa53ea17090149082e92edc02b2d261b6f5c5751d77e0b",
+      "publicUpdate": false
+    }
+  ],
+  "created": [
+    {
+      "file": "assets/performance/styles-379db49796c19c01.css",
+      "kind": "new",
+      "afterSha256": "379db49796c19c0106e26beb5af60e8b30d6dfdddd8c17aa7fbc341440858a8e",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/performance/styles-3c42fc4f77012ed2.css",
+      "kind": "new",
+      "afterSha256": "3c42fc4f77012ed21631780cb15be4842f2de468c4a9993c56b04278c4ab6cac",
+      "publicUpdate": false
+    },
+    {
+      "file": "assets/performance/styles-abf5c8d329af8590.css",
+      "kind": "new",
+      "afterSha256": "abf5c8d329af8590d5f81c8bd64244c0cefc3ab05216890b5f655e33d1655a17",
+      "publicUpdate": false
+    },
+    {
+      "file": "assets/performance/styles-fc2f1e2e334844da.css",
+      "kind": "new",
+      "afterSha256": "fc2f1e2e334844da7d8448b5448309466075267845f55c442e0ef1b1c830622d",
+      "publicUpdate": false
+    },
+    {
+      "file": "docs/services-bento-release-2026-10-22.md",
+      "kind": "new",
+      "afterSha256": "c7accd15f76429ce6222e1e92f90b82bee0201146b6be5ce6b6885091a7f8d75",
+      "publicUpdate": false
+    },
+    {
+      "file": "scripts/package-services-bento.py",
+      "kind": "new",
+      "afterSha256": "1fb93a42482ef1f71039be0c327d76e8cbdda8c9bee20afde59e4a6b885901ad",
+      "publicUpdate": false
+    },
+    {
+      "file": "scripts/services-bento.mjs",
+      "kind": "new",
+      "afterSha256": "63fd87d897dd329860bfa218a2cefb57f7c31b0935bf7777dad8bb18fd9e5b18",
+      "publicUpdate": false
+    },
+    {
+      "file": "scripts/test-services-bento-package.mjs",
+      "kind": "new",
+      "afterSha256": "9cf869c073334be1386ecc6bab23fa6a6142936f1767aba778e9aed134f62698",
+      "publicUpdate": false
+    },
+    {
+      "file": "scripts/test-services-bento.mjs",
+      "kind": "new",
+      "afterSha256": "a6ce1fd31762bcd68ec728163ff25d91b3b4e62820968896c862ad8cb462d14e",
+      "publicUpdate": false
+    }
+  ],
+  "generatedDocumentation": [
+    "FCG_PREMIUM_SERVICES_BENTO_GRID_REPORT.md",
+    "docs/services-bento-changed-files-2026-10-22.json"
+  ],
+  "deletions": [],
+  "note": "Intermediate hashed CSS byproducts are retained locally and excluded from public ZIPs unless already part of the declared base. No original file outside the seven recorded changes was modified."
+}

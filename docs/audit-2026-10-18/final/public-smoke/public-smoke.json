@@ -1,0 +1,583 @@
+{
+  "layouts": [
+    {
+      "route": "/about/coverage/",
+      "width": 320,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/about/",
+      "width": 320,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/book-consultation/",
+      "width": 320,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/contact/",
+      "width": 320,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/cookie-policy/",
+      "width": 320,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/faq/",
+      "width": 320,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/",
+      "width": 320,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/packages/access-control-intercom.html",
+      "width": 320,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/packages/cctv-packages.html",
+      "width": 320,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/packages/digital-marketing.html",
+      "width": 320,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/packages/email-hosting.html",
+      "width": 320,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/packages/fanvil-voip-devices.html",
+      "width": 320,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/packages/graphic-design.html",
+      "width": 320,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/packages/it-support.html",
+      "width": 320,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/packages/networking-wifi.html",
+      "width": 320,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/packages/voip-packages.html",
+      "width": 320,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/packages/website-design.html",
+      "width": 320,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/packages/website-hosting.html",
+      "width": 320,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/packages/website-redesign.html",
+      "width": 320,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/packages.html",
+      "width": 320,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/paia/",
+      "width": 320,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/phone-catalogue/",
+      "width": 320,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/portal-acceptable-use/",
+      "width": 320,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/price-estimator/",
+      "width": 320,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/pricing/",
+      "width": 320,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/privacy/",
+      "width": 320,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/projects/cm-alarm-security/",
+      "width": 320,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/projects/fcg-cloud/",
+      "width": 320,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/projects/",
+      "width": 320,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/projects/muhluri-bee-holdings/",
+      "width": 320,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/projects/ntsako-innovative/",
+      "width": 320,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/projects/sk-view-supplier/",
+      "width": 320,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/projects/xikalichani-brands/",
+      "width": 320,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/remote-support/",
+      "width": 320,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/service-terms/",
+      "width": 320,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/services/branding-digital/",
+      "width": 320,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/services/cloud-hosting/",
+      "width": 320,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/services/",
+      "width": 320,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/services/it-support/",
+      "width": 320,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/services/networking/",
+      "width": 320,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/services/security/",
+      "width": 320,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/services/voip/",
+      "width": 320,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/services/website-development/",
+      "width": 320,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/thankyou.html",
+      "width": 320,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/voip-signup.html",
+      "width": 320,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/warranty-returns/",
+      "width": 320,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/website-terms/",
+      "width": 320,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/about/coverage/",
+      "width": 1440,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/about/",
+      "width": 1440,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/book-consultation/",
+      "width": 1440,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/contact/",
+      "width": 1440,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/cookie-policy/",
+      "width": 1440,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/faq/",
+      "width": 1440,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/packages/access-control-intercom.html",
+      "width": 1440,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/packages/cctv-packages.html",
+      "width": 1440,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/packages/digital-marketing.html",
+      "width": 1440,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/packages/email-hosting.html",
+      "width": 1440,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/packages/fanvil-voip-devices.html",
+      "width": 1440,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/packages/graphic-design.html",
+      "width": 1440,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/packages/it-support.html",
+      "width": 1440,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/packages/networking-wifi.html",
+      "width": 1440,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/packages/voip-packages.html",
+      "width": 1440,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/packages/website-design.html",
+      "width": 1440,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/packages/website-hosting.html",
+      "width": 1440,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/packages/website-redesign.html",
+      "width": 1440,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/packages.html",
+      "width": 1440,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/paia/",
+      "width": 1440,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/phone-catalogue/",
+      "width": 1440,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/portal-acceptable-use/",
+      "width": 1440,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/price-estimator/",
+      "width": 1440,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/pricing/",
+      "width": 1440,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/privacy/",
+      "width": 1440,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/projects/cm-alarm-security/",
+      "width": 1440,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/projects/fcg-cloud/",
+      "width": 1440,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/projects/",
+      "width": 1440,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/projects/muhluri-bee-holdings/",
+      "width": 1440,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/projects/ntsako-innovative/",
+      "width": 1440,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/projects/sk-view-supplier/",
+      "width": 1440,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/projects/xikalichani-brands/",
+      "width": 1440,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/remote-support/",
+      "width": 1440,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/service-terms/",
+      "width": 1440,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/services/branding-digital/",
+      "width": 1440,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/services/cloud-hosting/",
+      "width": 1440,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/services/",
+      "width": 1440,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/services/it-support/",
+      "width": 1440,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/services/networking/",
+      "width": 1440,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/services/security/",
+      "width": 1440,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/services/voip/",
+      "width": 1440,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/services/website-development/",
+      "width": 1440,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/thankyou.html",
+      "width": 1440,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/voip-signup.html",
+      "width": 1440,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/warranty-returns/",
+      "width": 1440,
+      "overflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/website-terms/",
+      "width": 1440,
+      "overflow": false,
+      "brokenLoadedImages": []
+    }
+  ],
+  "pageErrors": [],
+  "consoleErrors": [],
+  "thirdPartyWarnings": [
+    {
+      "url": "http://127.0.0.1:8765/",
+      "message": "Failed to load resource: the server responded with a status of 400 ()",
+      "source": "https://aplo-evnt.com/api/v1/intent_pixel/track_request?app_id=6a3a7d25be1d270020acbc26"
+    },
+    {
+      "url": "http://127.0.0.1:8765/",
+      "message": "Failed to load resource: the server responded with a status of 400 ()",
+      "source": "https://aplo-evnt.com/api/v1/intent_pixel/track_request?app_id=6a3a7d25be1d270020acbc26"
+    }
+  ],
+  "failedLocalRequests": []
+}

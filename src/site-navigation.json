@@ -1,0 +1,24 @@
+{
+  "services": [
+    {"href":"/services/website-development/","label":"Website Development & Digital Solutions","description":"Business websites, ecommerce and redesign.","icon":"website"},
+    {"href":"/services/it-support/","label":"IT Support & Infrastructure","description":"Support, maintenance and computer repairs.","icon":"support"},
+    {"href":"/services/security/","label":"CCTV & Security Systems","description":"CCTV, alarms, intercoms and access control.","icon":"security"},
+    {"href":"/services/networking/","label":"Networking & Wi-Fi","description":"Business Wi-Fi and structured cabling.","icon":"network"},
+    {"href":"/services/cloud-hosting/","label":"Cloud & Email Solutions","description":"Hosting, email, domains and SSL by FCG Cloud.","icon":"cloud"},
+    {"href":"/services/voip/","label":"VoIP & Business Telephony","description":"VoIP, hosted PBX, landlines and devices.","icon":"phone"},
+    {"href":"/services/branding-digital/","label":"Branding & Digital Marketing","description":"Identity, graphic design and marketing.","icon":"design"},
+    {"href":"/services/","label":"All Services","description":"Explore the complete service offering.","icon":"grid"}
+  ],
+  "tools": [
+    {"href":"/price-estimator/","label":"Price Estimators","description":"Plan a website or CCTV solution.","icon":"calculator"},
+    {"href":"/order-online/","label":"Order Online","description":"Configure services and review your request.","icon":"basket"},
+    {"href":"/book-consultation/","label":"Book a Consultation","description":"Discuss a project or request a site assessment.","icon":"calendar"},
+    {"href":"/remote-support/","label":"Remote IT Support","description":"Report an issue and request assistance.","icon":"headset"},
+    {"href":"/phone-catalogue/","label":"Phone Catalogue","description":"Explore phones, devices and accessories.","icon":"phone"}
+  ],
+  "about": [
+    {"href":"/about/","label":"About Future Creative Group","description":"Our company, team and approach.","icon":"company"},
+    {"href":"/client-reviews/","label":"Client Reviews","description":"Client feedback and how we verify it.","icon":"review"},
+    {"href":"/client-reviews/#success-stories","label":"Projects & Success Stories","description":"Explore documented client website work.","icon":"website"}
+  ]
+}

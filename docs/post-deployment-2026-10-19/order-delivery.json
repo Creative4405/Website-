@@ -1,0 +1,74 @@
+{
+  "testId": "FCG-ORDER-LIVE-QA-20261019-RELEASEV2",
+  "submissionIntentRecordedAt": "2026-10-19T00:43:23.200746+00:00",
+  "method": "Production browser UI: catalogue, two-item basket, contact, requirements, server review, single submit",
+  "recipient": "sales@futurecreativegroup.co.za",
+  "customerAcknowledgementAddress": "sales@futurecreativegroup.co.za",
+  "knownMonthlyCents": 75000,
+  "onceAndAnnual": "No priced item selected",
+  "customItem": "Business Email Hosting; pending quotation",
+  "catalogueRevision": "14feb06b8ce77a31093bc246277dff816200e4b0731d0440a4c5954d35742d63",
+  "submitAttempts": 1,
+  "state": "RECEIVED; DO NOT RESEND",
+  "actualInboxReceipt": "PASS",
+  "reference": "FCG-ORD-2026-20D00435BD7FCE7DD7CAD53D183DF453",
+  "browserReceipt": "PASS",
+  "acknowledgementReportedByApi": "accepted",
+  "inboxCheckedAt": "2026-10-19T00:43:53.600583+00:00",
+  "matchingInboxMessages": [
+    {
+      "uid": "2844",
+      "subject": "NEW ONLINE ORDER REQUEST | FCG-ORD-2026-20D00435BD7FCE7DD7CAD53D183DF453 | FCG Internal Release Test",
+      "to": "sales@futurecreativegroup.co.za",
+      "date": "Mon, 19 Oct 2026 00:43:33 +0000",
+      "messageIdSha256": "5de13d4544f9b78a832dd7c19b477c03d09029d099538a605bc5753cc5926ee3",
+      "referencePresent": true,
+      "testLabelPresent": true,
+      "monthly750Present": true,
+      "emailHostingPending": true,
+      "revisionPresent": true
+    },
+    {
+      "uid": "2845",
+      "subject": "Future Creative Group \u2014 Order Request Received FCG-ORD-2026-20D00435BD7FCE7DD7CAD53D183DF453",
+      "to": "sales@futurecreativegroup.co.za",
+      "date": "Mon, 19 Oct 2026 00:43:33 +0000",
+      "messageIdSha256": "8cfc0b8eaf8c7a39d84019313fd270190dcf4b108f42c60911aab53370c66826",
+      "referencePresent": true,
+      "testLabelPresent": true,
+      "monthly750Present": true,
+      "emailHostingPending": true,
+      "revisionPresent": true
+    }
+  ],
+  "freshSessionStatus": {
+    "http": 200,
+    "response": {
+      "accepted": true,
+      "reference": "FCG-ORD-2026-20D00435BD7FCE7DD7CAD53D183DF453",
+      "status": "Order Request Received",
+      "duplicate": true,
+      "acknowledgement": "accepted"
+    }
+  },
+  "duplicateSubmission": {
+    "http": 200,
+    "response": {
+      "accepted": true,
+      "reference": "FCG-ORD-2026-20D00435BD7FCE7DD7CAD53D183DF453",
+      "status": "Order Request Received",
+      "duplicate": true,
+      "acknowledgement": "accepted"
+    }
+  },
+  "durablePrivateReceipt": {
+    "directoryMode": "700",
+    "receiptAndLockMode": "600",
+    "status": "accepted",
+    "attempts": 1,
+    "acknowledgement": "accepted",
+    "rawCustomerTextPresent": false,
+    "method": "Authenticated DirectAdmin file metadata and read-only receipt editor"
+  },
+  "recoveryVerifiedAt": "2026-10-19T00:45:26.764126+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "en": {
+    "label": "English",
+    "enabled": true
+  },
+  "zu": {
+    "label": "isiZulu",
+    "enabled": false,
+    "notice": "Approved isiZulu response templates are not available yet. I will use English; you can request isiZulu contact from the team."
+  },
+  "nso": {
+    "label": "Sepedi",
+    "enabled": false,
+    "notice": "Approved Sepedi response templates are not available yet. I will use English; you can request Sepedi contact from the team."
+  }
+}

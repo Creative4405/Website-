@@ -1,0 +1,236 @@
+{
+  "environment": "Local PHP 8.4.24, Lighthouse 13.5.0, headless Microsoft Edge; mobile simulated throttling, desktop preset; cold processes; no competing browser tests",
+  "rows": [
+    {
+      "page": "home",
+      "mode": "mobile",
+      "before": {
+        "runs": 3,
+        "values": {
+          "score": 84,
+          "lcpMs": 3164.3728229346834,
+          "tbtMs": 311.0000000000002,
+          "cls": 6.090098017359363e-06,
+          "fcpMs": 2263.6983,
+          "ttfbMs": 455,
+          "serverResponseMs": 2,
+          "transferBytes": 314908,
+          "requests": 21,
+          "jsExecutionMs": 110.50399999999999,
+          "mainThreadMs": 1572.2280000000005
+        }
+      },
+      "after": {
+        "runs": 3,
+        "values": {
+          "score": 86,
+          "lcpMs": 3165.54225,
+          "tbtMs": 261.99999999999955,
+          "cls": 6.090098017359363e-06,
+          "fcpMs": 2265.54225,
+          "ttfbMs": 455,
+          "serverResponseMs": 2,
+          "transferBytes": 316177,
+          "requests": 21,
+          "jsExecutionMs": 96.41199999999996,
+          "mainThreadMs": 1462.0880000000002
+        }
+      }
+    },
+    {
+      "page": "home",
+      "mode": "desktop",
+      "before": {
+        "runs": 3,
+        "values": {
+          "score": 99,
+          "lcpMs": 791.6416848734473,
+          "tbtMs": 56.880561624482425,
+          "cls": 1.428417457499188e-06,
+          "fcpMs": 548.7611232489649,
+          "ttfbMs": 125,
+          "serverResponseMs": 2,
+          "transferBytes": 439067,
+          "requests": 25,
+          "jsExecutionMs": 30.369,
+          "mainThreadMs": 530.7050000000003
+        }
+      },
+      "after": {
+        "runs": 3,
+        "values": {
+          "score": 100,
+          "lcpMs": 755.2929499999999,
+          "tbtMs": 29.5,
+          "cls": 1.428417457499188e-06,
+          "fcpMs": 516.4725000000001,
+          "ttfbMs": 125,
+          "serverResponseMs": 2,
+          "transferBytes": 440319,
+          "requests": 25,
+          "jsExecutionMs": 26.023999999999994,
+          "mainThreadMs": 420.95600000000013
+        }
+      }
+    },
+    {
+      "page": "booking",
+      "mode": "mobile",
+      "before": {
+        "runs": 1,
+        "values": {
+          "score": 91,
+          "lcpMs": 3090.14805,
+          "tbtMs": 42,
+          "cls": 0,
+          "fcpMs": 2190.14805,
+          "ttfbMs": 455,
+          "serverResponseMs": 1,
+          "transferBytes": 313402,
+          "requests": 19,
+          "jsExecutionMs": 192.18800000000005,
+          "mainThreadMs": 1255.6000000000008
+        }
+      },
+      "after": {
+        "runs": 1,
+        "values": {
+          "score": 92,
+          "lcpMs": 3086.44965,
+          "tbtMs": 7,
+          "cls": 0,
+          "fcpMs": 2186.44965,
+          "ttfbMs": 454,
+          "serverResponseMs": 1,
+          "transferBytes": 313402,
+          "requests": 19,
+          "jsExecutionMs": 124.93599999999999,
+          "mainThreadMs": 1132.0600000000004
+        }
+      }
+    },
+    {
+      "page": "booking",
+      "mode": "desktop",
+      "before": {
+        "runs": 1,
+        "values": {
+          "score": 100,
+          "lcpMs": 673.4372999999999,
+          "tbtMs": 0,
+          "cls": 0,
+          "fcpMs": 493.43729999999994,
+          "ttfbMs": 124,
+          "serverResponseMs": 1,
+          "transferBytes": 328086,
+          "requests": 20,
+          "jsExecutionMs": 34.614000000000004,
+          "mainThreadMs": 330.99800000000005
+        }
+      },
+      "after": {
+        "runs": 1,
+        "values": {
+          "score": 100,
+          "lcpMs": 670.19085,
+          "tbtMs": 14.499999999999972,
+          "cls": 0,
+          "fcpMs": 510.19084999999995,
+          "ttfbMs": 123,
+          "serverResponseMs": 1,
+          "transferBytes": 328086,
+          "requests": 20,
+          "jsExecutionMs": 33.08,
+          "mainThreadMs": 303.69000000000017
+        }
+      }
+    },
+    {
+      "page": "estimator",
+      "mode": "mobile",
+      "before": null,
+      "after": {
+        "runs": 1,
+        "values": {
+          "score": 92,
+          "lcpMs": 3084.78735,
+          "tbtMs": 12.131224999999972,
+          "cls": 0,
+          "fcpMs": 2109.78735,
+          "ttfbMs": 453,
+          "serverResponseMs": 2,
+          "transferBytes": 336279,
+          "requests": 17,
+          "jsExecutionMs": 143.19199999999995,
+          "mainThreadMs": 968.212
+        }
+      }
+    },
+    {
+      "page": "estimator",
+      "mode": "desktop",
+      "before": null,
+      "after": {
+        "runs": 1,
+        "values": {
+          "score": 99,
+          "lcpMs": 756.3016,
+          "tbtMs": 2.5,
+          "cls": 0.03907669664316628,
+          "fcpMs": 652.3152,
+          "ttfbMs": 123,
+          "serverResponseMs": 1,
+          "transferBytes": 336279,
+          "requests": 17,
+          "jsExecutionMs": 112.40299999999993,
+          "mainThreadMs": 876.565
+        }
+      }
+    },
+    {
+      "page": "support",
+      "mode": "mobile",
+      "before": null,
+      "after": {
+        "runs": 1,
+        "values": {
+          "score": 93,
+          "lcpMs": 2861.0720999999994,
+          "tbtMs": 0,
+          "cls": 0,
+          "fcpMs": 2111.0721000000003,
+          "ttfbMs": 454,
+          "serverResponseMs": 1,
+          "transferBytes": 290678,
+          "requests": 16,
+          "jsExecutionMs": 65.24799999999999,
+          "mainThreadMs": 1053.7800000000002
+        }
+      }
+    },
+    {
+      "page": "support",
+      "mode": "desktop",
+      "before": null,
+      "after": {
+        "runs": 1,
+        "values": {
+          "score": 100,
+          "lcpMs": 631.17845,
+          "tbtMs": 0,
+          "cls": 0,
+          "fcpMs": 474.815375,
+          "ttfbMs": 124,
+          "serverResponseMs": 1,
+          "transferBytes": 305362,
+          "requests": 17,
+          "jsExecutionMs": 19.943,
+          "mainThreadMs": 410.3420000000001
+        }
+      }
+    }
+  ],
+  "fieldINP": "BLOCKED: PageSpeed 429",
+  "releaseHomeSha256": "6e2fc368cfdea3eb6946a3d57350cd51c39388275d55a7359c57fc1872512faf",
+  "scopeNote": "Final homepage measured after the complete final regression run, against the packaged runtime. Booking/estimator/support first-load measurements precede changes limited to homepage reveal/no-JS behavior, project footer generation, VoIP styling and lazy assistant knowledge."
+}

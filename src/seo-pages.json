@@ -1,0 +1,410 @@
+{
+  "/about/coverage/": {
+    "file": "about/coverage/index.html",
+    "title": "Nationwide Service Coverage | Future Creative Group",
+    "description": "Explore Future Creative Group’s service coverage across South Africa. Selected on-site and remote services depend on project scope and location.",
+    "canonical": "https://www.futurecreativegroup.co.za/about/coverage/",
+    "indexable": true,
+    "lastmod": "2026-10-29"
+  },
+  "/about/": {
+    "file": "about/index.html",
+    "title": "About Future Creative Group | Technology Partner in Gauteng",
+    "description": "Meet Future Creative Group, a Tembisa-based IT, security and digital solutions company supporting businesses across South Africa.",
+    "canonical": "https://www.futurecreativegroup.co.za/about/",
+    "indexable": true,
+    "lastmod": "2026-10-29"
+  },
+  "/book-consultation/": {
+    "file": "book-consultation/index.html",
+    "title": "Book a Consultation | Future Creative Group",
+    "description": "Whether you're planning a new website, upgrading your security system or improving your business network, our team is ready to understand your requirements and recommend the right solution.",
+    "canonical": "https://www.futurecreativegroup.co.za/book-consultation/",
+    "indexable": true,
+    "lastmod": "2026-10-29"
+  },
+  "/client-reviews/": {
+    "file": "client-reviews/index.html",
+    "title": "Client Reviews & Project Stories | Future Creative Group",
+    "description": "Explore documented client website projects and share your experience with Future Creative Group. Customer feedback is checked for authenticity and publication permission.",
+    "canonical": "https://www.futurecreativegroup.co.za/client-reviews/",
+    "indexable": true,
+    "lastmod": "2026-10-29"
+  },
+  "/contact/": {
+    "file": "contact/index.html",
+    "title": "Contact Future Creative Group | Sales, IT & Business Enquiries",
+    "description": "Contact our Tembisa-based team for websites, IT support, CCTV, networking and VoIP in Gauteng. Reach sales, support, accounts or book a consultation.",
+    "canonical": "https://www.futurecreativegroup.co.za/contact/",
+    "indexable": true,
+    "lastmod": "2026-10-29"
+  },
+  "/cookie-policy/": {
+    "file": "cookie-policy/index.html",
+    "title": "Cookie Policy | Future Creative Group",
+    "description": "Future Creative Group Cookie Policy explaining essential cookies, portal authentication cookies, analytics, marketing cookies, third-party services and visitor controls.",
+    "canonical": "https://www.futurecreativegroup.co.za/cookie-policy/",
+    "indexable": true,
+    "lastmod": "2026-10-29"
+  },
+  "/faq/": {
+    "file": "faq/index.html",
+    "title": "Frequently Asked Questions | Future Creative Group",
+    "description": "Answers to common questions about Future Creative Group’s IT, security, networking, VoIP, websites and nationwide service availability.",
+    "canonical": "https://www.futurecreativegroup.co.za/faq/",
+    "indexable": true,
+    "lastmod": "2026-10-29"
+  },
+  "/": {
+    "file": "index.html",
+    "title": "Future Creative Group | IT, Security & Digital Solutions",
+    "description": "Tembisa-based Future Creative Group provides websites, IT support, CCTV, networking, VoIP and digital solutions in Gauteng and selected services across South Africa.",
+    "canonical": "https://www.futurecreativegroup.co.za/",
+    "indexable": true,
+    "lastmod": "2026-11-02"
+  },
+  "/managed-services/": {
+    "file": "managed-services/index.html",
+    "title": "Managed IT Services & Maintenance Plans | Future Creative Group",
+    "description": "Explore Future Creative Group managed IT support, CCTV maintenance, website care, hosting, business email and VoIP support plans. Request a tailored monthly service agreement.",
+    "canonical": "https://www.futurecreativegroup.co.za/managed-services/",
+    "indexable": true,
+    "lastmod": "2026-10-29"
+  },
+  "/order-online/": {
+    "file": "order-online/index.html",
+    "title": "Order IT, Security & Digital Services | Future Creative Group",
+    "description": "Choose technology services, configure approved packages and submit one secure order request. Pricing, scope and availability are verified by Future Creative Group.",
+    "canonical": "https://www.futurecreativegroup.co.za/order-online/",
+    "indexable": true,
+    "lastmod": "2026-10-29"
+  },
+  "/packages/access-control-intercom.html": {
+    "file": "packages/access-control-intercom.html",
+    "title": "Access Control & Intercom Systems | Future Creative Group",
+    "description": "Professional access control, biometric, RFID/card and intercom installation solutions for homes, offices, schools, estates and commercial premises.",
+    "canonical": "https://www.futurecreativegroup.co.za/packages/access-control-intercom.html",
+    "indexable": true,
+    "lastmod": "2026-10-29"
+  },
+  "/packages/cctv-packages.html": {
+    "file": "packages/cctv-packages.html",
+    "title": "CCTV Installation Packages | Future Creative Group",
+    "description": "Professional CCTV installation and maintenance packages for homes, businesses, offices, shops, warehouses, schools, churches and remote sites.",
+    "canonical": "https://www.futurecreativegroup.co.za/packages/cctv-packages.html",
+    "indexable": true,
+    "lastmod": "2026-10-29"
+  },
+  "/packages/digital-marketing.html": {
+    "file": "packages/digital-marketing.html",
+    "title": "Digital Marketing Packages | Future Creative Group",
+    "description": "Digital marketing packages for social media content, Meta Ads support, WhatsApp Business, TikTok ideas and Google Business Profile visibility.",
+    "canonical": "https://www.futurecreativegroup.co.za/packages/digital-marketing.html",
+    "indexable": true,
+    "lastmod": "2026-10-29"
+  },
+  "/packages/email-hosting.html": {
+    "file": "packages/email-hosting.html",
+    "title": "Business Email Hosting by FCG Cloud | Future Creative Group",
+    "description": "Future Creative Group introduces business email hosting delivered through FCG Cloud, the dedicated cloud services division for email, domains and DNS.",
+    "canonical": "https://www.futurecreativegroup.co.za/packages/email-hosting.html",
+    "indexable": true,
+    "lastmod": "2026-10-29"
+  },
+  "/packages/fanvil-voip-devices.html": {
+    "file": "packages/fanvil-voip-devices.html",
+    "title": "Fanvil VoIP Devices | Future Creative Group",
+    "description": "View the master Future Creative Group Fanvil VoIP phone catalogue with product galleries, pricing, quote basket and PDF catalogue download.",
+    "canonical": "https://www.futurecreativegroup.co.za/packages/fanvil-voip-devices.html",
+    "indexable": true,
+    "lastmod": "2026-10-29"
+  },
+  "/packages/graphic-design.html": {
+    "file": "packages/graphic-design.html",
+    "title": "Professional Graphic Design Services | Future Creative Group",
+    "description": "Professional graphic design services for logos, brand kits, company profiles, business stationery, social media designs and monthly design support.",
+    "canonical": "https://www.futurecreativegroup.co.za/packages/graphic-design.html",
+    "indexable": true,
+    "lastmod": "2026-10-29"
+  },
+  "/packages/it-support.html": {
+    "file": "packages/it-support.html",
+    "title": "Professional IT Support & Maintenance Packages | Future Creative Group",
+    "description": "Professional remote and onsite IT support packages for computers, users, printers, networks, Microsoft 365, email and business systems.",
+    "canonical": "https://www.futurecreativegroup.co.za/packages/it-support.html",
+    "indexable": true,
+    "lastmod": "2026-10-29"
+  },
+  "/packages/networking-wifi.html": {
+    "file": "packages/networking-wifi.html",
+    "title": "Professional Networking & Wi-Fi Installation | Future Creative Group",
+    "description": "Business networking and Wi-Fi installation packages for offices, shops, schools, warehouses, homes and commercial spaces.",
+    "canonical": "https://www.futurecreativegroup.co.za/packages/networking-wifi.html",
+    "indexable": true,
+    "lastmod": "2026-10-29"
+  },
+  "/packages/voip-packages.html": {
+    "file": "packages/voip-packages.html",
+    "title": "VoIP Packages | Future Creative Group",
+    "description": "View current Future Creative Group VoIP line, SIP trunk, Cloud PBX, toll-free number and number porting packages with prices excluding VAT.",
+    "canonical": "https://www.futurecreativegroup.co.za/packages/voip-packages.html",
+    "indexable": true,
+    "lastmod": "2026-10-29"
+  },
+  "/packages/website-design.html": {
+    "file": "packages/website-design.html",
+    "title": "Website Design Packages | Future Creative Group",
+    "description": "Professional website development packages for startups, small businesses, growing companies and e-commerce brands in South Africa.",
+    "canonical": "https://www.futurecreativegroup.co.za/packages/website-design.html",
+    "indexable": true,
+    "lastmod": "2026-10-29"
+  },
+  "/packages/website-hosting.html": {
+    "file": "packages/website-hosting.html",
+    "title": "Website Hosting by FCG Cloud | Future Creative Group",
+    "description": "Future Creative Group introduces website hosting services delivered through FCG Cloud, the dedicated cloud services division for hosting, DNS and SSL.",
+    "canonical": "https://www.futurecreativegroup.co.za/packages/website-hosting.html",
+    "indexable": true,
+    "lastmod": "2026-10-29"
+  },
+  "/packages/website-redesign.html": {
+    "file": "packages/website-redesign.html",
+    "title": "Website Redesign & Upgrade Services | Future Creative Group",
+    "description": "Professional website redesign and upgrade packages for businesses that need a modern, mobile-friendly and conversion-focused online presence.",
+    "canonical": "https://www.futurecreativegroup.co.za/packages/website-redesign.html",
+    "indexable": true,
+    "lastmod": "2026-10-29"
+  },
+  "/packages.html": {
+    "file": "packages.html",
+    "title": "Business Technology Packages | Future Creative Group",
+    "description": "Explore Future Creative Group business technology packages for websites, VoIP, Fanvil devices, CCTV, access control, networking, IT support, digital marketing and graphic design, with hosting and email powered by FCG Cloud.",
+    "canonical": "https://www.futurecreativegroup.co.za/packages.html",
+    "indexable": true,
+    "lastmod": "2026-10-29"
+  },
+  "/paia/": {
+    "file": "paia/index.html",
+    "title": "PAIA Manual | Future Creative Group",
+    "description": "Future Creative Group PAIA Manual page with record categories, access request process, required forms, fees and Information Regulator details for South Africa.",
+    "canonical": "https://www.futurecreativegroup.co.za/paia/",
+    "indexable": true,
+    "lastmod": "2026-10-29"
+  },
+  "/phone-catalogue/": {
+    "file": "phone-catalogue/index.html",
+    "title": "Fanvil VoIP Desktop Phone Catalogue | Future Creative Group",
+    "description": "Browse Future Creative Group's Fanvil VoIP desktop phones, DECT handsets, wireless devices, headsets and accessories with retail prices including VAT.",
+    "canonical": "https://www.futurecreativegroup.co.za/phone-catalogue/",
+    "indexable": true,
+    "lastmod": "2026-10-29"
+  },
+  "/portal-acceptable-use/": {
+    "file": "portal-acceptable-use/index.html",
+    "title": "Client Portal Acceptable Use Policy | Future Creative Group",
+    "description": "Future Creative Group client portal acceptable use policy covering passwords, authorised users, prohibited access, malware, illegal content, documents and account suspension.",
+    "canonical": "https://www.futurecreativegroup.co.za/portal-acceptable-use/",
+    "indexable": true,
+    "lastmod": "2026-10-29"
+  },
+  "/price-estimator/": {
+    "file": "price-estimator/index.html",
+    "title": "Website & CCTV Price Estimators | Future Creative Group",
+    "description": "Configure your website or CCTV installation and see an indicative estimate using published package prices. Request a personalised quotation from Future Creative Group.",
+    "canonical": "https://www.futurecreativegroup.co.za/price-estimator/",
+    "indexable": true,
+    "lastmod": "2026-10-29"
+  },
+  "/pricing/": {
+    "file": "pricing/index.html",
+    "title": "Packages & Pricing | Future Creative Group",
+    "description": "Compare existing website, CCTV, IT support and business technology packages from Future Creative Group. Request a tailored quotation.",
+    "canonical": "https://www.futurecreativegroup.co.za/pricing/",
+    "indexable": true,
+    "lastmod": "2026-10-29"
+  },
+  "/privacy/": {
+    "file": "privacy/index.html",
+    "title": "Privacy and POPIA Notice | Future Creative Group",
+    "description": "Future Creative Group Privacy and POPIA Notice explaining personal information collection, processing, retention, data subject rights and departmental privacy contacts.",
+    "canonical": "https://www.futurecreativegroup.co.za/privacy/",
+    "indexable": true,
+    "lastmod": "2026-10-29"
+  },
+  "/projects/cm-alarm-security/": {
+    "file": "projects/cm-alarm-security/index.html",
+    "title": "CM Alarm Security Website Project | Future Creative Group",
+    "description": "A professional security solutions website designed to present CM Alarm Security’s services through a clear, modern and trustworthy digital experience.",
+    "canonical": "https://www.futurecreativegroup.co.za/projects/cm-alarm-security/",
+    "indexable": true,
+    "lastmod": "2026-10-29"
+  },
+  "/projects/fcg-cloud/": {
+    "file": "projects/fcg-cloud/index.html",
+    "title": "FCG Cloud Hosting Platform Website Project | Future Creative Group",
+    "description": "An in-house hosting, business email and domain platform bringing FCG Cloud’s services into one professional digital destination.",
+    "canonical": "https://www.futurecreativegroup.co.za/projects/fcg-cloud/",
+    "indexable": true,
+    "lastmod": "2026-10-29"
+  },
+  "/projects/": {
+    "file": "projects/index.html",
+    "title": "Website & Technology Projects | Future Creative Group",
+    "description": "Explore six website and digital platform projects by Future Creative Group, with authentic screenshots, delivered services and links to the client websites.",
+    "canonical": "https://www.futurecreativegroup.co.za/projects/",
+    "indexable": true,
+    "lastmod": "2026-10-29"
+  },
+  "/projects/muhluri-bee-holdings/": {
+    "file": "projects/muhluri-bee-holdings/index.html",
+    "title": "Muhluri Bee Holdings Website Project | Future Creative Group",
+    "description": "A modern corporate website bringing Muhluri Bee Holdings’ three service divisions together through elegant branding, structured navigation and an engaging digital experience.",
+    "canonical": "https://www.futurecreativegroup.co.za/projects/muhluri-bee-holdings/",
+    "indexable": true,
+    "lastmod": "2026-10-29"
+  },
+  "/projects/ntsako-innovative/": {
+    "file": "projects/ntsako-innovative/index.html",
+    "title": "Ntsako Innovative Website Project | Future Creative Group",
+    "description": "A responsive website presenting CCTV installations, surveillance packages, access control, IT and networking services.",
+    "canonical": "https://www.futurecreativegroup.co.za/projects/ntsako-innovative/",
+    "indexable": true,
+    "lastmod": "2026-10-29"
+  },
+  "/projects/sk-view-supplier/": {
+    "file": "projects/sk-view-supplier/index.html",
+    "title": "SK View Supplier Website Project | Future Creative Group",
+    "description": "A product-focused e-commerce website presenting security and automation products through a professional digital shopping experience.",
+    "canonical": "https://www.futurecreativegroup.co.za/projects/sk-view-supplier/",
+    "indexable": true,
+    "lastmod": "2026-10-29"
+  },
+  "/projects/xikalichani-brands/": {
+    "file": "projects/xikalichani-brands/index.html",
+    "title": "Xikalichani Brands Website Project | Future Creative Group",
+    "description": "A professional business website showcasing branding, wraps and print services with a clear path from discovery to enquiry.",
+    "canonical": "https://www.futurecreativegroup.co.za/projects/xikalichani-brands/",
+    "indexable": true,
+    "lastmod": "2026-10-29"
+  },
+  "/remote-support/": {
+    "file": "remote-support/index.html",
+    "title": "Remote IT Support | Future Creative Group",
+    "description": "Request professional remote IT assistance for computers, software, email, networks and business systems. Review your request securely and use approved support downloads.",
+    "canonical": "https://www.futurecreativegroup.co.za/remote-support/",
+    "indexable": true,
+    "lastmod": "2026-10-29"
+  },
+  "/service-terms/": {
+    "file": "service-terms/index.html",
+    "title": "Service Terms and Conditions | Future Creative Group",
+    "description": "Future Creative Group service terms covering quotations, deposits, project scope, client responsibilities, timelines, hosting, cancellations, suspension, backups and disputes.",
+    "canonical": "https://www.futurecreativegroup.co.za/service-terms/",
+    "indexable": true,
+    "lastmod": "2026-10-29"
+  },
+  "/services/branding-digital/": {
+    "file": "services/branding-digital/index.html",
+    "title": "Branding & Digital Marketing | Future Creative Group",
+    "description": "Corporate identity, graphic design and digital marketing services that give your business a consistent presence.",
+    "canonical": "https://www.futurecreativegroup.co.za/services/branding-digital/",
+    "indexable": true,
+    "lastmod": "2026-10-29"
+  },
+  "/services/cloud-hosting/": {
+    "file": "services/cloud-hosting/index.html",
+    "title": "Hosting & Business Email | Future Creative Group",
+    "description": "Explore website hosting, business email, domains, DNS and SSL through FCG Cloud, the hosting and email division of Future Creative Group.",
+    "canonical": "https://www.futurecreativegroup.co.za/services/cloud-hosting/",
+    "indexable": true,
+    "lastmod": "2026-10-29"
+  },
+  "/services/": {
+    "file": "services/index.html",
+    "title": "Technology Services for Your Business | Future Creative Group",
+    "description": "Explore Future Creative Group’s IT, security, networking, cloud, communications, website design and digital services.",
+    "canonical": "https://www.futurecreativegroup.co.za/services/",
+    "indexable": true,
+    "lastmod": "2026-10-29"
+  },
+  "/services/it-support/": {
+    "file": "services/it-support/index.html",
+    "title": "Business IT Support Gauteng | Future Creative Group",
+    "description": "IT support, maintenance and computer repairs for businesses in Gauteng. Discuss your systems, compare support packages or request technical assistance.",
+    "canonical": "https://www.futurecreativegroup.co.za/services/it-support/",
+    "indexable": true,
+    "lastmod": "2026-10-29"
+  },
+  "/services/networking/": {
+    "file": "services/networking/index.html",
+    "title": "Business Wi-Fi & Networking | Future Creative Group",
+    "description": "Business Wi-Fi installation, structured cabling and network infrastructure in Gauteng. Explore packages or request a survey for your office or site.",
+    "canonical": "https://www.futurecreativegroup.co.za/services/networking/",
+    "indexable": true,
+    "lastmod": "2026-10-29"
+  },
+  "/services/security/": {
+    "file": "services/security/index.html",
+    "title": "CCTV Installation Gauteng | Future Creative Group",
+    "description": "Plan CCTV installation, alarms, intercoms and access control for homes and businesses in Gauteng. Explore packages or request a site assessment.",
+    "canonical": "https://www.futurecreativegroup.co.za/services/security/",
+    "indexable": true,
+    "lastmod": "2026-10-29"
+  },
+  "/services/voip/": {
+    "file": "services/voip/index.html",
+    "title": "Business VoIP & Telephone Systems | Future Creative Group",
+    "description": "Business VoIP, hosted PBX, landlines and telephone extensions in South Africa. Compare published plans, compatible phones and setup options with our team.",
+    "canonical": "https://www.futurecreativegroup.co.za/services/voip/",
+    "indexable": true,
+    "lastmod": "2026-10-29"
+  },
+  "/services/website-development/": {
+    "file": "services/website-development/index.html",
+    "title": "Website Design Gauteng | Future Creative Group",
+    "description": "Business websites, e-commerce development and website redesign from Future Creative Group in Gauteng. Compare website packages and view completed projects.",
+    "canonical": "https://www.futurecreativegroup.co.za/services/website-development/",
+    "indexable": true,
+    "lastmod": "2026-10-29"
+  },
+  "/smart-workspace/": {
+    "file": "smart-workspace/index.html",
+    "title": "Smart Workspace 360? | Future Creative Group",
+    "description": "Explore an illustrative connected workplace and the technology services that support it.",
+    "canonical": "https://www.futurecreativegroup.co.za/smart-workspace/",
+    "indexable": true,
+    "lastmod": "2026-11-02"
+  },
+  "/thankyou.html": {
+    "file": "thankyou.html",
+    "title": "Enquiry Received | Future Creative Group",
+    "description": "Thank you for contacting Future Creative Group. Our team will review your enquiry and respond using the details you provided.",
+    "canonical": "https://www.futurecreativegroup.co.za/thankyou.html",
+    "indexable": false,
+    "lastmod": "2026-10-17"
+  },
+  "/voip-signup.html": {
+    "file": "voip-signup.html",
+    "title": "VoIP Business Signup | Future Creative Group",
+    "description": "Request professional VoIP lines, SIP trunks, hosted switchboard, toll-free numbers and number porting through Future Creative Group. VoIP pricing shown excl. VAT.",
+    "canonical": "https://www.futurecreativegroup.co.za/voip-signup.html",
+    "indexable": false,
+    "lastmod": "2026-10-29"
+  },
+  "/warranty-returns/": {
+    "file": "warranty-returns/index.html",
+    "title": "Warranty and Returns Policy | Future Creative Group",
+    "description": "Future Creative Group Warranty and Returns Policy covering manufacturer warranty, workmanship warranty, hardware returns, custom orders, software, misuse, call-outs and inspections.",
+    "canonical": "https://www.futurecreativegroup.co.za/warranty-returns/",
+    "indexable": true,
+    "lastmod": "2026-10-29"
+  },
+  "/website-terms/": {
+    "file": "website-terms/index.html",
+    "title": "Website Terms of Use | Future Creative Group",
+    "description": "Website Terms of Use for Future Creative Group covering permitted use, intellectual property, content accuracy, external links, cybersecurity and South African law.",
+    "canonical": "https://www.futurecreativegroup.co.za/website-terms/",
+    "indexable": true,
+    "lastmod": "2026-10-29"
+  }
+}

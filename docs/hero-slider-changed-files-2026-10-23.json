@@ -1,0 +1,422 @@
+{
+  "snapshot": "C:/Users/admin/.codex/private/fcg-hero-slider-20261023/fcg-development-before-hero-20261023.zip",
+  "modifiedExisting": [
+    {
+      "file": "assets/homepage-bundle.css",
+      "beforeSha256": "c50f756c73e0f0fc246000bf59bd23398313acfb9e95ab0b51f027d5eb6ffe35",
+      "afterSha256": "3396ef98a8e9b843f0b5c4ecf545e6b5c9ee4a120a831273bd2fefe135e55408",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/homepage-bundle.optimized.css",
+      "beforeSha256": "1506390c59160461d8f9c33b201a1b4f4e8e30b873a1596ab0f2eab9c96cca95",
+      "afterSha256": "82366252f6d8625f7c90bdb2e8f3d595dca7aff4eec7cbb9ab6ea780324dbc1b",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/homepage2.css",
+      "beforeSha256": "4fb98ddcb7cc1b1cc131269f2d8cdb14fd36fd3268c2c6f910e39f7d02d7c766",
+      "afterSha256": "8ff2f017092fcb0de43a00d7fdff3ce9b41e025d00744d52503e2e67cd196e8a",
+      "publicUpdate": true
+    },
+    {
+      "file": "index.html",
+      "beforeSha256": "d9a04acd6902177baa60c9dfd0cd8897efaf323201468bc1cf726d6b2aa2dd3d",
+      "afterSha256": "9fe93785f816d854e2441b3232c4fc9edf662c6989beeca14c89f908206869dc",
+      "publicUpdate": true
+    },
+    {
+      "file": "package.json",
+      "beforeSha256": "c92c502069576113bdf667ae335269172c920e8580563ab1f476f965c607aff3",
+      "afterSha256": "e01be71c06131956fa1021654f7d96d70a9a9bfbc6480699f209cec902248ade",
+      "publicUpdate": false
+    },
+    {
+      "file": "scripts/build-homepage.mjs",
+      "beforeSha256": "6567ddef66a8313eba6639e89103503e26b27bbfb65564ba0543ea3172f9f2cd",
+      "afterSha256": "f3aaf6f57c85f697deea977a7cf5cdaed96ccf90e5c19cbb3893d44ca595b0ca",
+      "publicUpdate": false
+    },
+    {
+      "file": "scripts/homepage2.mjs",
+      "beforeSha256": "614f133d67b56500a2dad5ac10c2290ad743c2ea14357db8e8c5c2295fb3483a",
+      "afterSha256": "6b680dfc4c8b2f9d9a8445a70ce1575d51022e45853d47023f288c07f8106c99",
+      "publicUpdate": false
+    },
+    {
+      "file": "scripts/test-homepage.mjs",
+      "beforeSha256": "3f269024babbc9908def281a9a450e0e466ffbc745800a764a821482950e04c1",
+      "afterSha256": "1ee427fe6473b65c4f883b22bc3426e73e34d4813570f015a3e7f262668d0b19",
+      "publicUpdate": false
+    },
+    {
+      "file": "scripts/test-homepage2-package.mjs",
+      "beforeSha256": "e158cf5f1cc71850229dd60036533552a0349fca417bee69fa4b9702c4b8f411",
+      "afterSha256": "94a824d882960123668a40a3fcd84230108919cce0daa027a103b42a51eefab0",
+      "publicUpdate": false
+    },
+    {
+      "file": "scripts/test-homepage2.mjs",
+      "beforeSha256": "304a25bff397fb96ae914536b030cd73562f7e9644c774779c2a6953086df1c7",
+      "afterSha256": "4a0f78a3e68f0f97d24ee7a2b5bb786d37ed31454cfd88e69f9d3a5a9a1de772",
+      "publicUpdate": false
+    },
+    {
+      "file": "scripts/test-performance.mjs",
+      "beforeSha256": "525b1f391d51dc1c38d9b8b5bf50b9056538fcf1d647b47f76b62951fd08a15a",
+      "afterSha256": "2ab493995a9d285d7374d5fed9167b7f4574697eb057fe00a03047021dab19b1",
+      "publicUpdate": false
+    },
+    {
+      "file": "sitemap.xml",
+      "beforeSha256": "44ea348f0d51c28c40340f9fbfd1cc8586d36bd86373e3bf46c75d1ff72ab886",
+      "afterSha256": "dfbeff782071ca7c1471061a9af852baa6968e746cf9ca989bbd7ec0d4755996",
+      "publicUpdate": true
+    },
+    {
+      "file": "src/seo-pages.json",
+      "beforeSha256": "3f85d8592955c118fe7d4b650bc0bd47dea61f7a12c55fd41c301e50cac3b02b",
+      "afterSha256": "5c93d706ff4b392c2093c7c08fc0f6b5d62c71905cfe4f2d2ed868ac4dcb0039",
+      "publicUpdate": false
+    },
+    {
+      "file": "src/seo-state.json",
+      "beforeSha256": "eafcd9bdc1287202753fc706e6d35d07dc78985421186073e52a8dd0496d1f93",
+      "afterSha256": "f17ca2c9ad00418fb28455347caee48cbf5b7c8f327979bcbb4f5fcde004ad85",
+      "publicUpdate": false
+    }
+  ],
+  "created": [
+    {
+      "file": "assets/hero-slider.js",
+      "sha256": "494ed927010bb387dbd42f3109fefd2092ec9384e4b69202e45020898a61cb8b",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/cloud-desktop-1600.avif",
+      "sha256": "d557c9735cb88279891f9d74a9f632d8bc0516ebfe61838d18efd450ab6ab07f",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/cloud-desktop-1600.webp",
+      "sha256": "ebea4fcd7c82477c8a96458ae5d55d0b69a408216856ec03c66ced7578fb87c0",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/cloud-desktop-1920.avif",
+      "sha256": "ca4582df48512f20c3323adbf67444a254ebb7b310d545f6693e6708a12aee67",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/cloud-desktop-1920.webp",
+      "sha256": "f78e2f4d1b9c6f04a7a4283d02539ee4652697fb7d5933282eff869baa9f69fe",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/cloud-desktop-960.avif",
+      "sha256": "efcfa32e76fc35e3fe976c36c9f5987f71138627404e0229478fcdccd021a041",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/cloud-desktop-960.webp",
+      "sha256": "9daf07c89232d7357ebb8a4e511d085fdb69e0d37d59b2d6fc6fab9ebe2560d6",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/cloud-mobile-480.avif",
+      "sha256": "93fb26abbbbd3c0ccff0aa5ed7286c156b9de4ab6dca34ee53281d0605e086f2",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/cloud-mobile-480.webp",
+      "sha256": "cc446267c8ce039f7dc316c88c3f439e7495bf0c3d1e566c9b0c2b777d6e0a48",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/cloud-mobile-800.avif",
+      "sha256": "2d43ffbdba9faa3be49a6f88bf544facd547b1ad1da6dd739d384e194d3eade1",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/cloud-mobile-800.webp",
+      "sha256": "b13c62a4c90d759ae936f6b4df125723307e97c0fdc12dbeb5ea78e58a15c0f7",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/corporate-desktop-1600.avif",
+      "sha256": "196a2a5a5294ca59a82444422752b08a19d06ff139514fff26b20ebef057f31c",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/corporate-desktop-1600.webp",
+      "sha256": "9928e1e199b1fc6776aafde941a1c7c8d4cf48daae65a84b808ea6e493f462c3",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/corporate-desktop-1920.avif",
+      "sha256": "2e25f2a809ba42d526b7dc376846285df23f4f2b36918c8266e8d118b0e5879b",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/corporate-desktop-1920.webp",
+      "sha256": "57c39e7e6fc703021193e1bf9154d1a748f6631df3547a53c62d4cf028e8c8b6",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/corporate-desktop-960.avif",
+      "sha256": "ce0a66968e34dd3374b06335a6cec0abeb346bbaa46446949f00869806e02ca6",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/corporate-desktop-960.webp",
+      "sha256": "329d8f63dad42418a179b9baf28ccda1352a946119994c91083e4a2abc33ab30",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/corporate-mobile-480.avif",
+      "sha256": "796bf14bce5d0a24f187d49b0eda6a9278935b48830879e86f5913ad5ebeea91",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/corporate-mobile-480.webp",
+      "sha256": "754b33c5574d257ce539fc86f627e48ca48078845fce2452be2ccfcdda9cad01",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/corporate-mobile-800.avif",
+      "sha256": "4cf1e58d1e14174fdcd202ef6be143dd1b331d1d23897a127005b63660c039b8",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/corporate-mobile-800.webp",
+      "sha256": "58632fc55364e22b6279e3a97dafd47dafff33a16ce2301aa53737e942ce630f",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/credits.json",
+      "sha256": "1be5fd6f8a40b8b3e36d2ff994e9fa045cb3ad9c67e62b5b9dce3e10dbdab54a",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/network-desktop-1600.avif",
+      "sha256": "90396598c5ee8926de43ab4f7d798ad119dbf7824f9021bbc5c92dfabaf167d2",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/network-desktop-1600.webp",
+      "sha256": "a1ee1ebce3899e73c79b0544ac7ab971684abc1e82d83194750798bb0d3813e4",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/network-desktop-1920.avif",
+      "sha256": "c7b4315310be7ea2bc6040e6428382a651b942f3f0cd989bbe3dbdc3c371300b",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/network-desktop-1920.webp",
+      "sha256": "fbc260a4555b71ce97d0b59cc132431928148a41143b3a0bba0784f4a1d16fa3",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/network-desktop-960.avif",
+      "sha256": "9c86e614f872ebc13c493f0c4c57a6a2c25614b0a3e271c5cbd57b312c1b115d",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/network-desktop-960.webp",
+      "sha256": "b2e62ae1865e54fbd7f0cf3b41c5d513dac2d33f1577390cccd2b330399878de",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/network-mobile-480.avif",
+      "sha256": "1a726bd7eb1ffce4b90ba5a6446eb3125dcae56f6bbfb81d2e9e85ea2043c54b",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/network-mobile-480.webp",
+      "sha256": "82db16c03061402a4d1fb3ccbea3a8d88ad6cd3c695e5e0a3a072563f106acb1",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/network-mobile-800.avif",
+      "sha256": "67ede9863a8824433aa9bc3f79e225413770de8b4fa4e44dbeba79e0603a935a",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/network-mobile-800.webp",
+      "sha256": "b1f0b363d9659bcde507d1957826c36d6899ba7cb9029982197ee6817a7c8782",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/security-desktop-1600.avif",
+      "sha256": "1a37e9b37a0f03af74e9d9df485097b85108cc93019115a4f138e7fa1ecf24e4",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/security-desktop-1600.webp",
+      "sha256": "172fe7cd42de15201aa2037bcd8ab770d68eabf2636d8a1b2ea7a7f5f9c40e0b",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/security-desktop-1920.avif",
+      "sha256": "3d6f13b97bab66cfae610008bd60d7893264344452c34607b037255fd01c436b",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/security-desktop-1920.webp",
+      "sha256": "dd883aee55e7d56e033813df1011c52617de8d70a05959cac092dd578188cc16",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/security-desktop-960.avif",
+      "sha256": "f26fe2e0f404996a1a68aa6dde8a2b22672ec5bd05a7f6e32a092a7fe6b2d975",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/security-desktop-960.webp",
+      "sha256": "f816af72b5e1f5ef3a93abffd7c423744b399542325c0c854c699012375f5a43",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/security-mobile-480.avif",
+      "sha256": "2852975c0fa89e98ea99b5357663f7a4ec64ca829d18739e1f7eed0c28048e3a",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/security-mobile-480.webp",
+      "sha256": "30201e71ede96132417b452278e990b9e03bedc8ab832d74f9396162d58862e1",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/security-mobile-800.avif",
+      "sha256": "7b331efd2b120aee115ab226463d27d94105b5830bb86187edaf1425d62e1174",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/security-mobile-800.webp",
+      "sha256": "bb6512f5aa1d1dfee7399aaa64ed0d6ecf6178607ccd4e4018414629312dff8e",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/website-desktop-1600.avif",
+      "sha256": "25acb0aba78a01ac688401d398d73e8af2caa71d240a8c4318df86c8b39bb06c",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/website-desktop-1600.webp",
+      "sha256": "3aaab11bfe32f2d1e438f21a2aefb25c83dd8bbca9059f5e0ee2aa104bb00a5d",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/website-desktop-1920.avif",
+      "sha256": "afd720996336c9102e4a05f5d6df641312b821f9e42d4b7ad216473505baecee",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/website-desktop-1920.webp",
+      "sha256": "5d457599725d111ff9ef451367fb58c6a5ce41402840c0a9ee77e56ac6582a77",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/website-desktop-960.avif",
+      "sha256": "83393f9b36ded6ce42fea29d4a1e56cb4ae582685d133a319fe95be005e80874",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/website-desktop-960.webp",
+      "sha256": "30a6b01ee38452b502f096be13438d0ad26fb09676834948378d619ebb8dfa12",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/website-mobile-480.avif",
+      "sha256": "eaf85435118edafae62b64dc7ed34c2cb654321e5031cdaa3de70f39baa95889",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/website-mobile-480.webp",
+      "sha256": "06f7974cb1c5b27f8ed1042a53083dfb4104cdd525ba6becc3de8e274f2a26c1",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/website-mobile-800.avif",
+      "sha256": "098d239395b7950115e1ad49c5a32795a681aa3d50153754e64375a6e02ea3f7",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/hero/20261023/website-mobile-800.webp",
+      "sha256": "431cf03971003d57089b8a2c236c5bb7a98b8b36f2a2e675ad5b8be4db830cad",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/performance/styles-2a4afd95a9fcf597.css",
+      "sha256": "2a4afd95a9fcf597911ad05320f32c401402e9af9b1ef00dec044cc451e731be",
+      "publicUpdate": true
+    },
+    {
+      "file": "assets/performance/styles-55377a60f26baa4b.css",
+      "sha256": "55377a60f26baa4b8f6f6530fff07e22fdb55479da521bda178b9c977ad05122",
+      "publicUpdate": false
+    },
+    {
+      "file": "assets/performance/styles-659dd4b3a4724b4a.css",
+      "sha256": "659dd4b3a4724b4a5dcc4943524bc259c0fe62bc06ec26a0ffe8af984187d66f",
+      "publicUpdate": false
+    },
+    {
+      "file": "assets/performance/styles-b82016da7f1d5822.css",
+      "sha256": "b82016da7f1d5822d223cb1dac153666c4870cdfd347ca4ccc0a8653fdc374aa",
+      "publicUpdate": false
+    },
+    {
+      "file": "assets/performance/styles-bfda0140add79121.css",
+      "sha256": "bfda0140add7912131ab6d09452c126df4b4ad87ca4741be1ed6a102e603abc8",
+      "publicUpdate": false
+    },
+    {
+      "file": "assets/performance/styles-f1c6f67c62b41fea.css",
+      "sha256": "f1c6f67c62b41fea4195189e979f3241f20ae694ea73762bc5d6bc9996e1badf",
+      "publicUpdate": false
+    },
+    {
+      "file": "scripts/build-hero-images.py",
+      "sha256": "0c4084c5500d4f3598df62f94363feaae56b041d4ecf6db85948c6b0b8eccfce",
+      "publicUpdate": false
+    },
+    {
+      "file": "scripts/hero-slider.mjs",
+      "sha256": "9fb27d766da68d316e1f37749d769d582c56435cedcf96e31186564f6752ce32",
+      "publicUpdate": false
+    },
+    {
+      "file": "scripts/package-hero-slider.py",
+      "sha256": "69ad8df528a5ba4db84c36a0da20a0d7b67a12f4cdadff28f0bef899405a1056",
+      "publicUpdate": false
+    },
+    {
+      "file": "scripts/test-hero-slider-package.mjs",
+      "sha256": "e41f11956819037807147285b6ae2a450c217f0c00e97b4f1a8cbb595049db09",
+      "publicUpdate": false
+    },
+    {
+      "file": "scripts/test-hero-slider.mjs",
+      "sha256": "418db25a3cde2c6387a2f29c93b0f322a8a588e40b2806e1653163a79fb4d2e7",
+      "publicUpdate": false
+    },
+    {
+      "file": "src/hero-imagery.json",
+      "sha256": "57bc4dc113f525f80faaf002564b0ebadfb774374fcfd63488fdaf35def709d6",
+      "publicUpdate": false
+    },
+    {
+      "file": "src/hero-slides.json",
+      "sha256": "eb07d9ebea8f5de067c3a82c09da04b5fe65accab65df1c886db27583092f964",
+      "publicUpdate": false
+    }
+  ],
+  "generatedDocumentation": [
+    "FCG_HOMEPAGE_HERO_SLIDER_REPORT.md",
+    "docs/hero-slider-changed-files-2026-10-23.json"
+  ],
+  "deletions": [],
+  "note": "Fourteen pre-existing files modified; 1,125 originals unchanged. Intermediate hashed CSS outputs are retained locally but excluded from the ZIP unless in the declared base."
+}

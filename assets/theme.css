@@ -1,0 +1,100 @@
+/* ═══════════════════════════════════════════════════════════════════════
+   FCG THEME · single source of truth for design tokens
+   ─────────────────────────────────────────────────────────────────────
+   Loaded LAST on every page, so it is the final authority in the cascade.
+
+   PHASE 0 (now): additive only. Every token below is NEW — nothing here
+   collides with the existing palette in index.html / package-pages.css /
+   site-polish.css, so this file produces no visual change on its own.
+
+   LATER (incremental teardown): the live colour values migrate into the
+   :root blocks here, section by section, and the duplicate token blocks
+   in the other stylesheets are deleted with a visual check each time.
+   ═══════════════════════════════════════════════════════════════════════ */
+
+:root{
+  /* ── Type ─────────────────────────────────────────────
+     Applied per-section as headings/eyebrows are reworked.
+     Fonts are loaded via <link> but stay dormant until used. */
+  --font-display:'Archivo','Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --font-body:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --font-mono:'IBM Plex Mono',ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace;
+
+  /* ── Signal colour ───────────────────────────────────
+     Reserved for ONE primary conversion action per view.
+     Teal stays the brand / interactive colour. */
+  --signal:#F5A524;
+  --signal-strong:#FFB43D;
+  --signal-contrast:#0A0E16;   /* text/icon sitting on a signal fill */
+  --signal-ink:#F5A524;        /* signal used AS text — theme-adjusted below */
+  --signal-wash:rgba(245,165,36,.12);
+  --signal-border:rgba(245,165,36,.42);
+
+  /* ── Semantic set (separate from the accent) ─────────
+     Form validation, portal status, inline feedback. */
+  --ok:#42C08A;
+  --warn:#F5A524;
+  --danger:#E5634D;
+  --ok-wash:rgba(66,192,138,.13);
+  --danger-wash:rgba(229,99,77,.13);
+
+  /* ── Spacing scale (8px base) ───────────────────────── */
+  --space-1:4px;
+  --space-2:8px;
+  --space-3:12px;
+  --space-4:16px;
+  --space-5:24px;
+  --space-6:32px;
+  --space-7:48px;
+  --space-8:64px;
+  --space-9:96px;
+  --space-10:128px;
+  --section-y:clamp(4rem,8vw,8rem);
+
+  /* ── Container widths ───────────────────────────────── */
+  --container:1180px;
+  --container-wide:1280px;
+  --measure:66ch;
+
+  /* ── Motion ─────────────────────────────────────────── */
+  --dur-fast:.15s;
+  --dur-base:.28s;
+  --dur-slow:.5s;
+  --ease-out:cubic-bezier(.22,.61,.36,1);
+  --ease-in-out:cubic-bezier(.65,.05,.36,1);
+
+  /* ── Elevation (new scale — introduced with the card rework) ── */
+  --ring-focus:0 0 0 3px var(--signal-wash),0 0 0 1px var(--signal);
+}
+
+/* Signal, used as text, needs a darker amber to stay legible on light grounds. */
+html.light,
+html[data-theme="light"]{
+  --signal-ink:#9A5E08;
+  --signal-contrast:#FFFFFF;
+  --signal-wash:rgba(197,127,20,.13);
+  --signal-border:rgba(197,127,20,.42);
+}
+
+/* ═══════════════════════════════════════════════════════════════════════
+   NO-JS SAFETY NET
+   .rv elements start at opacity:0 and are revealed by JS. If a script
+   fails or is disabled, this keeps the page readable. The head snippet
+   swaps  html.no-js → html.js  before paint, so this rule only applies
+   when JavaScript genuinely did not run.
+   ═══════════════════════════════════════════════════════════════════════ */
+html.no-js .rv,
+html.no-js [data-pm],
+html.no-js [data-pm-stagger] > *{
+  opacity:1 !important;
+  transform:none !important;
+  filter:none !important;
+  clip-path:none !important;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════
+   REDUCED MOTION — belt-and-braces (each layer also guards itself)
+   ═══════════════════════════════════════════════════════════════════════ */
+@media (prefers-reduced-motion: reduce){
+  html:focus-within{scroll-behavior:auto}
+}

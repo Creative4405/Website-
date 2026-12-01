@@ -1,0 +1,1339 @@
+{
+  "version": 1,
+  "currency": "ZAR",
+  "effectiveDate": null,
+  "policy": {
+    "sourceCheckedOn": "2026-10-15",
+    "notice": "Published package starting prices only. Unknown components require a custom quotation. No supplier costs or markup are published.",
+    "vat": {
+      "status": "unconfirmed",
+      "rateBasisPoints": null,
+      "notice": "VAT treatment is not stated for these packages and must be confirmed in the official quotation."
+    },
+    "additionalRates": {
+      "status": "unconfigured",
+      "verifiedOn": null,
+      "reviewAfter": null,
+      "note": "Optional rates apply only after approved dates and published status are supplied."
+    }
+  },
+  "website": {
+    "packages": [
+      {
+        "id": "starter",
+        "label": "Starter Website Package",
+        "amountCents": 299900,
+        "priceMode": "from",
+        "period": "once",
+        "source": "/packages/website-design.html",
+        "verifiedOn": "2026-10-15",
+        "reviewAfter": "2027-01-15",
+        "status": "published",
+        "pageLimit": 5,
+        "unlimitedPages": false,
+        "features": [
+          "contact",
+          "whatsapp",
+          "seo"
+        ],
+        "includes": [
+          "Up to 5 custom pages",
+          "Mobile-responsive design",
+          "Basic SEO setup",
+          "Contact form integration",
+          "WhatsApp chat integration",
+          "Social media linking",
+          "10 business email accounts",
+          "1 month free hosting",
+          "Basic website training"
+        ],
+        "terms": "Published starting prices; final scope and any extras are confirmed in a written quotation. VAT treatment must be confirmed where not stated. Domain registration, premium plugins, copywriting, extra product uploads, advanced SEO, advertising and third-party subscriptions are quoted separately. Hosting is free for the first month only; confirm renewal fees."
+      },
+      {
+        "id": "business",
+        "label": "Business Website Package",
+        "amountCents": 599900,
+        "priceMode": "from",
+        "period": "once",
+        "source": "/packages/website-design.html",
+        "verifiedOn": "2026-10-15",
+        "reviewAfter": "2027-01-15",
+        "status": "published",
+        "pageLimit": 10,
+        "unlimitedPages": false,
+        "features": [
+          "whatsapp",
+          "blog",
+          "seo"
+        ],
+        "includes": [
+          "Up to 10 pages",
+          "Custom modern design",
+          "Advanced on-page SEO",
+          "Google Maps integration",
+          "Blog/news section",
+          "Live chat and WhatsApp integration",
+          "50 business email accounts",
+          "1 month free hosting",
+          "Basic website training"
+        ],
+        "terms": "Published starting prices; final scope and any extras are confirmed in a written quotation. VAT treatment must be confirmed where not stated. Domain registration, premium plugins, copywriting, extra product uploads, advanced SEO, advertising and third-party subscriptions are quoted separately. Hosting is free for the first month only; confirm renewal fees."
+      },
+      {
+        "id": "advanced",
+        "label": "Advanced Website Package",
+        "amountCents": 849900,
+        "priceMode": "from",
+        "period": "once",
+        "source": "/packages/website-design.html",
+        "verifiedOn": "2026-10-15",
+        "reviewAfter": "2027-01-15",
+        "status": "published",
+        "pageLimit": null,
+        "unlimitedPages": true,
+        "features": [
+          "contact",
+          "booking",
+          "seo"
+        ],
+        "includes": [
+          "Unlimited pages",
+          "Custom UI/UX design",
+          "Booking and quotation systems",
+          "Lead capture forms",
+          "Advanced SEO optimisation",
+          "SSL security setup",
+          "Google Analytics integration",
+          "Custom banners and visuals",
+          "Unlimited business email accounts",
+          "1 month free hosting"
+        ],
+        "terms": "Published starting prices; final scope and any extras are confirmed in a written quotation. VAT treatment must be confirmed where not stated. Domain registration, premium plugins, copywriting, extra product uploads, advanced SEO, advertising and third-party subscriptions are quoted separately. Hosting is free for the first month only; confirm renewal fees."
+      },
+      {
+        "id": "ecommerce",
+        "label": "E-Commerce Website Package",
+        "amountCents": 1299900,
+        "priceMode": "from",
+        "period": "once",
+        "source": "/packages/website-design.html",
+        "verifiedOn": "2026-10-15",
+        "reviewAfter": "2027-01-15",
+        "status": "published",
+        "pageLimit": null,
+        "unlimitedPages": false,
+        "features": [
+          "store",
+          "payment",
+          "catalogue"
+        ],
+        "includes": [
+          "Complete online store setup",
+          "Up to 30 products",
+          "Payment gateway integration",
+          "Shopping cart and checkout system",
+          "Order management dashboard",
+          "Automated email notifications",
+          "Mobile-optimised shopping",
+          "Basic store training",
+          "Unlimited business email accounts",
+          "1 month free hosting"
+        ],
+        "terms": "Published starting prices; final scope and any extras are confirmed in a written quotation. VAT treatment must be confirmed where not stated. Domain registration, premium plugins, copywriting, extra product uploads, advanced SEO, advertising and third-party subscriptions are quoted separately. Hosting is free for the first month only; confirm renewal fees."
+      },
+      {
+        "id": "refresh",
+        "label": "Basic Website Refresh",
+        "amountCents": 250000,
+        "priceMode": "from",
+        "period": "once",
+        "source": "/packages/website-redesign.html",
+        "verifiedOn": "2026-10-15",
+        "reviewAfter": "2027-01-15",
+        "status": "published",
+        "pageLimit": 1,
+        "unlimitedPages": false,
+        "features": [
+          "whatsapp",
+          "seo"
+        ],
+        "includes": [
+          "Homepage redesign",
+          "Basic layout improvements",
+          "Mobile responsiveness improvements",
+          "Colour and typography refresh",
+          "WhatsApp button integration",
+          "Contact form check",
+          "Basic speed and SEO improvements"
+        ],
+        "terms": "Published starting prices; final scope and any extras are confirmed in a written quotation. VAT treatment must be confirmed where not stated."
+      },
+      {
+        "id": "redesign",
+        "label": "Professional Website Redesign",
+        "amountCents": 499900,
+        "priceMode": "from",
+        "period": "once",
+        "source": "/packages/website-redesign.html",
+        "verifiedOn": "2026-10-15",
+        "reviewAfter": "2027-01-15",
+        "status": "published",
+        "pageLimit": 7,
+        "unlimitedPages": false,
+        "features": [
+          "contact",
+          "whatsapp",
+          "seo"
+        ],
+        "includes": [
+          "Full website visual redesign",
+          "Up to 7 key pages redesigned",
+          "Modern UI/UX layout",
+          "Mobile and tablet optimisation",
+          "Content structure improvements",
+          "SEO-friendly headings",
+          "Contact form and WhatsApp integration",
+          "Google Maps integration",
+          "Basic speed optimisation",
+          "Professional CTA sections"
+        ],
+        "terms": "Published starting prices; final scope and any extras are confirmed in a written quotation. VAT treatment must be confirmed where not stated."
+      },
+      {
+        "id": "upgrade",
+        "label": "Advanced Website Upgrade",
+        "amountCents": 799900,
+        "priceMode": "from",
+        "period": "once",
+        "source": "/packages/website-redesign.html",
+        "verifiedOn": "2026-10-15",
+        "reviewAfter": "2027-01-15",
+        "status": "published",
+        "pageLimit": null,
+        "unlimitedPages": false,
+        "features": [
+          "contact",
+          "seo"
+        ],
+        "includes": [
+          "Complete website redesign",
+          "Advanced page layouts",
+          "Lead capture forms",
+          "Booking or quotation request sections",
+          "Service/package section improvements",
+          "Custom banners and visuals",
+          "SEO structure improvements",
+          "Google Analytics integration",
+          "SSL and security check",
+          "Speed and performance improvements"
+        ],
+        "terms": "Published starting prices; final scope and any extras are confirmed in a written quotation. VAT treatment must be confirmed where not stated."
+      }
+    ],
+    "types": [
+      {
+        "id": "business",
+        "label": "Business Website"
+      },
+      {
+        "id": "corporate",
+        "label": "Corporate Website"
+      },
+      {
+        "id": "ecommerce",
+        "label": "E-commerce Website"
+      },
+      {
+        "id": "redesign",
+        "label": "Website Redesign"
+      },
+      {
+        "id": "landing",
+        "label": "Landing Page"
+      },
+      {
+        "id": "custom",
+        "label": "Custom Website / Application"
+      }
+    ],
+    "packageTypes": {
+      "business": [
+        "starter",
+        "business",
+        "advanced"
+      ],
+      "corporate": [
+        "business",
+        "advanced"
+      ],
+      "ecommerce": [
+        "ecommerce"
+      ],
+      "redesign": [
+        "refresh",
+        "redesign",
+        "upgrade"
+      ],
+      "landing": [],
+      "custom": []
+    },
+    "features": [
+      {
+        "id": "contact",
+        "label": "Contact form"
+      },
+      {
+        "id": "whatsapp",
+        "label": "WhatsApp integration"
+      },
+      {
+        "id": "gallery",
+        "label": "Photo gallery"
+      },
+      {
+        "id": "blog",
+        "label": "Blog"
+      },
+      {
+        "id": "booking",
+        "label": "Online booking"
+      },
+      {
+        "id": "store",
+        "label": "E-commerce / Online store"
+      },
+      {
+        "id": "payment",
+        "label": "Payment gateway integration"
+      },
+      {
+        "id": "login",
+        "label": "Customer login"
+      },
+      {
+        "id": "catalogue",
+        "label": "Product catalogue"
+      },
+      {
+        "id": "languages",
+        "label": "Multilingual website"
+      },
+      {
+        "id": "seo",
+        "label": "SEO setup"
+      },
+      {
+        "id": "custom",
+        "label": "Custom functionality"
+      }
+    ],
+    "featureRates": {
+      "contact": null,
+      "whatsapp": null,
+      "gallery": null,
+      "blog": null,
+      "booking": null,
+      "store": null,
+      "payment": null,
+      "login": null,
+      "catalogue": null,
+      "languages": null,
+      "seo": null,
+      "custom": null
+    },
+    "additionalPageCents": null,
+    "subscriptions": {
+      "hosting": {
+        "label": "Website hosting renewal",
+        "period": "monthly",
+        "amountCents": null
+      },
+      "email": {
+        "label": "Business email hosting / renewal",
+        "period": "monthly",
+        "amountCents": null
+      },
+      "maintenance": {
+        "label": "Website maintenance",
+        "period": "monthly",
+        "amountCents": null
+      },
+      "domain": {
+        "label": "Domain registration / renewal",
+        "period": "annual",
+        "amountCents": null
+      }
+    },
+    "urgencyCents": null
+  },
+  "cctv": {
+    "packages": [
+      {
+        "id": "4",
+        "label": "4CH Starter CCTV Package",
+        "amountCents": 499900,
+        "priceMode": "from",
+        "period": "once",
+        "source": "/packages/cctv-packages.html",
+        "verifiedOn": "2026-10-15",
+        "reviewAfter": "2027-01-15",
+        "status": "published",
+        "pageLimit": null,
+        "unlimitedPages": false,
+        "features": [],
+        "includes": [
+          "4 Channel DVR/NVR system",
+          "Up to 4 CCTV cameras",
+          "Indoor/outdoor camera setup",
+          "Mobile phone remote viewing setup",
+          "Basic motion detection",
+          "Night vision support",
+          "Standard cabling and installation",
+          "DVR/NVR configuration",
+          "Client handover and basic training"
+        ],
+        "terms": "Published starting prices; final scope and any extras are confirmed in a written quotation. VAT treatment must be confirmed where not stated.",
+        "capacity": 4,
+        "installationIncluded": true,
+        "materialsIncluded": true,
+        "includedCableMeters": null
+      },
+      {
+        "id": "8",
+        "label": "8CH Business CCTV Package",
+        "amountCents": 899900,
+        "priceMode": "from",
+        "period": "once",
+        "source": "/packages/cctv-packages.html",
+        "verifiedOn": "2026-10-15",
+        "reviewAfter": "2027-01-15",
+        "status": "published",
+        "pageLimit": null,
+        "unlimitedPages": false,
+        "features": [],
+        "includes": [
+          "8 Channel DVR/NVR system",
+          "Up to 8 CCTV cameras",
+          "Indoor/outdoor camera setup",
+          "Mobile remote viewing",
+          "Motion detection configuration",
+          "Night vision support",
+          "Multiple area coverage",
+          "Client handover and basic training"
+        ],
+        "terms": "Published starting prices; final scope and any extras are confirmed in a written quotation. VAT treatment must be confirmed where not stated.",
+        "capacity": 8,
+        "installationIncluded": false,
+        "materialsIncluded": false,
+        "includedCableMeters": null
+      },
+      {
+        "id": "16",
+        "label": "16CH Advanced CCTV Package",
+        "amountCents": 1699900,
+        "priceMode": "from",
+        "period": "once",
+        "source": "/packages/cctv-packages.html",
+        "verifiedOn": "2026-10-15",
+        "reviewAfter": "2027-01-15",
+        "status": "published",
+        "pageLimit": null,
+        "unlimitedPages": false,
+        "features": [],
+        "includes": [
+          "16 Channel DVR/NVR system",
+          "Up to 16 CCTV cameras",
+          "Mobile and desktop viewing",
+          "Multiple zone monitoring",
+          "Motion detection",
+          "User account setup",
+          "Professional cable management",
+          "System training"
+        ],
+        "terms": "Published starting prices; final scope and any extras are confirmed in a written quotation. VAT treatment must be confirmed where not stated.",
+        "capacity": 16,
+        "installationIncluded": false,
+        "materialsIncluded": false,
+        "includedCableMeters": null
+      },
+      {
+        "id": "32",
+        "label": "32CH Enterprise CCTV Package",
+        "amountCents": 2999900,
+        "priceMode": "from",
+        "period": "once",
+        "source": "/packages/cctv-packages.html",
+        "verifiedOn": "2026-10-15",
+        "reviewAfter": "2027-01-15",
+        "status": "published",
+        "pageLimit": null,
+        "unlimitedPages": false,
+        "features": [],
+        "includes": [
+          "32 Channel DVR/NVR system",
+          "Up to 32 CCTV cameras",
+          "Mobile, desktop and multi-user viewing",
+          "Advanced motion detection",
+          "Multi-zone surveillance",
+          "User access control",
+          "Network configuration support",
+          "Security layout planning",
+          "Full system training"
+        ],
+        "terms": "Published starting prices; final scope and any extras are confirmed in a written quotation. VAT treatment must be confirmed where not stated.",
+        "capacity": 32,
+        "installationIncluded": false,
+        "materialsIncluded": false,
+        "includedCableMeters": null
+      }
+    ],
+    "solar": {
+      "id": "solar-model",
+      "label": "Hikvision 4MP Solar 4G PT Security Camera",
+      "amountCents": 450000,
+      "priceMode": "published",
+      "period": "once",
+      "source": "/packages/cctv-packages.html",
+      "verifiedOn": "2026-10-15",
+      "reviewAfter": "2027-01-15",
+      "status": "published",
+      "pageLimit": null,
+      "unlimitedPages": false,
+      "features": [],
+      "includes": [
+        "4MP high resolution",
+        "4G LTE connectivity",
+        "Solar powered",
+        "Day and night protection",
+        "Pan and tilt function",
+        "Human detection",
+        "Two-way audio",
+        "Weather resistant/IP66",
+        "Mobile viewing setup"
+      ],
+      "terms": "Published starting prices; final scope and any extras are confirmed in a written quotation. VAT treatment must be confirmed where not stated.",
+      "perCamera": true,
+      "includedCableMeters": null
+    },
+    "properties": [
+      {
+        "id": "home",
+        "label": "Residential Home"
+      },
+      {
+        "id": "business",
+        "label": "Small Business"
+      },
+      {
+        "id": "office",
+        "label": "Office"
+      },
+      {
+        "id": "retail",
+        "label": "Retail Store"
+      },
+      {
+        "id": "warehouse",
+        "label": "Warehouse"
+      },
+      {
+        "id": "factory",
+        "label": "Factory / Industrial Site"
+      },
+      {
+        "id": "farm",
+        "label": "Farm / Outdoor Property"
+      },
+      {
+        "id": "other",
+        "label": "Other"
+      }
+    ],
+    "systems": [
+      {
+        "id": "ip",
+        "label": "IP CCTV / Network Cameras"
+      },
+      {
+        "id": "analogue",
+        "label": "Analogue CCTV"
+      },
+      {
+        "id": "solar",
+        "label": "Solar / 4G CCTV — published Hikvision 4MP PT model"
+      },
+      {
+        "id": "upgrade",
+        "label": "Existing System Upgrade"
+      },
+      {
+        "id": "unsure",
+        "label": "Unsure — Recommend a Suitable Solution"
+      }
+    ],
+    "specifications": [
+      {
+        "id": "hd",
+        "label": "Standard HD cameras"
+      },
+      {
+        "id": "resolution",
+        "label": "Higher-resolution cameras"
+      },
+      {
+        "id": "outdoor",
+        "label": "Outdoor weather-resistant cameras"
+      },
+      {
+        "id": "night",
+        "label": "Night vision cameras"
+      },
+      {
+        "id": "human",
+        "label": "Human detection — supported models only"
+      },
+      {
+        "id": "pan-tilt",
+        "label": "Pan / tilt — published solar model"
+      }
+    ],
+    "unsupportedNotice": "Standalone Wi-Fi CCTV, vehicle detection and PTZ/zoom models are not verified in the current public catalogue. Ask the team about availability; they are not assumed or priced here.",
+    "specificationRates": {},
+    "storage": [
+      {
+        "id": "standard",
+        "label": "Standard recording package"
+      },
+      {
+        "id": "extended",
+        "label": "Extended recording storage"
+      },
+      {
+        "id": "7",
+        "label": "7-day target retention"
+      },
+      {
+        "id": "14",
+        "label": "14-day target retention"
+      },
+      {
+        "id": "30",
+        "label": "30-day target retention"
+      },
+      {
+        "id": "custom",
+        "label": "Custom retention"
+      }
+    ],
+    "storageRates": {},
+    "accessoryRates": {
+      "cabinet": null,
+      "ups": null
+    },
+    "materialsCentsPerMeter": null,
+    "installationCents": null,
+    "travelCents": null,
+    "monitors": [
+      {
+        "id": "none",
+        "label": "No monitor requested"
+      },
+      {
+        "id": "22",
+        "label": "22-inch monitor"
+      },
+      {
+        "id": "27",
+        "label": "27-inch monitor"
+      },
+      {
+        "id": "32",
+        "label": "32-inch monitor"
+      }
+    ],
+    "monitorRates": {
+      "22": 150000,
+      "27": 289900,
+      "32": 295000
+    },
+    "monitorSource": "/packages/cctv-packages.html",
+    "monitorVerifiedOn": "2026-10-15",
+    "monitorReviewAfter": "2027-01-15"
+  },
+  "fields": {
+    "website": {
+      "type": {
+        "label": "Website type",
+        "type": "select",
+        "default": "business",
+        "options": [
+          {
+            "id": "business",
+            "label": "Business Website"
+          },
+          {
+            "id": "corporate",
+            "label": "Corporate Website"
+          },
+          {
+            "id": "ecommerce",
+            "label": "E-commerce Website"
+          },
+          {
+            "id": "redesign",
+            "label": "Website Redesign"
+          },
+          {
+            "id": "landing",
+            "label": "Landing Page"
+          },
+          {
+            "id": "custom",
+            "label": "Custom Website / Application"
+          }
+        ]
+      },
+      "package": {
+        "label": "Base package",
+        "type": "select",
+        "default": "starter",
+        "options": [
+          {
+            "id": "starter",
+            "label": "Starter Website Package"
+          },
+          {
+            "id": "business",
+            "label": "Business Website Package"
+          },
+          {
+            "id": "advanced",
+            "label": "Advanced Website Package"
+          },
+          {
+            "id": "ecommerce",
+            "label": "E-Commerce Website Package"
+          },
+          {
+            "id": "refresh",
+            "label": "Basic Website Refresh"
+          },
+          {
+            "id": "redesign",
+            "label": "Professional Website Redesign"
+          },
+          {
+            "id": "upgrade",
+            "label": "Advanced Website Upgrade"
+          },
+          {
+            "id": "custom",
+            "label": "Custom quotation required"
+          }
+        ]
+      },
+      "pages": {
+        "label": "Number of pages",
+        "type": "integer",
+        "default": 5,
+        "min": 1,
+        "max": 500
+      },
+      "features": {
+        "label": "Website features",
+        "type": "list",
+        "default": [],
+        "options": [
+          {
+            "id": "contact",
+            "label": "Contact form"
+          },
+          {
+            "id": "whatsapp",
+            "label": "WhatsApp integration"
+          },
+          {
+            "id": "gallery",
+            "label": "Photo gallery"
+          },
+          {
+            "id": "blog",
+            "label": "Blog"
+          },
+          {
+            "id": "booking",
+            "label": "Online booking"
+          },
+          {
+            "id": "store",
+            "label": "E-commerce / Online store"
+          },
+          {
+            "id": "payment",
+            "label": "Payment gateway integration"
+          },
+          {
+            "id": "login",
+            "label": "Customer login"
+          },
+          {
+            "id": "catalogue",
+            "label": "Product catalogue"
+          },
+          {
+            "id": "languages",
+            "label": "Multilingual website"
+          },
+          {
+            "id": "seo",
+            "label": "SEO setup"
+          },
+          {
+            "id": "custom",
+            "label": "Custom functionality"
+          }
+        ]
+      },
+      "domain": {
+        "label": "Domain",
+        "type": "select",
+        "default": "existing",
+        "options": [
+          {
+            "id": "existing",
+            "label": "I already have a domain"
+          },
+          {
+            "id": "new",
+            "label": "I need a new domain"
+          }
+        ]
+      },
+      "hosting": {
+        "label": "Website hosting",
+        "type": "select",
+        "default": "existing",
+        "options": [
+          {
+            "id": "existing",
+            "label": "I already have hosting"
+          },
+          {
+            "id": "new",
+            "label": "I need website hosting"
+          }
+        ]
+      },
+      "email": {
+        "label": "Business email hosting",
+        "type": "select",
+        "default": "no",
+        "options": [
+          {
+            "id": "no",
+            "label": "No"
+          },
+          {
+            "id": "yes",
+            "label": "Yes"
+          }
+        ]
+      },
+      "maintenance": {
+        "label": "Website maintenance",
+        "type": "select",
+        "default": "no",
+        "options": [
+          {
+            "id": "no",
+            "label": "No"
+          },
+          {
+            "id": "yes",
+            "label": "Yes"
+          }
+        ]
+      },
+      "timeframe": {
+        "label": "Project timeframe",
+        "type": "select",
+        "default": "standard",
+        "options": [
+          {
+            "id": "standard",
+            "label": "Standard delivery"
+          },
+          {
+            "id": "urgent",
+            "label": "Urgent delivery ? subject to availability and quotation"
+          },
+          {
+            "id": "flexible",
+            "label": "Flexible timeline"
+          }
+        ]
+      }
+    },
+    "cctv": {
+      "property": {
+        "label": "Property type",
+        "type": "select",
+        "default": "home",
+        "options": [
+          {
+            "id": "home",
+            "label": "Residential Home"
+          },
+          {
+            "id": "business",
+            "label": "Small Business"
+          },
+          {
+            "id": "office",
+            "label": "Office"
+          },
+          {
+            "id": "retail",
+            "label": "Retail Store"
+          },
+          {
+            "id": "warehouse",
+            "label": "Warehouse"
+          },
+          {
+            "id": "factory",
+            "label": "Factory / Industrial Site"
+          },
+          {
+            "id": "farm",
+            "label": "Farm / Outdoor Property"
+          },
+          {
+            "id": "other",
+            "label": "Other"
+          }
+        ]
+      },
+      "system": {
+        "label": "Camera system",
+        "type": "select",
+        "default": "unsure",
+        "options": [
+          {
+            "id": "ip",
+            "label": "IP CCTV / Network Cameras"
+          },
+          {
+            "id": "analogue",
+            "label": "Analogue CCTV"
+          },
+          {
+            "id": "solar",
+            "label": "Solar / 4G CCTV — published Hikvision 4MP PT model"
+          },
+          {
+            "id": "upgrade",
+            "label": "Existing System Upgrade"
+          },
+          {
+            "id": "unsure",
+            "label": "Unsure — Recommend a Suitable Solution"
+          }
+        ]
+      },
+      "cameras": {
+        "label": "Number of cameras",
+        "type": "integer",
+        "default": 4,
+        "min": 1,
+        "max": 256
+      },
+      "specifications": {
+        "label": "Camera specifications",
+        "type": "list",
+        "default": [],
+        "options": [
+          {
+            "id": "hd",
+            "label": "Standard HD cameras"
+          },
+          {
+            "id": "resolution",
+            "label": "Higher-resolution cameras"
+          },
+          {
+            "id": "outdoor",
+            "label": "Outdoor weather-resistant cameras"
+          },
+          {
+            "id": "night",
+            "label": "Night vision cameras"
+          },
+          {
+            "id": "human",
+            "label": "Human detection — supported models only"
+          },
+          {
+            "id": "pan-tilt",
+            "label": "Pan / tilt — published solar model"
+          }
+        ]
+      },
+      "recorderType": {
+        "label": "Recording system",
+        "type": "select",
+        "default": "custom",
+        "options": [
+          {
+            "id": "nvr",
+            "label": "NVR for IP cameras"
+          },
+          {
+            "id": "dvr",
+            "label": "DVR for analogue cameras"
+          },
+          {
+            "id": "existing",
+            "label": "Existing recorder ? compatibility to be checked"
+          },
+          {
+            "id": "custom",
+            "label": "Recommend / custom recording configuration"
+          }
+        ]
+      },
+      "channels": {
+        "label": "Recorder capacity",
+        "type": "integer",
+        "default": 4,
+        "options": [
+          {
+            "id": 4,
+            "label": "4 channels"
+          },
+          {
+            "id": 8,
+            "label": "8 channels"
+          },
+          {
+            "id": 16,
+            "label": "16 channels"
+          },
+          {
+            "id": 32,
+            "label": "32 channels"
+          },
+          {
+            "id": 64,
+            "label": "64 channels"
+          }
+        ],
+        "min": 4,
+        "max": 64
+      },
+      "storage": {
+        "label": "Storage / target retention",
+        "type": "select",
+        "default": "standard",
+        "options": [
+          {
+            "id": "standard",
+            "label": "Standard recording package"
+          },
+          {
+            "id": "extended",
+            "label": "Extended recording storage"
+          },
+          {
+            "id": "7",
+            "label": "7-day target retention"
+          },
+          {
+            "id": "14",
+            "label": "14-day target retention"
+          },
+          {
+            "id": "30",
+            "label": "30-day target retention"
+          },
+          {
+            "id": "custom",
+            "label": "Custom retention"
+          }
+        ]
+      },
+      "city": {
+        "label": "Installation suburb / city",
+        "type": "text",
+        "default": "",
+        "maxLength": 300
+      },
+      "storeys": {
+        "label": "Property levels",
+        "type": "select",
+        "default": "single",
+        "options": [
+          {
+            "id": "single",
+            "label": "Single-storey"
+          },
+          {
+            "id": "multi",
+            "label": "Multi-storey"
+          },
+          {
+            "id": "unsure",
+            "label": "Not sure"
+          }
+        ]
+      },
+      "cableMeters": {
+        "label": "Approximate cable distance in metres",
+        "type": "integer",
+        "default": null,
+        "min": 0,
+        "max": 10000,
+        "nullable": true
+      },
+      "placement": {
+        "label": "Camera placement",
+        "type": "select",
+        "default": "mixed",
+        "options": [
+          {
+            "id": "indoor",
+            "label": "Indoor"
+          },
+          {
+            "id": "outdoor",
+            "label": "Outdoor"
+          },
+          {
+            "id": "mixed",
+            "label": "Indoor and outdoor"
+          }
+        ]
+      },
+      "network": {
+        "label": "Existing network infrastructure",
+        "type": "select",
+        "default": "unsure",
+        "options": [
+          {
+            "id": "yes",
+            "label": "Yes"
+          },
+          {
+            "id": "no",
+            "label": "No"
+          },
+          {
+            "id": "unsure",
+            "label": "Not sure"
+          }
+        ]
+      },
+      "power": {
+        "label": "Existing electrical power points",
+        "type": "select",
+        "default": "unsure",
+        "options": [
+          {
+            "id": "yes",
+            "label": "Yes"
+          },
+          {
+            "id": "no",
+            "label": "No"
+          },
+          {
+            "id": "unsure",
+            "label": "Not sure"
+          }
+        ]
+      },
+      "remote": {
+        "label": "Remote viewing required",
+        "type": "select",
+        "default": "yes",
+        "options": [
+          {
+            "id": "yes",
+            "label": "Yes"
+          },
+          {
+            "id": "no",
+            "label": "No"
+          },
+          {
+            "id": "unsure",
+            "label": "Not sure"
+          }
+        ]
+      },
+      "height": {
+        "label": "Installation height / access",
+        "type": "select",
+        "default": "unsure",
+        "options": [
+          {
+            "id": "standard",
+            "label": "Normal accessible height"
+          },
+          {
+            "id": "high",
+            "label": "High-level installation"
+          },
+          {
+            "id": "difficult",
+            "label": "Difficult access"
+          },
+          {
+            "id": "unsure",
+            "label": "Not sure"
+          }
+        ]
+      },
+      "cabinet": {
+        "label": "Network cabinet required",
+        "type": "boolean",
+        "default": false
+      },
+      "ups": {
+        "label": "UPS / backup power required",
+        "type": "boolean",
+        "default": false
+      },
+      "assessment": {
+        "label": "Request a site assessment",
+        "type": "boolean",
+        "default": false
+      },
+      "monitor": {
+        "label": "Optional monitor",
+        "type": "select",
+        "default": "none",
+        "options": [
+          {
+            "id": "none",
+            "label": "No monitor requested"
+          },
+          {
+            "id": "22",
+            "label": "22-inch monitor"
+          },
+          {
+            "id": "27",
+            "label": "27-inch monitor"
+          },
+          {
+            "id": "32",
+            "label": "32-inch monitor"
+          }
+        ]
+      }
+    }
+  },
+  "steps": {
+    "website": [
+      {
+        "title": "Your website",
+        "fields": [
+          "type"
+        ]
+      },
+      {
+        "title": "Package & size",
+        "fields": [
+          "package",
+          "pages"
+        ]
+      },
+      {
+        "title": "Features",
+        "fields": [
+          "features"
+        ]
+      },
+      {
+        "title": "Domain & hosting",
+        "fields": [
+          "domain",
+          "hosting",
+          "email",
+          "maintenance"
+        ]
+      },
+      {
+        "title": "Timeframe",
+        "fields": [
+          "timeframe"
+        ]
+      },
+      {
+        "title": "Your estimate",
+        "fields": []
+      }
+    ],
+    "cctv": [
+      {
+        "title": "Your property",
+        "fields": [
+          "property"
+        ]
+      },
+      {
+        "title": "Camera system",
+        "fields": [
+          "system"
+        ]
+      },
+      {
+        "title": "Camera count",
+        "fields": [
+          "cameras"
+        ]
+      },
+      {
+        "title": "Camera features",
+        "fields": [
+          "specifications"
+        ]
+      },
+      {
+        "title": "Recording",
+        "fields": [
+          "recorderType",
+          "channels"
+        ]
+      },
+      {
+        "title": "Storage",
+        "fields": [
+          "storage"
+        ]
+      },
+      {
+        "title": "Installation",
+        "fields": [
+          "city",
+          "storeys",
+          "cableMeters",
+          "placement",
+          "network",
+          "power",
+          "remote",
+          "height",
+          "cabinet",
+          "ups",
+          "assessment",
+          "monitor"
+        ]
+      },
+      {
+        "title": "Your estimate",
+        "fields": []
+      }
+    ]
+  }
+}

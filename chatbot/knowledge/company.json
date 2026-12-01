@@ -1,0 +1,28 @@
+{
+  "name": "Future Creative Group (Pty) Ltd",
+  "assistant": "FCG Virtual Assistant",
+  "subtitle": "Your IT, Security & Digital Solutions Advisor",
+  "website": "https://www.futurecreativegroup.co.za/",
+  "salesEmail": "sales@futurecreativegroup.co.za",
+  "phone": "011 568 0279",
+  "whatsapp": "https://wa.me/27638095519",
+  "logo": "/assets/fcg-logo-trimmed.webp",
+  "contact": "/contact/",
+  "privacy": "/privacy/",
+  "about": "Established in 2022, Future Creative Group provides IT, security, communication and digital solutions. FCG Cloud is its hosting, email and domain division.",
+  "location": "Based in Tembisa, Gauteng. Selected on-site and remote services across all nine South African provinces, subject to project scope and location.",
+  "hours": "General contact hours published in the site footer: Monday–Friday, 08:00–17:00. The computer repair page lists Monday–Saturday, 09:00–19:00; please confirm repair availability with the team.",
+  "registration": "2022/422933/07",
+  "credentials": "The company website states B-BBEE Level 1 contributor. Ask the team for current supporting documents.",
+  "mission": "To empower customers with solutions that meet immediate needs and support a more secure and connected future.",
+  "vision": null,
+  "process": "Consultation and assessment, proposal and planning, installation or development, review, launch and handover. Scope, timelines and included support are confirmed in your quotation.",
+  "sources": [
+    "/about/",
+    "/about/coverage/",
+    "/contact/",
+    "/services/it-support/"
+  ],
+  "reviewedOn": "2026-10-15",
+  "reviewPublicationCount": 0
+}

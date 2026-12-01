@@ -1,0 +1,79 @@
+[
+  {
+    "name": "check",
+    "status": "PASS",
+    "exitCode": 0,
+    "seconds": 17.9,
+    "evidence": "C:\\Users\\admin\\.codex\\tmp\\fcg-full-audit-20261018\\baseline\\check\\command.log"
+  },
+  {
+    "name": "chatbot-quotation",
+    "status": "PASS",
+    "exitCode": 0,
+    "seconds": 30.6,
+    "evidence": "C:\\Users\\admin\\.codex\\tmp\\fcg-full-audit-20261018\\baseline\\chatbot-quotation\\command.log"
+  },
+  {
+    "name": "booking",
+    "status": "PASS",
+    "exitCode": 0,
+    "seconds": 25.2,
+    "evidence": "C:\\Users\\admin\\.codex\\tmp\\fcg-full-audit-20261018\\baseline\\booking\\command.log"
+  },
+  {
+    "name": "estimator-api",
+    "status": "PASS",
+    "exitCode": 0,
+    "seconds": 3.8,
+    "evidence": "C:\\Users\\admin\\.codex\\tmp\\fcg-full-audit-20261018\\baseline\\estimator-api\\command.log"
+  },
+  {
+    "name": "support-api",
+    "status": "PASS",
+    "exitCode": 0,
+    "seconds": 6.2,
+    "evidence": "C:\\Users\\admin\\.codex\\tmp\\fcg-full-audit-20261018\\baseline\\support-api\\command.log"
+  },
+  {
+    "name": "support-browser",
+    "status": "PASS",
+    "exitCode": 0,
+    "seconds": 22.5,
+    "evidence": "C:\\Users\\admin\\.codex\\tmp\\fcg-full-audit-20261018\\baseline\\support-browser\\command.log"
+  },
+  {
+    "name": "estimator-browser",
+    "status": "PASS",
+    "exitCode": 0,
+    "seconds": 42.6,
+    "evidence": "C:\\Users\\admin\\.codex\\tmp\\fcg-full-audit-20261018\\baseline\\estimator-browser\\command.log"
+  },
+  {
+    "name": "homepage",
+    "status": "PASS",
+    "exitCode": 0,
+    "seconds": 76.2,
+    "evidence": "C:\\Users\\admin\\.codex\\tmp\\fcg-full-audit-20261018\\baseline\\homepage\\command.log"
+  },
+  {
+    "name": "portfolio",
+    "status": "PASS",
+    "exitCode": 0,
+    "seconds": 57.3,
+    "evidence": "C:\\Users\\admin\\.codex\\tmp\\fcg-full-audit-20261018\\baseline\\portfolio\\command.log"
+  },
+  {
+    "name": "performance",
+    "status": "PASS",
+    "exitCode": 0,
+    "seconds": 16.2,
+    "evidence": "C:\\Users\\admin\\.codex\\tmp\\fcg-full-audit-20261018\\baseline\\performance\\command.log"
+  },
+  {
+    "name": "public-smoke",
+    "status": "PASS",
+    "exitCode": 0,
+    "seconds": 75.0,
+    "evidence": "C:\\Users\\admin\\.codex\\tmp\\fcg-full-audit-20261018\\baseline\\public-smoke\\command.log"
+  }
+]

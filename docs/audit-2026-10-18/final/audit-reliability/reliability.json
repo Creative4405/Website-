@@ -1,0 +1,46 @@
+[
+  {
+    "name": "VoIP review renders customer markup as literal text",
+    "status": "PASS"
+  },
+  {
+    "name": "VoIP light-theme headings retain contrast against hero and review-card surfaces",
+    "status": "PASS"
+  },
+  {
+    "name": "VoIP one click selects one add-on; keyboard toggling stays consistent",
+    "status": "PASS"
+  },
+  {
+    "name": "VoIP repeated submit creates only one provider navigation",
+    "status": "PASS"
+  },
+  {
+    "name": "VoIP return URL never claims verified application or mailbox acceptance",
+    "status": "PASS"
+  },
+  {
+    "name": "Phone catalogue provider rejection preserves customer details and basket",
+    "status": "PASS"
+  },
+  {
+    "name": "Phone catalogue filters, comparison, gallery, basket and modal closing",
+    "status": "PASS"
+  },
+  {
+    "name": "Catalogue mobile theme and navigation controls stay inside the viewport",
+    "status": "PASS"
+  },
+  {
+    "name": "Without JavaScript, contact form explains general routing and prevents wrong-department selection",
+    "status": "PASS"
+  },
+  {
+    "name": "Homepage project reveal works when scrolled into view with motion enabled",
+    "status": "PASS"
+  },
+  {
+    "name": "Quotation missing pricing preserves one mounted form and a retryable transfer",
+    "status": "PASS"
+  }
+]

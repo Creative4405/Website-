@@ -1,0 +1,134 @@
+[
+  {
+    "id": "corporate",
+    "original": "cloud.jpg",
+    "author": "imgix",
+    "source": "https://unsplash.com/photos/black-imgix-server-system-pgdaAwf6IJg",
+    "cdn": "https://images.unsplash.com/photo-1506399309177-3b43e99fead2",
+    "focal": [
+      0.65,
+      0.4
+    ],
+    "sourceCrop": [
+      0.52,
+      0,
+      1,
+      1
+    ],
+    "download": "https://images.unsplash.com/photo-1506399309177-3b43e99fead2?fm=jpg&q=90&w=4000&fit=max",
+    "originalSha256": "ea48a24ef3b7e5d0df26563d84e94d464878e4c9726e2adcdd33aa75fd76d663",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "verifiedOn": "2026-10-23",
+    "grade": {
+      "saturation": 0.35,
+      "contrast": 1.04,
+      "brightness": 0.94,
+      "blueTint": 0.035
+    },
+    "quality": {
+      "avif": 32,
+      "webp": 65
+    }
+  },
+  {
+    "id": "website",
+    "original": "website-signature.jpg",
+    "author": "Luca Bravo",
+    "source": "https://unsplash.com/photos/turned-on-gray-laptop-computer-XJXWbfSo2f0",
+    "cdn": "https://images.unsplash.com/photo-1498050108023-c5249f4df085",
+    "focal": [
+      0.63,
+      0.48
+    ],
+    "download": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?fm=jpg&q=90&w=2800&fit=max",
+    "originalSha256": "99118229ca5f01e696acedc4a5dfe0f613f48c012cae6c25dd1e4f87d7e283a0",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "verifiedOn": "2026-10-23",
+    "grade": {
+      "saturation": 0.55,
+      "contrast": 1.04,
+      "brightness": 0.94,
+      "blueTint": 0.035
+    },
+    "sourceCrop": [
+      0.08,
+      0.06,
+      1,
+      0.98
+    ]
+  },
+  {
+    "id": "security",
+    "original": "security-alt.jpg",
+    "author": "odalv",
+    "source": "https://unsplash.com/photos/a-security-camera-attached-to-the-side-of-a-building-UN6FJNMYCzo",
+    "cdn": "https://images.unsplash.com/photo-1723399726195-1fc25450f80d",
+    "focal": [
+      0.55,
+      0.38
+    ],
+    "download": "https://images.unsplash.com/photo-1723399726195-1fc25450f80d?fm=jpg&q=88&w=2400&fit=max",
+    "originalSha256": "09d7bbd9fbedc59ade4f3e6352278ac291c062589ccc71c8318a8d0f231f0875",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "verifiedOn": "2026-10-23",
+    "grade": {
+      "saturation": 0.55,
+      "contrast": 1.04,
+      "brightness": 0.94,
+      "blueTint": 0.035
+    }
+  },
+  {
+    "id": "network",
+    "original": "network.jpg",
+    "author": "Albert Stoynov",
+    "source": "https://unsplash.com/photos/a-close-up-of-a-network-with-wires-connected-to-it-dyUp7WPu5q4",
+    "cdn": "https://images.unsplash.com/photo-1691435828932-911a7801adfb",
+    "focal": [
+      0.55,
+      0.46
+    ],
+    "download": "https://images.unsplash.com/photo-1691435828932-911a7801adfb?fm=jpg&q=88&w=2400&fit=max",
+    "originalSha256": "ac4fe10bb4753077881ed4d492e670f3e215f4daebc84e538df1b0017ef7e47a",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "verifiedOn": "2026-10-23",
+    "grade": {
+      "saturation": 0.3,
+      "contrast": 1.04,
+      "brightness": 0.94,
+      "blueTint": 0.035
+    },
+    "sourceCrop": [
+      0,
+      0.1,
+      0.55,
+      0.85
+    ]
+  },
+  {
+    "id": "cloud",
+    "original": "corporate.jpg",
+    "author": "Taylor Vick",
+    "source": "https://unsplash.com/photos/cable-network-M5tzZtFCOfs",
+    "cdn": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31",
+    "focal": [
+      0.65,
+      0.5
+    ],
+    "download": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?fm=jpg&q=88&w=2400&fit=max",
+    "originalSha256": "c72adb316eff3d918938ee59beb786dbbfd48d9aec8f783c98785ac804a7fa15",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "verifiedOn": "2026-10-23",
+    "grade": {
+      "saturation": 0.55,
+      "contrast": 1.04,
+      "brightness": 0.94,
+      "blueTint": 0.035
+    }
+  }
+]

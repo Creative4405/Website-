@@ -1,0 +1,484 @@
+{
+  "version": 1,
+  "sourcePage": "/managed-services/",
+  "currency": "ZAR",
+  "commonFields": {
+    "billing": {
+      "label": "Requested billing period",
+      "type": "enum",
+      "options": [
+        "monthly",
+        "annual",
+        "unsure"
+      ],
+      "default": "monthly",
+      "required": true
+    },
+    "frequency": {
+      "label": "Preferred maintenance frequency",
+      "type": "enum",
+      "options": [
+        "Monthly",
+        "Quarterly",
+        "As needed",
+        "To be agreed"
+      ],
+      "default": "To be agreed",
+      "required": true
+    },
+    "startDate": {
+      "label": "Preferred commencement date",
+      "type": "date",
+      "maxLength": 10,
+      "default": "",
+      "required": false
+    },
+    "location": {
+      "label": "Installation / service location",
+      "type": "text",
+      "maxLength": 200,
+      "default": "",
+      "required": false
+    },
+    "notes": {
+      "label": "Additional requirements",
+      "type": "text",
+      "maxLength": 600,
+      "default": "",
+      "required": false
+    }
+  },
+  "categories": [
+    {
+      "id": "it",
+      "label": "Managed IT Support",
+      "service": "it",
+      "orderCategory": 2,
+      "source": "/services/it-support/",
+      "description": "Ongoing technical assistance for business devices and users. Choose a published support package or request a tailored scope.",
+      "plans": [
+        "it-support-1",
+        "it-support-2",
+        "it-support-3",
+        "it-support-4"
+      ],
+      "fields": {
+        "companySize": {
+          "label": "Company size",
+          "type": "enum",
+          "options": [
+            "1-5 people",
+            "6-15 people",
+            "16-30 people",
+            "31+ people",
+            "Unsure"
+          ],
+          "default": "Unsure",
+          "required": true
+        },
+        "devices": {
+          "label": "Computers / devices",
+          "type": "integer",
+          "min": 1,
+          "max": 10000,
+          "default": 1,
+          "required": true
+        },
+        "users": {
+          "label": "Users",
+          "type": "integer",
+          "min": 1,
+          "max": 10000,
+          "default": 1,
+          "required": true
+        },
+        "locations": {
+          "label": "Office locations",
+          "type": "integer",
+          "min": 1,
+          "max": 500,
+          "default": 1,
+          "required": true
+        },
+        "servers": {
+          "label": "Server environment",
+          "type": "enum",
+          "options": [
+            "None",
+            "On-premises",
+            "Cloud",
+            "Hybrid",
+            "Unsure"
+          ],
+          "default": "Unsure",
+          "required": true
+        },
+        "microsoft365": {
+          "label": "Microsoft 365 in use?",
+          "type": "enum",
+          "options": [
+            "Yes",
+            "No",
+            "Unsure"
+          ],
+          "default": "Unsure",
+          "required": true
+        },
+        "remoteSupport": {
+          "label": "Remote support required?",
+          "type": "enum",
+          "options": [
+            "Yes",
+            "No",
+            "Unsure"
+          ],
+          "default": "Unsure",
+          "required": true
+        },
+        "onsiteSupport": {
+          "label": "On-site support required?",
+          "type": "enum",
+          "options": [
+            "Yes",
+            "No",
+            "Unsure"
+          ],
+          "default": "Unsure",
+          "required": true
+        }
+      },
+      "customProductId": "managed-it-custom"
+    },
+    {
+      "id": "cctv",
+      "label": "CCTV & Security Maintenance",
+      "service": "security",
+      "orderCategory": 3,
+      "source": "/services/security/",
+      "description": "Provide your installed surveillance system details for maintenance review. Additional security systems require a separately agreed scope.",
+      "plans": [
+        "cctv-packages-5"
+      ],
+      "fields": {
+        "property": {
+          "label": "Property type",
+          "type": "enum",
+          "options": [
+            "Residential",
+            "Commercial",
+            "Industrial",
+            "Other",
+            "Unsure"
+          ],
+          "default": "Unsure",
+          "required": true
+        },
+        "cameras": {
+          "label": "Cameras",
+          "type": "integer",
+          "min": 1,
+          "max": 10000,
+          "default": 1,
+          "required": true
+        },
+        "recorders": {
+          "label": "NVR / DVR units",
+          "type": "integer",
+          "min": 1,
+          "max": 1000,
+          "default": 1,
+          "required": true
+        },
+        "brand": {
+          "label": "Existing CCTV brand",
+          "type": "text",
+          "maxLength": 80,
+          "default": "",
+          "required": false
+        },
+        "locations": {
+          "label": "Property locations",
+          "type": "integer",
+          "min": 1,
+          "max": 500,
+          "default": 1,
+          "required": true
+        },
+        "remoteViewing": {
+          "label": "Existing remote viewing?",
+          "type": "enum",
+          "options": [
+            "Yes",
+            "No",
+            "Unsure"
+          ],
+          "default": "Unsure",
+          "required": true
+        },
+        "faults": {
+          "label": "Current faults",
+          "type": "text",
+          "maxLength": 400,
+          "default": "",
+          "required": false
+        }
+      },
+      "customProductId": "managed-cctv-custom"
+    },
+    {
+      "id": "website-care",
+      "label": "Website Maintenance & Care",
+      "service": "website",
+      "orderCategory": 0,
+      "source": "/services/website-development/",
+      "description": "Request an agreed care scope for your existing website. New development, major redesigns and extensive content are quoted separately.",
+      "plans": [],
+      "fields": {
+        "websiteUrl": {
+          "label": "Website URL (if known)",
+          "type": "url",
+          "maxLength": 253,
+          "default": "",
+          "required": false
+        },
+        "hosting": {
+          "label": "Current hosting arrangement",
+          "type": "enum",
+          "options": [
+            "FCG",
+            "Other provider",
+            "Not arranged",
+            "Unsure"
+          ],
+          "default": "Unsure",
+          "required": true
+        },
+        "platform": {
+          "label": "Website platform (if known)",
+          "type": "text",
+          "maxLength": 80,
+          "default": "",
+          "required": false
+        },
+        "websites": {
+          "label": "Websites",
+          "type": "integer",
+          "min": 1,
+          "max": 200,
+          "default": 1,
+          "required": true
+        },
+        "content": {
+          "label": "Content update requirements",
+          "type": "text",
+          "maxLength": 200,
+          "default": "",
+          "required": false
+        },
+        "maintenance": {
+          "label": "Maintenance requirements",
+          "type": "text",
+          "maxLength": 200,
+          "default": "",
+          "required": false
+        },
+        "problems": {
+          "label": "Existing technical problems",
+          "type": "text",
+          "maxLength": 400,
+          "default": "",
+          "required": false
+        }
+      },
+      "customProductId": "managed-website-care-custom"
+    },
+    {
+      "id": "hosting",
+      "label": "Website & Cloud Hosting",
+      "service": "hosting",
+      "orderCategory": 1,
+      "source": "/services/cloud-hosting/",
+      "description": "Request hosting, resource and migration advice. Current packages, capacities and availability need sales confirmation.",
+      "plans": [],
+      "fields": {
+        "websiteStatus": {
+          "label": "Existing or new website?",
+          "type": "enum",
+          "options": [
+            "Existing",
+            "New",
+            "Both",
+            "Unsure"
+          ],
+          "default": "Unsure",
+          "required": true
+        },
+        "websites": {
+          "label": "Websites",
+          "type": "integer",
+          "min": 1,
+          "max": 200,
+          "default": 1,
+          "required": true
+        },
+        "requirements": {
+          "label": "Hosting requirements",
+          "type": "text",
+          "maxLength": 300,
+          "default": "",
+          "required": false
+        },
+        "domainStatus": {
+          "label": "Domain status",
+          "type": "enum",
+          "options": [
+            "Registered",
+            "New domain required",
+            "Help required",
+            "Unsure"
+          ],
+          "default": "Unsure",
+          "required": true
+        },
+        "resources": {
+          "label": "Expected resource requirements",
+          "type": "text",
+          "maxLength": 200,
+          "default": "",
+          "required": false
+        },
+        "migration": {
+          "label": "Migration required?",
+          "type": "enum",
+          "options": [
+            "Yes",
+            "No",
+            "Unsure"
+          ],
+          "default": "Unsure",
+          "required": true
+        }
+      },
+      "customProductId": "managed-hosting-custom"
+    },
+    {
+      "id": "email",
+      "label": "Business Email Hosting",
+      "service": "email",
+      "orderCategory": 1,
+      "source": "/services/cloud-hosting/",
+      "description": "Request domain email hosting and setup advice. Microsoft 365 licences and applications are not included unless separately confirmed.",
+      "plans": [],
+      "fields": {
+        "domain": {
+          "label": "Business domain (if known)",
+          "type": "domain",
+          "maxLength": 253,
+          "default": "",
+          "required": false
+        },
+        "mailboxes": {
+          "label": "Mailboxes",
+          "type": "integer",
+          "min": 1,
+          "max": 10000,
+          "default": 1,
+          "required": true
+        },
+        "provider": {
+          "label": "Existing email provider",
+          "type": "text",
+          "maxLength": 80,
+          "default": "",
+          "required": false
+        },
+        "setup": {
+          "label": "New setup or migration?",
+          "type": "enum",
+          "options": [
+            "New setup",
+            "Migration",
+            "Advice required"
+          ],
+          "default": "Advice required",
+          "required": true
+        },
+        "storage": {
+          "label": "Estimated storage requirements",
+          "type": "text",
+          "maxLength": 200,
+          "default": "",
+          "required": false
+        }
+      },
+      "customProductId": "managed-email-custom"
+    },
+    {
+      "id": "voip",
+      "label": "VoIP & Business Communications",
+      "service": "voip",
+      "orderCategory": 4,
+      "source": "/services/voip/",
+      "description": "Configure the published hosted switchboard or request an ongoing communications support scope. Calling services and equipment remain separate where stated.",
+      "plans": [
+        "voip-packages-7"
+      ],
+      "fields": {
+        "extensions": {
+          "label": "Extensions",
+          "type": "integer",
+          "min": 1,
+          "max": 1000,
+          "default": 1,
+          "required": true
+        },
+        "handsets": {
+          "label": "Handsets",
+          "type": "integer",
+          "min": 0,
+          "max": 1000,
+          "default": 0,
+          "required": true
+        },
+        "provider": {
+          "label": "Existing telephone provider",
+          "type": "text",
+          "maxLength": 80,
+          "default": "",
+          "required": false
+        },
+        "number": {
+          "label": "Number requirement",
+          "type": "enum",
+          "options": [
+            "New number",
+            "Existing number",
+            "Porting review",
+            "Unsure"
+          ],
+          "default": "Unsure",
+          "required": true
+        },
+        "locations": {
+          "label": "Office locations",
+          "type": "integer",
+          "min": 1,
+          "max": 500,
+          "default": 1,
+          "required": true
+        },
+        "functions": {
+          "label": "Required calling functions",
+          "type": "text",
+          "maxLength": 250,
+          "default": "",
+          "required": false
+        }
+      },
+      "customProductId": "managed-voip-custom"
+    }
+  ],
+  "disclaimer": "Submission of this request does not activate a maintenance contract. An official service agreement and applicable terms must be reviewed and accepted before service commencement.",
+  "estimateNotice": "This is an indicative estimate. The final service scope, pricing and contract terms must be confirmed by Future Creative Group.",
+  "termsNotice": "Contract duration, cancellation, renewal, support hours, covered equipment, site visits, labour, travel and third-party fees require confirmation in the official quotation or agreement unless explicitly stated in the selected published package."
+}

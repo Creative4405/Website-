@@ -1,0 +1,24 @@
+{
+  "approvedOn":"2026-10-17",
+  "verifiedOn":"2026-10-17",
+  "tools":[
+    {
+      "id":"ultraviewer","name":"UltraViewer","approved":true,"licenceConfirmed":true,
+      "url":"https://www.ultraviewer.net/en/download.html",
+      "platforms":"Windows only",
+      "description":"Customer-authorised assistance on a Windows computer. UltraViewer does not currently support macOS, Android or iPhone.",
+      "instructions":"When your technician asks, open the official download page, select the Windows installer and follow the vendor setup instructions. Keep the app closed until your agreed session. Close UltraViewer to end access.",
+      "licence":"The vendor permits free commercial use of its basic version. Optional paid features are not required by this website.",
+      "sources":["https://www.ultraviewer.net/en/faq.html","https://www.ultraviewer.net/en/200000177-use-the-free-version-of-ultraviewer-for-commercial-purposes-the-differences-between-free-and-paid-versions.html"]
+    },
+    {
+      "id":"anydesk","name":"AnyDesk","approved":true,"licenceConfirmed":false,
+      "url":"https://anydesk.com/en/downloads",
+      "platforms":"Windows, macOS and supported mobile platforms; capabilities vary",
+      "description":"Attended support using a compatible device. Mobile screen sharing and remote-control capabilities depend on the platform; a desktop-like session is not promised.",
+      "instructions":"Choose the correct platform on the official vendor website. Use an attended session only when instructed by your verified technician. Do not enable permanent unattended access. Disconnect and close the application when finished.",
+      "licence":"Commercial sessions require a licensed technician initiating the connection. Customer devices that only receive sessions do not require their own licence. FCG technician licence confirmation is pending.",
+      "sources":["https://support.anydesk.com/docs/how-does-the-anydesk-licensing-model-work","https://support.anydesk.com/docs/install-anydesk"]
+    }
+  ]
+}

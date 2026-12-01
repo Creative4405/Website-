@@ -1,0 +1,91 @@
+<form class="cf" id="cf"
+          action="https://formsubmit.co/info@futurecreativegroup.co.za"
+          method="POST">
+        <!-- FormSubmit config -->
+        <input type="hidden" name="_subject" value="General Department - Future Creative Group Website Enquiry">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_next" value="https://www.futurecreativegroup.co.za/thankyou.html">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_autoresponse" value="Thank you for contacting Future Creative Group. Your enquiry has been received by the relevant department, and our team will respond as soon as possible.">
+        <input type="hidden" name="department_name" id="departmentName" value="General Department">
+        <input type="hidden" name="department_email" id="departmentEmail" value="info@futurecreativegroup.co.za">
+        <div class="cf-row">
+          <div class="cf-g"><label for="quote-from_firstname">First Name</label><input id="quote-from_firstname" type="text" name="from_firstname" placeholder="John" required></div>
+          <div class="cf-g"><label for="quote-from_lastname">Last Name</label><input id="quote-from_lastname" type="text" name="from_lastname" placeholder="Dlamini" required></div>
+        </div>
+        <div class="cf-g"><label for="quote-company">Company / Site Name</label><input id="quote-company" type="text" name="company" placeholder="Your company or site name"></div>
+        <div class="cf-row">
+          <div class="cf-g"><label for="quote-from_email">Email Address</label><input id="quote-from_email" type="email" name="from_email" placeholder="john@yourcompany.co.za" required></div>
+          <div class="cf-g"><label for="quote-from_phone">Phone Number</label><input id="quote-from_phone" type="tel" name="from_phone" placeholder="+27 xx xxx xxxx"></div>
+        </div>
+        <div class="cf-g"><label for="quote-project_location">Project Location</label><input id="quote-project_location" type="text" name="project_location" placeholder="City, province or site location in South Africa..."></div>
+        <div class="cf-g">
+          <label for="requestType">How Can We Help?</label><select name="request_type" id="requestType">
+            <option>General Enquiry</option>
+            <option disabled>Quotation / New Service</option>
+            <option disabled>Technical Support</option>
+            <option disabled>Accounts / Payments</option>
+            <option disabled>Administration</option>
+          </select>
+          <span class="department-route-note" id="departmentRouteNote">This enquiry will be routed to General Enquiries.</span>
+          <noscript><p>JavaScript is required for department routing and reviewed quotations. This form sends general enquiries to info@futurecreativegroup.co.za. For a quotation, email <a href="mailto:sales@futurecreativegroup.co.za">sales@futurecreativegroup.co.za</a> or use our <a href="/contact/">department contact details</a>.</p></noscript>
+        </div>
+        <div class="cf-g">
+          <label for="serviceSelect">Service of Interest</label><select name="service" id="serviceSelect">
+            <option value="">Select a service...</option>
+            <option>CCTV Installation / Security Systems</option>
+            <option>Networking Services / WiFi Installation</option>
+            <option>VoIP Solutions / Hosted Switchboard</option>
+            <option>Telecommunication Services</option>
+            <option>Security Solutions (CCTV / Alarms / Access Control)</option>
+            <option>Information Technology Services</option>
+            <option>Graphic Design</option>
+            <option>Web Development</option>
+            <option>E-Commerce Website Development</option>
+            <option>Website Design &amp; Development</option>
+            <option>Digital Marketing</option>
+            <option>Computer Repair</option>
+            <option>Network Maintenance</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="cf-grid-3">
+          <div class="cf-g">
+            <label for="quote-budget_range">Budget Range</label><select id="quote-budget_range" name="budget_range">
+              <option value="">Select budget...</option>
+              <option>Below R5,000</option>
+              <option>R5,000 - R15,000</option>
+              <option>R15,000 - R50,000</option>
+              <option>R50,000+</option>
+              <option>Not sure yet</option>
+            </select>
+          </div>
+          <div class="cf-g">
+            <label for="quote-timeline">Timeline</label><select id="quote-timeline" name="timeline">
+              <option value="">Select timeline...</option>
+              <option>Urgent / ASAP</option>
+              <option>This week</option>
+              <option>This month</option>
+              <option>Planning ahead</option>
+            </select>
+          </div>
+          <div class="cf-g">
+            <label for="quote-preferred_contact">Preferred Contact</label><select id="quote-preferred_contact" name="preferred_contact">
+              <option value="">Select method...</option>
+              <option>Phone call</option>
+              <option>WhatsApp</option>
+              <option>Email</option>
+              <option>Site visit</option>
+            </select>
+          </div>
+        </div>
+        <div class="cf-g"><label for="messageField">Message</label><textarea name="message" id="messageField" placeholder="Tell us about your project, site location, number of cameras, network points, WiFi coverage needs, VoIP users or support issue..."></textarea></div>
+        <div class="cf-note">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+          <span>No obligation. We use your details only to respond to your enquiry.</span>
+        </div>
+        <button type="submit" class="cf-btn" id="cfbtn">
+          Send Request
+          <svg class="button-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 2L11 13M22 2L15 22l-4-9-9-4 20-7z"/></svg>
+        </button>
+      </form>

@@ -1,0 +1,55 @@
+{
+  "method": "Lighthouse 13.5.0; headless Edge; local PHP; serial cold runs; three samples per mode; simulated network/CPU. Not production or field INP.",
+  "before": {
+    "mobile": {
+      "score": 87,
+      "lcpMs": 3160.1568,
+      "fcpMs": 2260.1567999999997,
+      "tbtMs": 214.99999999999955,
+      "cls": 6.090098017359363e-06,
+      "transferBytes": 316170,
+      "requests": 21
+    },
+    "desktop": {
+      "score": 100,
+      "lcpMs": 753.8411487455106,
+      "fcpMs": 513.8411487455105,
+      "tbtMs": 23.49999999999997,
+      "cls": 1.428417457499188e-06,
+      "transferBytes": 440324,
+      "requests": 25
+    }
+  },
+  "candidate": {
+    "mobile": {
+      "score": 89,
+      "lcpMs": 2962.4111499999995,
+      "fcpMs": 2188.25895,
+      "tbtMs": 203.1370499999996,
+      "cls": 6.090098017359363e-06,
+      "transferBytes": 316010,
+      "requests": 20
+    },
+    "desktop": {
+      "score": 100,
+      "lcpMs": 646.498,
+      "fcpMs": 539.8338,
+      "tbtMs": 16,
+      "cls": 1.428417457499188e-06,
+      "transferBytes": 440168,
+      "requests": 24
+    }
+  },
+  "homepageSha256": "e9e249655db75ba356ac4ae4904e368ad40fecb39f11b4b96b2fbf4fef489c06",
+  "renderBlockingCssRequests": {
+    "before": 1,
+    "candidate": 0
+  },
+  "trialsRetainedOutsidePublicRoot": [
+    "perf-trial",
+    "perf-captured",
+    "perf-inline-all",
+    "perf-release"
+  ],
+  "limitations": "Partial critical-CSS trials and earlier-font-preload trial were not selected. Final design keeps one complete inline CSS copy. Larger HTML reduces separate warm CSS cache reuse; real host compression/cold/warm performance remains unverified."
+}

@@ -1,0 +1,93 @@
+[
+  {
+    "url": "https://fcgcloud.co.za/",
+    "status": 200,
+    "finalUrl": "https://fcgcloud.co.za/"
+  },
+  {
+    "url": "https://cmalarmsecurity.co.za/",
+    "status": 200,
+    "finalUrl": "https://cmalarmsecurity.co.za/"
+  },
+  {
+    "url": "https://muhluribeeholdings.co.za/",
+    "status": 200,
+    "finalUrl": "https://muhluribeeholdings.co.za/"
+  },
+  {
+    "url": "https://sk-viewsupplier.co.za/",
+    "status": 200,
+    "finalUrl": "https://sk-viewsupplier.co.za/"
+  },
+  {
+    "url": "https://www.xikalichanibrands.co.za/",
+    "status": 200,
+    "finalUrl": "https://www.xikalichanibrands.co.za/"
+  },
+  {
+    "url": "https://fcgcloud.co.za/email-hosting",
+    "status": 404
+  },
+  {
+    "url": "https://fcgcloud.co.za/domains",
+    "status": 404
+  },
+  {
+    "url": "https://fcgcloud.co.za/client-login",
+    "status": 404
+  },
+  {
+    "url": "https://fcgcloud.co.za/hosting",
+    "status": 404
+  },
+  {
+    "url": "https://inforegulator.org.za/paia-forms/",
+    "status": 200,
+    "finalUrl": "https://inforegulator.org.za/paia-forms/"
+  },
+  {
+    "url": "https://inforegulator.org.za/wp-content/uploads/2020/07/InfoRegSA-PAIA-Form02-Reg7.pdf",
+    "status": 200,
+    "finalUrl": "https://inforegulator.org.za/wp-content/uploads/2020/07/InfoRegSA-PAIA-Form02-Reg7.pdf"
+  },
+  {
+    "url": "https://www.justice.gov.za/paia/paia.htm",
+    "status": 200,
+    "finalUrl": "https://www.justice.gov.za/paia/paia.htm"
+  },
+  {
+    "url": "https://inforegulator.org.za/",
+    "status": 200,
+    "finalUrl": "https://inforegulator.org.za/"
+  },
+  {
+    "url": "https://eservices.inforegulator.org.za/",
+    "status": 200,
+    "finalUrl": "https://eservices.inforegulator.org.za/"
+  },
+  {
+    "url": "https://ntsakoinnovative.co.za/",
+    "status": 200,
+    "finalUrl": "https://ntsakoinnovative.co.za/"
+  },
+  {
+    "url": "https://www.ultraviewer.net/en/download.html",
+    "status": 200,
+    "finalUrl": "https://www.ultraviewer.net/en/download.html"
+  },
+  {
+    "url": "https://www.ultraviewer.net/en/faq.html",
+    "status": 200,
+    "finalUrl": "https://www.ultraviewer.net/en/faq.html"
+  },
+  {
+    "url": "https://support.anydesk.com/docs/how-does-the-anydesk-licensing-model-work",
+    "status": 200,
+    "finalUrl": "https://support.anydesk.com/docs/how-does-the-anydesk-licensing-model-work"
+  },
+  {
+    "url": "https://portal.fcgcloud.co.za/",
+    "status": 200,
+    "finalUrl": "https://portal.fcgcloud.co.za/"
+  }
+]

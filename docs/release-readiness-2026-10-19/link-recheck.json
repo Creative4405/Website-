@@ -1,0 +1,467 @@
+{
+  "checkedAt": "2026-10-18T22:49:42.089179+00:00",
+  "results": [
+    {
+      "url": "https://cmalarmsecurity.co.za/",
+      "status": 200,
+      "finalUrl": "https://cmalarmsecurity.co.za/",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://eservices.inforegulator.org.za/",
+      "status": 200,
+      "finalUrl": "https://eservices.inforegulator.org.za/",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://fcgcloud.co.za/",
+      "status": 200,
+      "finalUrl": "https://fcgcloud.co.za/",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://fcgcloud.co.za/client-login",
+      "status": 404,
+      "finalUrl": "https://fcgcloud.co.za/client-login",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://fcgcloud.co.za/domains",
+      "status": 404,
+      "finalUrl": "https://fcgcloud.co.za/domains",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://fcgcloud.co.za/email-hosting",
+      "status": 404,
+      "finalUrl": "https://fcgcloud.co.za/email-hosting",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://fcgcloud.co.za/hosting",
+      "status": 404,
+      "finalUrl": "https://fcgcloud.co.za/hosting",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://inforegulator.org.za/",
+      "status": 200,
+      "finalUrl": "https://inforegulator.org.za/",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://inforegulator.org.za/paia-forms/",
+      "status": 200,
+      "finalUrl": "https://inforegulator.org.za/paia-forms/",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://inforegulator.org.za/wp-content/uploads/2020/07/InfoRegSA-PAIA-Form02-Reg7.pdf",
+      "status": 200,
+      "finalUrl": "https://inforegulator.org.za/wp-content/uploads/2020/07/InfoRegSA-PAIA-Form02-Reg7.pdf",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://muhluribeeholdings.co.za/",
+      "status": 200,
+      "finalUrl": "https://muhluribeeholdings.co.za/",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://ntsakoinnovative.co.za/",
+      "status": 200,
+      "finalUrl": "https://ntsakoinnovative.co.za/",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://portal.fcgcloud.co.za/",
+      "status": 200,
+      "finalUrl": "https://portal.fcgcloud.co.za/",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://sk-viewsupplier.co.za/",
+      "status": 200,
+      "finalUrl": "https://sk-viewsupplier.co.za/",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://support.anydesk.com/docs/how-does-the-anydesk-licensing-model-work",
+      "status": 200,
+      "finalUrl": "https://support.anydesk.com/docs/how-does-the-anydesk-licensing-model-work",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/",
+      "status": 200,
+      "finalUrl": "https://www.futurecreativegroup.co.za/",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/about/",
+      "status": 200,
+      "finalUrl": "https://www.futurecreativegroup.co.za/about/",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/about/coverage/",
+      "status": 200,
+      "finalUrl": "https://www.futurecreativegroup.co.za/about/coverage/",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/book-consultation/",
+      "status": 200,
+      "finalUrl": "https://www.futurecreativegroup.co.za/book-consultation/",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/contact/",
+      "status": 200,
+      "finalUrl": "https://www.futurecreativegroup.co.za/contact/",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/cookie-policy/",
+      "status": 200,
+      "finalUrl": "https://www.futurecreativegroup.co.za/cookie-policy/",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/faq/",
+      "status": 200,
+      "finalUrl": "https://www.futurecreativegroup.co.za/faq/",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/packages.html",
+      "status": 200,
+      "finalUrl": "https://www.futurecreativegroup.co.za/packages.html",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/packages/access-control-intercom.html",
+      "status": 200,
+      "finalUrl": "https://www.futurecreativegroup.co.za/packages/access-control-intercom.html",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/packages/cctv-packages.html",
+      "status": 200,
+      "finalUrl": "https://www.futurecreativegroup.co.za/packages/cctv-packages.html",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/packages/digital-marketing.html",
+      "status": 200,
+      "finalUrl": "https://www.futurecreativegroup.co.za/packages/digital-marketing.html",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/packages/email-hosting.html",
+      "status": 200,
+      "finalUrl": "https://www.futurecreativegroup.co.za/packages/email-hosting.html",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/packages/fanvil-voip-devices.html",
+      "status": 200,
+      "finalUrl": "https://www.futurecreativegroup.co.za/packages/fanvil-voip-devices.html",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/packages/graphic-design.html",
+      "status": 200,
+      "finalUrl": "https://www.futurecreativegroup.co.za/packages/graphic-design.html",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/packages/it-support.html",
+      "status": 200,
+      "finalUrl": "https://www.futurecreativegroup.co.za/packages/it-support.html",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/packages/networking-wifi.html",
+      "status": 200,
+      "finalUrl": "https://www.futurecreativegroup.co.za/packages/networking-wifi.html",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/packages/voip-packages.html",
+      "status": 200,
+      "finalUrl": "https://www.futurecreativegroup.co.za/packages/voip-packages.html",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/packages/website-design.html",
+      "status": 200,
+      "finalUrl": "https://www.futurecreativegroup.co.za/packages/website-design.html",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/packages/website-hosting.html",
+      "status": 200,
+      "finalUrl": "https://www.futurecreativegroup.co.za/packages/website-hosting.html",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/packages/website-redesign.html",
+      "status": 200,
+      "finalUrl": "https://www.futurecreativegroup.co.za/packages/website-redesign.html",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/paia/",
+      "status": 200,
+      "finalUrl": "https://www.futurecreativegroup.co.za/paia/",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/phone-catalogue/",
+      "status": 200,
+      "finalUrl": "https://www.futurecreativegroup.co.za/phone-catalogue/",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/portal-acceptable-use/",
+      "status": 200,
+      "finalUrl": "https://www.futurecreativegroup.co.za/portal-acceptable-use/",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/price-estimator/",
+      "status": 200,
+      "finalUrl": "https://www.futurecreativegroup.co.za/price-estimator/",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/pricing/",
+      "status": 200,
+      "finalUrl": "https://www.futurecreativegroup.co.za/pricing/",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/privacy/",
+      "status": 200,
+      "finalUrl": "https://www.futurecreativegroup.co.za/privacy/",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/projects/",
+      "status": 200,
+      "finalUrl": "https://www.futurecreativegroup.co.za/projects/",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/projects/cm-alarm-security/",
+      "status": 200,
+      "finalUrl": "https://www.futurecreativegroup.co.za/projects/cm-alarm-security/",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/projects/fcg-cloud/",
+      "status": 200,
+      "finalUrl": "https://www.futurecreativegroup.co.za/projects/fcg-cloud/",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/projects/muhluri-bee-holdings/",
+      "status": 200,
+      "finalUrl": "https://www.futurecreativegroup.co.za/projects/muhluri-bee-holdings/",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/projects/ntsako-innovative/",
+      "status": 200,
+      "finalUrl": "https://www.futurecreativegroup.co.za/projects/ntsako-innovative/",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/projects/sk-view-supplier/",
+      "status": 200,
+      "finalUrl": "https://www.futurecreativegroup.co.za/projects/sk-view-supplier/",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/projects/xikalichani-brands/",
+      "status": 200,
+      "finalUrl": "https://www.futurecreativegroup.co.za/projects/xikalichani-brands/",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/remote-support/",
+      "status": 200,
+      "finalUrl": "https://www.futurecreativegroup.co.za/remote-support/",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/service-terms/",
+      "status": 200,
+      "finalUrl": "https://www.futurecreativegroup.co.za/service-terms/",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/services/",
+      "status": 200,
+      "finalUrl": "https://www.futurecreativegroup.co.za/services/",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/services/branding-digital/",
+      "status": 200,
+      "finalUrl": "https://www.futurecreativegroup.co.za/services/branding-digital/",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/services/cloud-hosting/",
+      "status": 200,
+      "finalUrl": "https://www.futurecreativegroup.co.za/services/cloud-hosting/",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/services/it-support/",
+      "status": 200,
+      "finalUrl": "https://www.futurecreativegroup.co.za/services/it-support/",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/services/networking/",
+      "status": 200,
+      "finalUrl": "https://www.futurecreativegroup.co.za/services/networking/",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/services/security/",
+      "status": 200,
+      "finalUrl": "https://www.futurecreativegroup.co.za/services/security/",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/services/voip/",
+      "status": 200,
+      "finalUrl": "https://www.futurecreativegroup.co.za/services/voip/",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/services/website-development/",
+      "status": 200,
+      "finalUrl": "https://www.futurecreativegroup.co.za/services/website-development/",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/thankyou.html",
+      "status": 200,
+      "finalUrl": "https://www.futurecreativegroup.co.za/thankyou.html",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/voip-signup.html",
+      "status": 200,
+      "finalUrl": "https://www.futurecreativegroup.co.za/voip-signup.html",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/warranty-returns/",
+      "status": 200,
+      "finalUrl": "https://www.futurecreativegroup.co.za/warranty-returns/",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.futurecreativegroup.co.za/website-terms/",
+      "status": 200,
+      "finalUrl": "https://www.futurecreativegroup.co.za/website-terms/",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.justice.gov.za/paia/paia.htm",
+      "status": 200,
+      "finalUrl": "https://www.justice.gov.za/paia/paia.htm",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.ultraviewer.net/en/download.html",
+      "status": 200,
+      "finalUrl": "https://www.ultraviewer.net/en/download.html",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.ultraviewer.net/en/faq.html",
+      "status": 200,
+      "finalUrl": "https://www.ultraviewer.net/en/faq.html",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    },
+    {
+      "url": "https://www.xikalichanibrands.co.za/",
+      "status": 200,
+      "finalUrl": "https://www.xikalichanibrands.co.za/",
+      "method": "HEAD",
+      "httpSuccessDoesNotVerifyService": true
+    }
+  ]
+}

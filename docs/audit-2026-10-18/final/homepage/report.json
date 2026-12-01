@@ -1,0 +1,422 @@
+{
+  "layouts": [
+    {
+      "width": 320,
+      "route": "/",
+      "height": 10861,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "route": "/services/website-development/",
+      "height": 7537,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "route": "/services/it-support/",
+      "height": 4356,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "route": "/services/security/",
+      "height": 4026,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "route": "/services/networking/",
+      "height": 3817,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "route": "/services/cloud-hosting/",
+      "height": 4939,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "route": "/services/voip/",
+      "height": 14748,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "route": "/services/branding-digital/",
+      "height": 10017,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "route": "/services/",
+      "height": 4294,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "route": "/pricing/",
+      "height": 6018,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "route": "/about/",
+      "height": 21833,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "route": "/about/coverage/",
+      "height": 4725,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "route": "/faq/",
+      "height": 3540,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "/",
+      "height": 10346,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "/services/website-development/",
+      "height": 7026,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "/services/it-support/",
+      "height": 4033,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "/services/security/",
+      "height": 3717,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "/services/networking/",
+      "height": 3576,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "/services/cloud-hosting/",
+      "height": 4552,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "/services/voip/",
+      "height": 13567,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "/services/branding-digital/",
+      "height": 9248,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "/services/",
+      "height": 3772,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "/pricing/",
+      "height": 5482,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "/about/",
+      "height": 19201,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "/about/coverage/",
+      "height": 4355,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "/faq/",
+      "height": 3248,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "route": "/",
+      "height": 7203,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "route": "/services/website-development/",
+      "height": 4969,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "route": "/services/it-support/",
+      "height": 3152,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "route": "/services/security/",
+      "height": 3079,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "route": "/services/networking/",
+      "height": 2979,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "route": "/services/cloud-hosting/",
+      "height": 3378,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "route": "/services/voip/",
+      "height": 8461,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "route": "/services/branding-digital/",
+      "height": 6403,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "route": "/services/",
+      "height": 3139,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "route": "/pricing/",
+      "height": 4126,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "route": "/about/",
+      "height": 13854,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "route": "/about/coverage/",
+      "height": 3515,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "route": "/faq/",
+      "height": 2734,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "route": "/",
+      "height": 6113,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "route": "/services/website-development/",
+      "height": 3577,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "route": "/services/it-support/",
+      "height": 2191,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "route": "/services/security/",
+      "height": 2142,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "route": "/services/networking/",
+      "height": 2042,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "route": "/services/cloud-hosting/",
+      "height": 2401,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "route": "/services/voip/",
+      "height": 6313,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "route": "/services/branding-digital/",
+      "height": 4484,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "route": "/services/",
+      "height": 2098,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "route": "/pricing/",
+      "height": 2961,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "route": "/about/",
+      "height": 9964,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "route": "/about/coverage/",
+      "height": 2283,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "route": "/faq/",
+      "height": 2030,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "route": "/",
+      "height": 6171,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "route": "/services/website-development/",
+      "height": 3620,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "route": "/services/it-support/",
+      "height": 2195,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "route": "/services/security/",
+      "height": 2145,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "route": "/services/networking/",
+      "height": 2045,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "route": "/services/cloud-hosting/",
+      "height": 2405,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "route": "/services/voip/",
+      "height": 6422,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "route": "/services/branding-digital/",
+      "height": 4507,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "route": "/services/",
+      "height": 2100,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "route": "/pricing/",
+      "height": 2963,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "route": "/about/",
+      "height": 10099,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "route": "/about/coverage/",
+      "height": 2284,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "route": "/faq/",
+      "height": 2031,
+      "overflow": false
+    }
+  ],
+  "errors": [],
+  "interactions": [
+    "Mobile service navigation, Escape, quotation expansion, required fields and all five department routes (no submission)",
+    "Legacy VoIP/FAQ fragments and direct quotation link",
+    "Desktop Services keyboard dropdown and persistent theme switching"
+  ],
+  "accessibility": [
+    {
+      "width": 1440,
+      "theme": "dark",
+      "violations": []
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "violations": []
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "violations": []
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-10-19T01:02:40.456029+00:00",
+  "method": "Rechecked existing audit destinations; no replacement URLs or DNS changes",
+  "links": [
+    {
+      "url": "https://fcgcloud.co.za/hosting",
+      "finalUrl": "https://fcgcloud.co.za/hosting",
+      "http": 404,
+      "suspensionNotice": false
+    },
+    {
+      "url": "https://fcgcloud.co.za/email-hosting",
+      "finalUrl": "https://fcgcloud.co.za/email-hosting",
+      "http": 404,
+      "suspensionNotice": false
+    },
+    {
+      "url": "https://fcgcloud.co.za/domains",
+      "finalUrl": "https://fcgcloud.co.za/domains",
+      "http": 404,
+      "suspensionNotice": false
+    },
+    {
+      "url": "https://fcgcloud.co.za/client-login",
+      "finalUrl": "https://fcgcloud.co.za/client-login",
+      "http": 404,
+      "suspensionNotice": false
+    }
+  ]
+}

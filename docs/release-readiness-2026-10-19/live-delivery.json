@@ -1,0 +1,90 @@
+{
+  "testId": "FCG-LIVE-QA-20261019-MVEENLTC",
+  "startedAt": "2026-10-18T22:36:59.725947+00:00",
+  "method": "Actual production HTTPS review/confirm API requests. Synthetic data, no real appointment or remote session. Quotation uses the virtual assistant source; UI journey is a separate check.",
+  "tests": [
+    {
+      "label": "Quotation / virtual assistant source",
+      "kind": "quotation",
+      "startedAt": "2026-10-18T22:37:02.030226+00:00",
+      "reviewHttp": 200,
+      "reviewSummarySha256": "0ae6e40bb029304536cf45c25bbfb42bfa0fc5139ed8230840bcb7edc6af9ae7",
+      "submissionAttempted": true,
+      "submitHttp": 200,
+      "applicationResponse": {
+        "accepted": true,
+        "reference": "FCG-ENQ-2026-A412053640D1F9820D4F4EE7023DE709"
+      }
+    },
+    {
+      "label": "Consultation booking",
+      "kind": "booking",
+      "startedAt": "2026-10-18T22:37:03.934748+00:00",
+      "reviewHttp": 200,
+      "reviewSummarySha256": "4abfb149fc9325389985edb189768edf20caac77f3f01c5f11170329f28e0620",
+      "submissionAttempted": true,
+      "submitHttp": 200,
+      "applicationResponse": {
+        "accepted": true,
+        "reference": "FCG-BKG-2026-10B2672CD25D9786DA0FA587EA270876",
+        "status": "Request Received",
+        "acknowledgement": "accepted"
+      }
+    },
+    {
+      "label": "Website estimator",
+      "kind": "quotation",
+      "startedAt": "2026-10-18T22:37:05.259881+00:00",
+      "reviewHttp": 200,
+      "reviewSummarySha256": "20d902b9e2c982babb270709c74e945c6d75f0224ac73c48686c038fc5934615",
+      "submissionAttempted": true,
+      "submitHttp": 200,
+      "applicationResponse": {
+        "accepted": true,
+        "reference": "FCG-ENQ-2026-25D7B7D1814E5EECBEE6EEE132A728E7"
+      }
+    },
+    {
+      "label": "CCTV estimator",
+      "kind": "quotation",
+      "startedAt": "2026-10-18T22:37:06.561895+00:00",
+      "reviewHttp": 200,
+      "reviewSummarySha256": "7aa3d73c8695fb2af7a888dd372c9d832e369edc4c96a8c3d9aefecde5c81c90",
+      "submissionAttempted": true,
+      "submitHttp": 200,
+      "applicationResponse": {
+        "accepted": true,
+        "reference": "FCG-ENQ-2026-456115E3F2A4A41952E5733499CAF721"
+      }
+    },
+    {
+      "label": "Remote support",
+      "kind": "support",
+      "startedAt": "2026-10-18T22:37:07.864164+00:00",
+      "reviewHttp": 200,
+      "earlierReviewValidation": {
+        "error": "Please select a listed option for Device type."
+      },
+      "uploadHttp": 200,
+      "uploadResult": {
+        "name": "fcg-internal-release-test.png",
+        "mime": "image/png",
+        "bytes": 3113,
+        "expires": 1792364915
+      },
+      "earlierReviewValidations": [
+        {
+          "error": "Please select a listed option for Urgency."
+        }
+      ],
+      "submissionAttempted": true,
+      "submitHttp": 200,
+      "applicationResponse": {
+        "accepted": true,
+        "reference": "FCG-SUP-2026-AA5A056F9C5DEFEAEEEFA27AABB8741E",
+        "status": "Request Received",
+        "acknowledgement": "accepted"
+      }
+    }
+  ]
+}

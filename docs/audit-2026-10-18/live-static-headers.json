@@ -1,0 +1,38 @@
+[
+  {
+    "file": "assets/quotation-form.mjs",
+    "status": 200,
+    "contentType": "text/javascript",
+    "cacheControl": null
+  },
+  {
+    "file": "assets/remote-support.mjs",
+    "status": 200,
+    "contentType": "text/javascript",
+    "cacheControl": null
+  },
+  {
+    "file": "chatbot/quotation.mjs",
+    "status": 200,
+    "contentType": "text/javascript",
+    "cacheControl": null
+  },
+  {
+    "file": "chatbot/loader.js",
+    "status": 200,
+    "contentType": "text/javascript",
+    "cacheControl": "max-age=14400"
+  },
+  {
+    "file": "assets/remote-support.css",
+    "status": 200,
+    "contentType": "text/css",
+    "cacheControl": "public, max-age=604800"
+  },
+  {
+    "file": "chatbot/support.json",
+    "status": 200,
+    "contentType": "application/json",
+    "cacheControl": null
+  }
+]

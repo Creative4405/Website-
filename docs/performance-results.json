@@ -1,0 +1,3862 @@
+{
+  "date": "2026-10-17",
+  "measurementType": "Local synthetic Lighthouse; not field Core Web Vitals",
+  "aggregation": "Independent medians; three samples per homepage profile, one per other route/profile. All samples retained.",
+  "comparableSettingsVerified": true,
+  "fieldINP": null,
+  "rawArtifactsFolder": "C:\\Users\\admin\\.codex\\tmp\\fcg-performance-20261017",
+  "pages": {
+    "home-mobile": {
+      "route": "/",
+      "mode": "mobile",
+      "before": {
+        "score": 75,
+        "lcpMs": 3842.0746235023576,
+        "fcpMs": 2192.074623502358,
+        "tbtMs": 514.0000000000007,
+        "cls": 0,
+        "speedIndexMs": 4483.609625909305,
+        "ttfbMs": 456,
+        "serverResponseMs": 1,
+        "transferBytes": 397951,
+        "requests": 26,
+        "jsExecutionMs": 148.33600000000007,
+        "mainThreadMs": 2213.9680000000003,
+        "runs": 3,
+        "scoreRange": [
+          67,
+          78
+        ],
+        "tbtRangeMs": [
+          289.0000000000002,
+          623
+        ]
+      },
+      "after": {
+        "score": 89,
+        "lcpMs": 3010.49565,
+        "fcpMs": 2185.49565,
+        "tbtMs": 193,
+        "cls": 6.090098017359363e-06,
+        "speedIndexMs": 2185.49565,
+        "ttfbMs": 453,
+        "serverResponseMs": 1,
+        "transferBytes": 293819,
+        "requests": 21,
+        "jsExecutionMs": 116.29200000000003,
+        "mainThreadMs": 1126.168,
+        "runs": 3,
+        "scoreRange": [
+          73,
+          90
+        ],
+        "tbtRangeMs": [
+          192,
+          785.9573249999999
+        ]
+      }
+    },
+    "home-desktop": {
+      "route": "/",
+      "mode": "desktop",
+      "before": {
+        "score": 99,
+        "lcpMs": 1007.32475,
+        "fcpMs": 553.05865,
+        "tbtMs": 2.0097749999999905,
+        "cls": 0,
+        "speedIndexMs": 823.644060788715,
+        "ttfbMs": 126,
+        "serverResponseMs": 2,
+        "transferBytes": 489117,
+        "requests": 29,
+        "jsExecutionMs": 38.84900000000001,
+        "mainThreadMs": 589.0690000000003,
+        "runs": 3,
+        "scoreRange": [
+          98,
+          99
+        ],
+        "tbtRangeMs": [
+          0,
+          30.55667500000004
+        ]
+      },
+      "after": {
+        "score": 100,
+        "lcpMs": 731.1958499999998,
+        "fcpMs": 489.3207,
+        "tbtMs": 13.00000000000017,
+        "cls": 1.428417457499188e-06,
+        "speedIndexMs": 577.4272385489364,
+        "ttfbMs": 124,
+        "serverResponseMs": 1,
+        "transferBytes": 418067,
+        "requests": 25,
+        "jsExecutionMs": 21.793,
+        "mainThreadMs": 306.884,
+        "runs": 3,
+        "scoreRange": [
+          100,
+          100
+        ],
+        "tbtRangeMs": [
+          9,
+          24.00000000000003
+        ]
+      }
+    },
+    "service-mobile": {
+      "route": "/services/it-support/",
+      "mode": "mobile",
+      "before": {
+        "score": 87,
+        "lcpMs": 3388.3428999999996,
+        "fcpMs": 2788.3428999999996,
+        "tbtMs": 0,
+        "cls": 0,
+        "speedIndexMs": 2788.3428999999996,
+        "ttfbMs": 457,
+        "serverResponseMs": 2,
+        "transferBytes": 394978,
+        "requests": 21,
+        "jsExecutionMs": 79.28399999999998,
+        "mainThreadMs": 1110.4440000000002,
+        "runs": 1,
+        "scoreRange": [
+          87,
+          87
+        ],
+        "tbtRangeMs": [
+          0,
+          0
+        ]
+      },
+      "after": {
+        "score": 92,
+        "lcpMs": 3081.6129,
+        "fcpMs": 2256.6129,
+        "tbtMs": 0,
+        "cls": 0,
+        "speedIndexMs": 2256.6129,
+        "ttfbMs": 452,
+        "serverResponseMs": 2,
+        "transferBytes": 362552,
+        "requests": 14,
+        "jsExecutionMs": 54.28,
+        "mainThreadMs": 801.0160000000002,
+        "runs": 1,
+        "scoreRange": [
+          92,
+          92
+        ],
+        "tbtRangeMs": [
+          0,
+          0
+        ]
+      }
+    },
+    "service-desktop": {
+      "route": "/services/it-support/",
+      "mode": "desktop",
+      "before": {
+        "score": 100,
+        "lcpMs": 691.182,
+        "fcpMs": 551.182,
+        "tbtMs": 0,
+        "cls": 0,
+        "speedIndexMs": 690.4448429998547,
+        "ttfbMs": 126,
+        "serverResponseMs": 2,
+        "transferBytes": 394978,
+        "requests": 21,
+        "jsExecutionMs": 16.655,
+        "mainThreadMs": 290.599,
+        "runs": 1,
+        "scoreRange": [
+          100,
+          100
+        ],
+        "tbtRangeMs": [
+          0,
+          0
+        ]
+      },
+      "after": {
+        "score": 100,
+        "lcpMs": 687.25445,
+        "fcpMs": 507.25445,
+        "tbtMs": 0,
+        "cls": 0,
+        "speedIndexMs": 574.6250319157098,
+        "ttfbMs": 122,
+        "serverResponseMs": 2,
+        "transferBytes": 362552,
+        "requests": 14,
+        "jsExecutionMs": 15.275,
+        "mainThreadMs": 218.7720000000001,
+        "runs": 1,
+        "scoreRange": [
+          100,
+          100
+        ],
+        "tbtRangeMs": [
+          0,
+          0
+        ]
+      }
+    },
+    "packages-mobile": {
+      "route": "/packages.html",
+      "mode": "mobile",
+      "before": {
+        "score": 86,
+        "lcpMs": 2963.5517000000004,
+        "fcpMs": 2888.5517000000004,
+        "tbtMs": 0,
+        "cls": 0,
+        "speedIndexMs": 4993.8172159908345,
+        "ttfbMs": 455,
+        "serverResponseMs": 1,
+        "transferBytes": 240152,
+        "requests": 15,
+        "jsExecutionMs": 55.672000000000004,
+        "mainThreadMs": 1384.072,
+        "runs": 1,
+        "scoreRange": [
+          86,
+          86
+        ],
+        "tbtRangeMs": [
+          0,
+          0
+        ]
+      },
+      "after": {
+        "score": 97,
+        "lcpMs": 2404.5618,
+        "fcpMs": 1579.5618,
+        "tbtMs": 93.5,
+        "cls": 0,
+        "speedIndexMs": 1579.5618,
+        "ttfbMs": 452,
+        "serverResponseMs": 1,
+        "transferBytes": 229777,
+        "requests": 11,
+        "jsExecutionMs": 52.84000000000001,
+        "mainThreadMs": 800.2440000000001,
+        "runs": 1,
+        "scoreRange": [
+          97,
+          97
+        ],
+        "tbtRangeMs": [
+          93.5,
+          93.5
+        ]
+      }
+    },
+    "packages-desktop": {
+      "route": "/packages.html",
+      "mode": "desktop",
+      "before": {
+        "score": 96,
+        "lcpMs": 968.6451999999999,
+        "fcpMs": 968.6451999999999,
+        "tbtMs": 0,
+        "cls": 0.007285750643992404,
+        "speedIndexMs": 1322.3110536658112,
+        "ttfbMs": 125,
+        "serverResponseMs": 1,
+        "transferBytes": 255453,
+        "requests": 16,
+        "jsExecutionMs": 15.190999999999995,
+        "mainThreadMs": 414.1270000000001,
+        "runs": 1,
+        "scoreRange": [
+          96,
+          96
+        ],
+        "tbtRangeMs": [
+          0,
+          0
+        ]
+      },
+      "after": {
+        "score": 100,
+        "lcpMs": 524.2810999999999,
+        "fcpMs": 384.2811,
+        "tbtMs": 6.500000000000028,
+        "cls": 0,
+        "speedIndexMs": 637.9290857482467,
+        "ttfbMs": 122,
+        "serverResponseMs": 1,
+        "transferBytes": 244461,
+        "requests": 12,
+        "jsExecutionMs": 12.852999999999996,
+        "mainThreadMs": 212.79500000000002,
+        "runs": 1,
+        "scoreRange": [
+          100,
+          100
+        ],
+        "tbtRangeMs": [
+          6.500000000000028,
+          6.500000000000028
+        ]
+      }
+    },
+    "projects-mobile": {
+      "route": "/projects/",
+      "mode": "mobile",
+      "before": {
+        "score": 88,
+        "lcpMs": 3388.7916999999998,
+        "fcpMs": 2488.7916999999998,
+        "tbtMs": 0,
+        "cls": 0.003796788203785093,
+        "speedIndexMs": 2488.7916999999998,
+        "ttfbMs": 457,
+        "serverResponseMs": 2,
+        "transferBytes": 402498,
+        "requests": 24,
+        "jsExecutionMs": 74.50799999999998,
+        "mainThreadMs": 1248.5920000000006,
+        "runs": 1,
+        "scoreRange": [
+          88,
+          88
+        ],
+        "tbtRangeMs": [
+          0,
+          0
+        ]
+      },
+      "after": {
+        "score": 90,
+        "lcpMs": 3236.5419,
+        "fcpMs": 2186.5419,
+        "tbtMs": 13,
+        "cls": 0.003796788203785093,
+        "speedIndexMs": 2186.5419,
+        "ttfbMs": 454,
+        "serverResponseMs": 1,
+        "transferBytes": 385238,
+        "requests": 18,
+        "jsExecutionMs": 77.32399999999997,
+        "mainThreadMs": 1522.6080000000004,
+        "runs": 1,
+        "scoreRange": [
+          90,
+          90
+        ],
+        "tbtRangeMs": [
+          13,
+          13
+        ]
+      }
+    },
+    "projects-desktop": {
+      "route": "/projects/",
+      "mode": "desktop",
+      "before": {
+        "score": 99,
+        "lcpMs": 749.0237999999999,
+        "fcpMs": 554.5119,
+        "tbtMs": 0,
+        "cls": 0.004397619309833543,
+        "speedIndexMs": 700.2900480899691,
+        "ttfbMs": 127,
+        "serverResponseMs": 2,
+        "transferBytes": 506738,
+        "requests": 27,
+        "jsExecutionMs": 16.976999999999997,
+        "mainThreadMs": 355.60699999999997,
+        "runs": 1,
+        "scoreRange": [
+          99,
+          99
+        ],
+        "tbtRangeMs": [
+          0,
+          0
+        ]
+      },
+      "after": {
+        "score": 100,
+        "lcpMs": 770.3075499999999,
+        "fcpMs": 510.30755,
+        "tbtMs": 3.499999999999943,
+        "cls": 0.004397619309833543,
+        "speedIndexMs": 565.2515377830573,
+        "ttfbMs": 123,
+        "serverResponseMs": 1,
+        "transferBytes": 489478,
+        "requests": 21,
+        "jsExecutionMs": 14.297000000000002,
+        "mainThreadMs": 269.1380000000001,
+        "runs": 1,
+        "scoreRange": [
+          100,
+          100
+        ],
+        "tbtRangeMs": [
+          3.499999999999943,
+          3.499999999999943
+        ]
+      }
+    },
+    "project-mobile": {
+      "route": "/projects/fcg-cloud/",
+      "mode": "mobile",
+      "before": {
+        "score": 87,
+        "lcpMs": 3629.8860000000004,
+        "fcpMs": 2489.943,
+        "tbtMs": 0,
+        "cls": 0.0006420851796119156,
+        "speedIndexMs": 2489.943,
+        "ttfbMs": 457,
+        "serverResponseMs": 2,
+        "transferBytes": 442346,
+        "requests": 24,
+        "jsExecutionMs": 66.55199999999999,
+        "mainThreadMs": 1355.448000000001,
+        "runs": 1,
+        "scoreRange": [
+          87,
+          87
+        ],
+        "tbtRangeMs": [
+          0,
+          0
+        ]
+      },
+      "after": {
+        "score": 87,
+        "lcpMs": 3683.1904499999996,
+        "fcpMs": 2333.19045,
+        "tbtMs": 12.5,
+        "cls": 0.0006420851796119156,
+        "speedIndexMs": 2333.19045,
+        "ttfbMs": 453,
+        "serverResponseMs": 1,
+        "transferBytes": 425086,
+        "requests": 18,
+        "jsExecutionMs": 60.08399999999998,
+        "mainThreadMs": 1108.204,
+        "runs": 1,
+        "scoreRange": [
+          87,
+          87
+        ],
+        "tbtRangeMs": [
+          12.5,
+          12.5
+        ]
+      }
+    },
+    "project-desktop": {
+      "route": "/projects/fcg-cloud/",
+      "mode": "desktop",
+      "before": {
+        "score": 99,
+        "lcpMs": 791.8599999999999,
+        "fcpMs": 610.93,
+        "tbtMs": 30,
+        "cls": 2.28139401411635e-06,
+        "speedIndexMs": 773.5389889170477,
+        "ttfbMs": 125,
+        "serverResponseMs": 1,
+        "transferBytes": 430694,
+        "requests": 24,
+        "jsExecutionMs": 16.118,
+        "mainThreadMs": 377.1570000000001,
+        "runs": 1,
+        "scoreRange": [
+          99,
+          99
+        ],
+        "tbtRangeMs": [
+          30,
+          30
+        ]
+      },
+      "after": {
+        "score": 100,
+        "lcpMs": 730.7249999999999,
+        "fcpMs": 510.7249999999999,
+        "tbtMs": 0,
+        "cls": 2.28139401411635e-06,
+        "speedIndexMs": 569.3672214176269,
+        "ttfbMs": 124,
+        "serverResponseMs": 2,
+        "transferBytes": 413434,
+        "requests": 18,
+        "jsExecutionMs": 14.893,
+        "mainThreadMs": 280.548,
+        "runs": 1,
+        "scoreRange": [
+          100,
+          100
+        ],
+        "tbtRangeMs": [
+          0,
+          0
+        ]
+      }
+    },
+    "contact-mobile": {
+      "route": "/contact/",
+      "mode": "mobile",
+      "before": {
+        "score": 90,
+        "lcpMs": 2957.325999999999,
+        "fcpMs": 2882.0406999999996,
+        "tbtMs": 0,
+        "cls": 0.0001960871806471929,
+        "speedIndexMs": 2882.0406999999996,
+        "ttfbMs": 454,
+        "serverResponseMs": 2,
+        "transferBytes": 258040,
+        "requests": 18,
+        "jsExecutionMs": 66.29999999999997,
+        "mainThreadMs": 1135.4040000000007,
+        "runs": 1,
+        "scoreRange": [
+          90,
+          90
+        ],
+        "tbtRangeMs": [
+          0,
+          0
+        ]
+      },
+      "after": {
+        "score": 97,
+        "lcpMs": 2479.269,
+        "fcpMs": 1579.269,
+        "tbtMs": 66,
+        "cls": 0,
+        "speedIndexMs": 1579.269,
+        "ttfbMs": 452,
+        "serverResponseMs": 2,
+        "transferBytes": 241975,
+        "requests": 12,
+        "jsExecutionMs": 53.35999999999998,
+        "mainThreadMs": 571.028,
+        "runs": 1,
+        "scoreRange": [
+          97,
+          97
+        ],
+        "tbtRangeMs": [
+          66,
+          66
+        ]
+      }
+    },
+    "contact-desktop": {
+      "route": "/contact/",
+      "mode": "desktop",
+      "before": {
+        "score": 97,
+        "lcpMs": 958.01259,
+        "fcpMs": 958.01259,
+        "tbtMs": 0,
+        "cls": 0.002305488048647056,
+        "speedIndexMs": 1150.6418987492953,
+        "ttfbMs": 124,
+        "serverResponseMs": 1,
+        "transferBytes": 257940,
+        "requests": 18,
+        "jsExecutionMs": 15.117000000000003,
+        "mainThreadMs": 300.7420000000001,
+        "runs": 1,
+        "scoreRange": [
+          97,
+          97
+        ],
+        "tbtRangeMs": [
+          0,
+          0
+        ]
+      },
+      "after": {
+        "score": 100,
+        "lcpMs": 544.0704,
+        "fcpMs": 384.0704,
+        "tbtMs": 0,
+        "cls": 0,
+        "speedIndexMs": 546.5331716669066,
+        "ttfbMs": 122,
+        "serverResponseMs": 1,
+        "transferBytes": 241975,
+        "requests": 12,
+        "jsExecutionMs": 14.472999999999994,
+        "mainThreadMs": 163.10000000000005,
+        "runs": 1,
+        "scoreRange": [
+          100,
+          100
+        ],
+        "tbtRangeMs": [
+          0,
+          0
+        ]
+      }
+    },
+    "booking-mobile": {
+      "route": "/book-consultation/",
+      "mode": "mobile",
+      "before": {
+        "score": 87,
+        "lcpMs": 3165.5582,
+        "fcpMs": 2385.6164,
+        "tbtMs": 201.61044999999967,
+        "cls": 0,
+        "speedIndexMs": 2385.6164,
+        "ttfbMs": 458,
+        "serverResponseMs": 2,
+        "transferBytes": 328035,
+        "requests": 25,
+        "jsExecutionMs": 137.54000000000002,
+        "mainThreadMs": 1543.8920000000005,
+        "runs": 1,
+        "scoreRange": [
+          87,
+          87
+        ],
+        "tbtRangeMs": [
+          201.61044999999967,
+          201.61044999999967
+        ]
+      },
+      "after": {
+        "score": 93,
+        "lcpMs": 2931.55695,
+        "fcpMs": 2106.55695,
+        "tbtMs": 0,
+        "cls": 0,
+        "speedIndexMs": 2106.55695,
+        "ttfbMs": 452,
+        "serverResponseMs": 1,
+        "transferBytes": 310801,
+        "requests": 19,
+        "jsExecutionMs": 98.48399999999998,
+        "mainThreadMs": 774.2920000000001,
+        "runs": 1,
+        "scoreRange": [
+          93,
+          93
+        ],
+        "tbtRangeMs": [
+          0,
+          0
+        ]
+      }
+    },
+    "booking-desktop": {
+      "route": "/book-consultation/",
+      "mode": "desktop",
+      "before": {
+        "score": 99,
+        "lcpMs": 749.6047000000001,
+        "fcpMs": 570.1860749999998,
+        "tbtMs": 25,
+        "cls": 0,
+        "speedIndexMs": 816.3867117398704,
+        "ttfbMs": 126,
+        "serverResponseMs": 2,
+        "transferBytes": 342719,
+        "requests": 26,
+        "jsExecutionMs": 32.031,
+        "mainThreadMs": 423.84900000000016,
+        "runs": 1,
+        "scoreRange": [
+          99,
+          99
+        ],
+        "tbtRangeMs": [
+          25,
+          25
+        ]
+      },
+      "after": {
+        "score": 100,
+        "lcpMs": 687.3869,
+        "fcpMs": 507.38689999999997,
+        "tbtMs": 3.5000000000000284,
+        "cls": 0,
+        "speedIndexMs": 590.7467278088009,
+        "ttfbMs": 122,
+        "serverResponseMs": 1,
+        "transferBytes": 325485,
+        "requests": 20,
+        "jsExecutionMs": 23.737999999999992,
+        "mainThreadMs": 220.233,
+        "runs": 1,
+        "scoreRange": [
+          100,
+          100
+        ],
+        "tbtRangeMs": [
+          3.5000000000000284,
+          3.5000000000000284
+        ]
+      }
+    },
+    "catalogue-mobile": {
+      "route": "/phone-catalogue/",
+      "mode": "mobile",
+      "before": {
+        "score": 80,
+        "lcpMs": 3759.0010499999994,
+        "fcpMs": 3489.7027999999996,
+        "tbtMs": 0,
+        "cls": 0.003852690250899424,
+        "speedIndexMs": 4094.535261994953,
+        "ttfbMs": 453,
+        "serverResponseMs": 1,
+        "transferBytes": 435924,
+        "requests": 17,
+        "jsExecutionMs": 94.916,
+        "mainThreadMs": 2343.092000000001,
+        "runs": 1,
+        "scoreRange": [
+          80,
+          80
+        ],
+        "tbtRangeMs": [
+          0,
+          0
+        ]
+      },
+      "after": {
+        "score": 84,
+        "lcpMs": 3605.9519,
+        "fcpMs": 2330.9519,
+        "tbtMs": 205,
+        "cls": 0,
+        "speedIndexMs": 2628.8799779946994,
+        "ttfbMs": 453,
+        "serverResponseMs": 2,
+        "transferBytes": 426216,
+        "requests": 15,
+        "jsExecutionMs": 104.84799999999998,
+        "mainThreadMs": 1008.7680000000003,
+        "runs": 1,
+        "scoreRange": [
+          84,
+          84
+        ],
+        "tbtRangeMs": [
+          205,
+          205
+        ]
+      }
+    },
+    "catalogue-desktop": {
+      "route": "/phone-catalogue/",
+      "mode": "desktop",
+      "before": {
+        "score": 90,
+        "lcpMs": 1095.4618364796202,
+        "fcpMs": 1095.4618364796202,
+        "tbtMs": 0,
+        "cls": 0.1213968257777861,
+        "speedIndexMs": 1695.2813731027409,
+        "ttfbMs": 128,
+        "serverResponseMs": 1,
+        "transferBytes": 518459,
+        "requests": 20,
+        "jsExecutionMs": 27.940000000000005,
+        "mainThreadMs": 556.8280000000001,
+        "runs": 1,
+        "scoreRange": [
+          90,
+          90
+        ],
+        "tbtRangeMs": [
+          0,
+          0
+        ]
+      },
+      "after": {
+        "score": 99,
+        "lcpMs": 765.1861999999999,
+        "fcpMs": 507.6862,
+        "tbtMs": 21,
+        "cls": 0,
+        "speedIndexMs": 986.5528296915991,
+        "ttfbMs": 123,
+        "serverResponseMs": 1,
+        "transferBytes": 508134,
+        "requests": 18,
+        "jsExecutionMs": 23.534000000000006,
+        "mainThreadMs": 266.547,
+        "runs": 1,
+        "scoreRange": [
+          99,
+          99
+        ],
+        "tbtRangeMs": [
+          21,
+          21
+        ]
+      }
+    }
+  },
+  "samples": {
+    "before": [
+      {
+        "page": "home",
+        "route": "/",
+        "mode": "mobile",
+        "run": 1,
+        "score": 67,
+        "lcpMs": 3989.0139,
+        "fcpMs": 2189.0139,
+        "tbtMs": 623,
+        "cls": 0,
+        "speedIndexMs": 4591.162567536789,
+        "ttfbMs": 455,
+        "transferBytes": 397863,
+        "requests": 26,
+        "jsExecutionMs": 140.88400000000001,
+        "mainThreadMs": 2451.1680000000006,
+        "warnings": [
+          "The tested device appears to have a slower CPU than  Lighthouse expects. This can negatively affect your performance score. Learn more about [calibrating an appropriate CPU slowdown multiplier](https://github.com/GoogleChrome/lighthouse/blob/main/docs/throttling.md#cpu-throttling)."
+        ],
+        "fetchTime": "2026-10-16T22:14:45.588Z",
+        "version": "13.5.0",
+        "settings": {
+          "output": [
+            "json"
+          ],
+          "maxWaitForFcp": 30000,
+          "maxWaitForLoad": 45000,
+          "pauseAfterFcpMs": 1000,
+          "pauseAfterLoadMs": 1000,
+          "networkQuietThresholdMs": 1000,
+          "cpuQuietThresholdMs": 1000,
+          "formFactor": "mobile",
+          "throttling": {
+            "rttMs": 150,
+            "throughputKbps": 1638.4,
+            "requestLatencyMs": 562.5,
+            "downloadThroughputKbps": 1474.5600000000002,
+            "uploadThroughputKbps": 675,
+            "cpuSlowdownMultiplier": 4
+          },
+          "throttlingMethod": "simulate",
+          "screenEmulation": {
+            "mobile": true,
+            "width": 412,
+            "height": 823,
+            "deviceScaleFactor": 1.75,
+            "disabled": false
+          },
+          "emulatedUserAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Mobile Safari/537.36",
+          "auditMode": false,
+          "gatherMode": false,
+          "clearStorageTypes": [
+            "file_systems",
+            "shader_cache",
+            "service_workers",
+            "cache_storage"
+          ],
+          "disableStorageReset": false,
+          "debugNavigation": false,
+          "channel": "cli",
+          "usePassiveGathering": false,
+          "disableFullPageScreenshot": false,
+          "skipAboutBlank": false,
+          "blankPage": "about:blank",
+          "ignoreStatusCode": false,
+          "locale": "en-US",
+          "blockedUrlPatterns": null,
+          "additionalTraceCategories": null,
+          "extraHeaders": null,
+          "precomputedLanternData": null,
+          "onlyAudits": null,
+          "onlyCategories": [
+            "performance"
+          ],
+          "skipAudits": null
+        },
+        "serverResponseMs": 1
+      },
+      {
+        "page": "home",
+        "route": "/",
+        "mode": "mobile",
+        "run": 2,
+        "score": 75,
+        "lcpMs": 3542.1543,
+        "fcpMs": 2192.1543,
+        "tbtMs": 514.0000000000007,
+        "cls": 0,
+        "speedIndexMs": 2192.1543,
+        "ttfbMs": 456,
+        "transferBytes": 397957,
+        "requests": 26,
+        "jsExecutionMs": 148.33600000000007,
+        "mainThreadMs": 2213.9680000000003,
+        "warnings": [],
+        "fetchTime": "2026-10-16T22:15:05.590Z",
+        "version": "13.5.0",
+        "settings": {
+          "output": [
+            "json"
+          ],
+          "maxWaitForFcp": 30000,
+          "maxWaitForLoad": 45000,
+          "pauseAfterFcpMs": 1000,
+          "pauseAfterLoadMs": 1000,
+          "networkQuietThresholdMs": 1000,
+          "cpuQuietThresholdMs": 1000,
+          "formFactor": "mobile",
+          "throttling": {
+            "rttMs": 150,
+            "throughputKbps": 1638.4,
+            "requestLatencyMs": 562.5,
+            "downloadThroughputKbps": 1474.5600000000002,
+            "uploadThroughputKbps": 675,
+            "cpuSlowdownMultiplier": 4
+          },
+          "throttlingMethod": "simulate",
+          "screenEmulation": {
+            "mobile": true,
+            "width": 412,
+            "height": 823,
+            "deviceScaleFactor": 1.75,
+            "disabled": false
+          },
+          "emulatedUserAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Mobile Safari/537.36",
+          "auditMode": false,
+          "gatherMode": false,
+          "clearStorageTypes": [
+            "file_systems",
+            "shader_cache",
+            "service_workers",
+            "cache_storage"
+          ],
+          "disableStorageReset": false,
+          "debugNavigation": false,
+          "channel": "cli",
+          "usePassiveGathering": false,
+          "disableFullPageScreenshot": false,
+          "skipAboutBlank": false,
+          "blankPage": "about:blank",
+          "ignoreStatusCode": false,
+          "locale": "en-US",
+          "blockedUrlPatterns": null,
+          "additionalTraceCategories": null,
+          "extraHeaders": null,
+          "precomputedLanternData": null,
+          "onlyAudits": null,
+          "onlyCategories": [
+            "performance"
+          ],
+          "skipAudits": null
+        },
+        "serverResponseMs": 1
+      },
+      {
+        "page": "home",
+        "route": "/",
+        "mode": "mobile",
+        "run": 3,
+        "score": 78,
+        "lcpMs": 3842.0746235023576,
+        "fcpMs": 2192.074623502358,
+        "tbtMs": 289.0000000000002,
+        "cls": 0,
+        "speedIndexMs": 4483.609625909305,
+        "ttfbMs": 456,
+        "transferBytes": 397951,
+        "requests": 26,
+        "jsExecutionMs": 165.204,
+        "mainThreadMs": 1766.1320000000007,
+        "warnings": [
+          "The tested device appears to have a slower CPU than  Lighthouse expects. This can negatively affect your performance score. Learn more about [calibrating an appropriate CPU slowdown multiplier](https://github.com/GoogleChrome/lighthouse/blob/main/docs/throttling.md#cpu-throttling)."
+        ],
+        "fetchTime": "2026-10-16T22:15:26.917Z",
+        "version": "13.5.0",
+        "settings": {
+          "output": [
+            "json"
+          ],
+          "maxWaitForFcp": 30000,
+          "maxWaitForLoad": 45000,
+          "pauseAfterFcpMs": 1000,
+          "pauseAfterLoadMs": 1000,
+          "networkQuietThresholdMs": 1000,
+          "cpuQuietThresholdMs": 1000,
+          "formFactor": "mobile",
+          "throttling": {
+            "rttMs": 150,
+            "throughputKbps": 1638.4,
+            "requestLatencyMs": 562.5,
+            "downloadThroughputKbps": 1474.5600000000002,
+            "uploadThroughputKbps": 675,
+            "cpuSlowdownMultiplier": 4
+          },
+          "throttlingMethod": "simulate",
+          "screenEmulation": {
+            "mobile": true,
+            "width": 412,
+            "height": 823,
+            "deviceScaleFactor": 1.75,
+            "disabled": false
+          },
+          "emulatedUserAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Mobile Safari/537.36",
+          "auditMode": false,
+          "gatherMode": false,
+          "clearStorageTypes": [
+            "file_systems",
+            "shader_cache",
+            "service_workers",
+            "cache_storage"
+          ],
+          "disableStorageReset": false,
+          "debugNavigation": false,
+          "channel": "cli",
+          "usePassiveGathering": false,
+          "disableFullPageScreenshot": false,
+          "skipAboutBlank": false,
+          "blankPage": "about:blank",
+          "ignoreStatusCode": false,
+          "locale": "en-US",
+          "blockedUrlPatterns": null,
+          "additionalTraceCategories": null,
+          "extraHeaders": null,
+          "precomputedLanternData": null,
+          "onlyAudits": null,
+          "onlyCategories": [
+            "performance"
+          ],
+          "skipAudits": null
+        },
+        "serverResponseMs": 1
+      },
+      {
+        "page": "home",
+        "route": "/",
+        "mode": "desktop",
+        "run": 1,
+        "score": 98,
+        "lcpMs": 1031.6817499999997,
+        "fcpMs": 553.05865,
+        "tbtMs": 2.0097749999999905,
+        "cls": 0,
+        "speedIndexMs": 823.644060788715,
+        "ttfbMs": 126,
+        "transferBytes": 489209,
+        "requests": 29,
+        "jsExecutionMs": 39.376,
+        "mainThreadMs": 589.0690000000003,
+        "warnings": [],
+        "fetchTime": "2026-10-16T22:15:46.795Z",
+        "version": "13.5.0",
+        "settings": {
+          "output": [
+            "json"
+          ],
+          "maxWaitForFcp": 30000,
+          "maxWaitForLoad": 45000,
+          "pauseAfterFcpMs": 1000,
+          "pauseAfterLoadMs": 1000,
+          "networkQuietThresholdMs": 1000,
+          "cpuQuietThresholdMs": 1000,
+          "formFactor": "desktop",
+          "throttling": {
+            "rttMs": 40,
+            "throughputKbps": 10240,
+            "requestLatencyMs": 0,
+            "downloadThroughputKbps": 0,
+            "uploadThroughputKbps": 0,
+            "cpuSlowdownMultiplier": 1
+          },
+          "throttlingMethod": "simulate",
+          "screenEmulation": {
+            "mobile": false,
+            "width": 1350,
+            "height": 940,
+            "deviceScaleFactor": 1,
+            "disabled": false
+          },
+          "emulatedUserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36",
+          "auditMode": false,
+          "gatherMode": false,
+          "clearStorageTypes": [
+            "file_systems",
+            "shader_cache",
+            "service_workers",
+            "cache_storage"
+          ],
+          "disableStorageReset": false,
+          "debugNavigation": false,
+          "channel": "cli",
+          "usePassiveGathering": false,
+          "disableFullPageScreenshot": false,
+          "skipAboutBlank": false,
+          "blankPage": "about:blank",
+          "ignoreStatusCode": false,
+          "locale": "en-US",
+          "blockedUrlPatterns": null,
+          "additionalTraceCategories": null,
+          "extraHeaders": null,
+          "precomputedLanternData": null,
+          "onlyAudits": null,
+          "onlyCategories": [
+            "performance"
+          ],
+          "skipAudits": null
+        },
+        "serverResponseMs": 2
+      },
+      {
+        "page": "home",
+        "route": "/",
+        "mode": "desktop",
+        "run": 2,
+        "score": 99,
+        "lcpMs": 778.3400499999996,
+        "fcpMs": 554.3400499999999,
+        "tbtMs": 30.55667500000004,
+        "cls": 0,
+        "speedIndexMs": 838.2865186316199,
+        "ttfbMs": 126,
+        "transferBytes": 489117,
+        "requests": 29,
+        "jsExecutionMs": 38.84900000000001,
+        "mainThreadMs": 607.5640000000001,
+        "warnings": [],
+        "fetchTime": "2026-10-16T22:16:08.104Z",
+        "version": "13.5.0",
+        "settings": {
+          "output": [
+            "json"
+          ],
+          "maxWaitForFcp": 30000,
+          "maxWaitForLoad": 45000,
+          "pauseAfterFcpMs": 1000,
+          "pauseAfterLoadMs": 1000,
+          "networkQuietThresholdMs": 1000,
+          "cpuQuietThresholdMs": 1000,
+          "formFactor": "desktop",
+          "throttling": {
+            "rttMs": 40,
+            "throughputKbps": 10240,
+            "requestLatencyMs": 0,
+            "downloadThroughputKbps": 0,
+            "uploadThroughputKbps": 0,
+            "cpuSlowdownMultiplier": 1
+          },
+          "throttlingMethod": "simulate",
+          "screenEmulation": {
+            "mobile": false,
+            "width": 1350,
+            "height": 940,
+            "deviceScaleFactor": 1,
+            "disabled": false
+          },
+          "emulatedUserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36",
+          "auditMode": false,
+          "gatherMode": false,
+          "clearStorageTypes": [
+            "file_systems",
+            "shader_cache",
+            "service_workers",
+            "cache_storage"
+          ],
+          "disableStorageReset": false,
+          "debugNavigation": false,
+          "channel": "cli",
+          "usePassiveGathering": false,
+          "disableFullPageScreenshot": false,
+          "skipAboutBlank": false,
+          "blankPage": "about:blank",
+          "ignoreStatusCode": false,
+          "locale": "en-US",
+          "blockedUrlPatterns": null,
+          "additionalTraceCategories": null,
+          "extraHeaders": null,
+          "precomputedLanternData": null,
+          "onlyAudits": null,
+          "onlyCategories": [
+            "performance"
+          ],
+          "skipAudits": null
+        },
+        "serverResponseMs": 1
+      },
+      {
+        "page": "home",
+        "route": "/",
+        "mode": "desktop",
+        "run": 3,
+        "score": 99,
+        "lcpMs": 1007.32475,
+        "fcpMs": 520.75325,
+        "tbtMs": 0,
+        "cls": 1.428417457499188e-06,
+        "speedIndexMs": 697.159660669394,
+        "ttfbMs": 127,
+        "transferBytes": 489103,
+        "requests": 29,
+        "jsExecutionMs": 37.709,
+        "mainThreadMs": 487.14700000000016,
+        "warnings": [],
+        "fetchTime": "2026-10-16T22:16:27.119Z",
+        "version": "13.5.0",
+        "settings": {
+          "output": [
+            "json"
+          ],
+          "maxWaitForFcp": 30000,
+          "maxWaitForLoad": 45000,
+          "pauseAfterFcpMs": 1000,
+          "pauseAfterLoadMs": 1000,
+          "networkQuietThresholdMs": 1000,
+          "cpuQuietThresholdMs": 1000,
+          "formFactor": "desktop",
+          "throttling": {
+            "rttMs": 40,
+            "throughputKbps": 10240,
+            "requestLatencyMs": 0,
+            "downloadThroughputKbps": 0,
+            "uploadThroughputKbps": 0,
+            "cpuSlowdownMultiplier": 1
+          },
+          "throttlingMethod": "simulate",
+          "screenEmulation": {
+            "mobile": false,
+            "width": 1350,
+            "height": 940,
+            "deviceScaleFactor": 1,
+            "disabled": false
+          },
+          "emulatedUserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36",
+          "auditMode": false,
+          "gatherMode": false,
+          "clearStorageTypes": [
+            "file_systems",
+            "shader_cache",
+            "service_workers",
+            "cache_storage"
+          ],
+          "disableStorageReset": false,
+          "debugNavigation": false,
+          "channel": "cli",
+          "usePassiveGathering": false,
+          "disableFullPageScreenshot": false,
+          "skipAboutBlank": false,
+          "blankPage": "about:blank",
+          "ignoreStatusCode": false,
+          "locale": "en-US",
+          "blockedUrlPatterns": null,
+          "additionalTraceCategories": null,
+          "extraHeaders": null,
+          "precomputedLanternData": null,
+          "onlyAudits": null,
+          "onlyCategories": [
+            "performance"
+          ],
+          "skipAudits": null
+        },
+        "serverResponseMs": 2
+      },
+      {
+        "page": "service",
+        "route": "/services/it-support/",
+        "mode": "mobile",
+        "run": 1,
+        "score": 87,
+        "lcpMs": 3388.3428999999996,
+        "fcpMs": 2788.3428999999996,
+        "tbtMs": 0,
+        "cls": 0,
+        "speedIndexMs": 2788.3428999999996,
+        "ttfbMs": 457,
+        "transferBytes": 394978,
+        "requests": 21,
+        "jsExecutionMs": 79.28399999999998,
+        "mainThreadMs": 1110.4440000000002,
+        "warnings": [],
+        "fetchTime": "2026-10-16T22:16:48.886Z",
+        "version": "13.5.0",
+        "settings": {
+          "output": [
+            "json"
+          ],
+          "maxWaitForFcp": 30000,
+          "maxWaitForLoad": 45000,
+          "pauseAfterFcpMs": 1000,
+          "pauseAfterLoadMs": 1000,
+          "networkQuietThresholdMs": 1000,
+          "cpuQuietThresholdMs": 1000,
+          "formFactor": "mobile",
+          "throttling": {
+            "rttMs": 150,
+            "throughputKbps": 1638.4,
+            "requestLatencyMs": 562.5,
+            "downloadThroughputKbps": 1474.5600000000002,
+            "uploadThroughputKbps": 675,
+            "cpuSlowdownMultiplier": 4
+          },
+          "throttlingMethod": "simulate",
+          "screenEmulation": {
+            "mobile": true,
+            "width": 412,
+            "height": 823,
+            "deviceScaleFactor": 1.75,
+            "disabled": false
+          },
+          "emulatedUserAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Mobile Safari/537.36",
+          "auditMode": false,
+          "gatherMode": false,
+          "clearStorageTypes": [
+            "file_systems",
+            "shader_cache",
+            "service_workers",
+            "cache_storage"
+          ],
+          "disableStorageReset": false,
+          "debugNavigation": false,
+          "channel": "cli",
+          "usePassiveGathering": false,
+          "disableFullPageScreenshot": false,
+          "skipAboutBlank": false,
+          "blankPage": "about:blank",
+          "ignoreStatusCode": false,
+          "locale": "en-US",
+          "blockedUrlPatterns": null,
+          "additionalTraceCategories": null,
+          "extraHeaders": null,
+          "precomputedLanternData": null,
+          "onlyAudits": null,
+          "onlyCategories": [
+            "performance"
+          ],
+          "skipAudits": null
+        },
+        "serverResponseMs": 2
+      },
+      {
+        "page": "service",
+        "route": "/services/it-support/",
+        "mode": "desktop",
+        "run": 1,
+        "score": 100,
+        "lcpMs": 691.182,
+        "fcpMs": 551.182,
+        "tbtMs": 0,
+        "cls": 0,
+        "speedIndexMs": 690.4448429998547,
+        "ttfbMs": 126,
+        "transferBytes": 394978,
+        "requests": 21,
+        "jsExecutionMs": 16.655,
+        "mainThreadMs": 290.599,
+        "warnings": [],
+        "fetchTime": "2026-10-16T22:17:09.835Z",
+        "version": "13.5.0",
+        "settings": {
+          "output": [
+            "json"
+          ],
+          "maxWaitForFcp": 30000,
+          "maxWaitForLoad": 45000,
+          "pauseAfterFcpMs": 1000,
+          "pauseAfterLoadMs": 1000,
+          "networkQuietThresholdMs": 1000,
+          "cpuQuietThresholdMs": 1000,
+          "formFactor": "desktop",
+          "throttling": {
+            "rttMs": 40,
+            "throughputKbps": 10240,
+            "requestLatencyMs": 0,
+            "downloadThroughputKbps": 0,
+            "uploadThroughputKbps": 0,
+            "cpuSlowdownMultiplier": 1
+          },
+          "throttlingMethod": "simulate",
+          "screenEmulation": {
+            "mobile": false,
+            "width": 1350,
+            "height": 940,
+            "deviceScaleFactor": 1,
+            "disabled": false
+          },
+          "emulatedUserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36",
+          "auditMode": false,
+          "gatherMode": false,
+          "clearStorageTypes": [
+            "file_systems",
+            "shader_cache",
+            "service_workers",
+            "cache_storage"
+          ],
+          "disableStorageReset": false,
+          "debugNavigation": false,
+          "channel": "cli",
+          "usePassiveGathering": false,
+          "disableFullPageScreenshot": false,
+          "skipAboutBlank": false,
+          "blankPage": "about:blank",
+          "ignoreStatusCode": false,
+          "locale": "en-US",
+          "blockedUrlPatterns": null,
+          "additionalTraceCategories": null,
+          "extraHeaders": null,
+          "precomputedLanternData": null,
+          "onlyAudits": null,
+          "onlyCategories": [
+            "performance"
+          ],
+          "skipAudits": null
+        },
+        "serverResponseMs": 2
+      },
+      {
+        "page": "packages",
+        "route": "/packages.html",
+        "mode": "mobile",
+        "run": 1,
+        "score": 86,
+        "lcpMs": 2963.5517000000004,
+        "fcpMs": 2888.5517000000004,
+        "tbtMs": 0,
+        "cls": 0,
+        "speedIndexMs": 4993.8172159908345,
+        "ttfbMs": 455,
+        "transferBytes": 240152,
+        "requests": 15,
+        "jsExecutionMs": 55.672000000000004,
+        "mainThreadMs": 1384.072,
+        "warnings": [
+          "The tested device appears to have a slower CPU than  Lighthouse expects. This can negatively affect your performance score. Learn more about [calibrating an appropriate CPU slowdown multiplier](https://github.com/GoogleChrome/lighthouse/blob/main/docs/throttling.md#cpu-throttling)."
+        ],
+        "fetchTime": "2026-10-16T22:17:31.065Z",
+        "version": "13.5.0",
+        "settings": {
+          "output": [
+            "json"
+          ],
+          "maxWaitForFcp": 30000,
+          "maxWaitForLoad": 45000,
+          "pauseAfterFcpMs": 1000,
+          "pauseAfterLoadMs": 1000,
+          "networkQuietThresholdMs": 1000,
+          "cpuQuietThresholdMs": 1000,
+          "formFactor": "mobile",
+          "throttling": {
+            "rttMs": 150,
+            "throughputKbps": 1638.4,
+            "requestLatencyMs": 562.5,
+            "downloadThroughputKbps": 1474.5600000000002,
+            "uploadThroughputKbps": 675,
+            "cpuSlowdownMultiplier": 4
+          },
+          "throttlingMethod": "simulate",
+          "screenEmulation": {
+            "mobile": true,
+            "width": 412,
+            "height": 823,
+            "deviceScaleFactor": 1.75,
+            "disabled": false
+          },
+          "emulatedUserAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Mobile Safari/537.36",
+          "auditMode": false,
+          "gatherMode": false,
+          "clearStorageTypes": [
+            "file_systems",
+            "shader_cache",
+            "service_workers",
+            "cache_storage"
+          ],
+          "disableStorageReset": false,
+          "debugNavigation": false,
+          "channel": "cli",
+          "usePassiveGathering": false,
+          "disableFullPageScreenshot": false,
+          "skipAboutBlank": false,
+          "blankPage": "about:blank",
+          "ignoreStatusCode": false,
+          "locale": "en-US",
+          "blockedUrlPatterns": null,
+          "additionalTraceCategories": null,
+          "extraHeaders": null,
+          "precomputedLanternData": null,
+          "onlyAudits": null,
+          "onlyCategories": [
+            "performance"
+          ],
+          "skipAudits": null
+        },
+        "serverResponseMs": 1
+      },
+      {
+        "page": "packages",
+        "route": "/packages.html",
+        "mode": "desktop",
+        "run": 1,
+        "score": 96,
+        "lcpMs": 968.6451999999999,
+        "fcpMs": 968.6451999999999,
+        "tbtMs": 0,
+        "cls": 0.007285750643992404,
+        "speedIndexMs": 1322.3110536658112,
+        "ttfbMs": 125,
+        "transferBytes": 255453,
+        "requests": 16,
+        "jsExecutionMs": 15.190999999999995,
+        "mainThreadMs": 414.1270000000001,
+        "warnings": [],
+        "fetchTime": "2026-10-16T22:17:50.801Z",
+        "version": "13.5.0",
+        "settings": {
+          "output": [
+            "json"
+          ],
+          "maxWaitForFcp": 30000,
+          "maxWaitForLoad": 45000,
+          "pauseAfterFcpMs": 1000,
+          "pauseAfterLoadMs": 1000,
+          "networkQuietThresholdMs": 1000,
+          "cpuQuietThresholdMs": 1000,
+          "formFactor": "desktop",
+          "throttling": {
+            "rttMs": 40,
+            "throughputKbps": 10240,
+            "requestLatencyMs": 0,
+            "downloadThroughputKbps": 0,
+            "uploadThroughputKbps": 0,
+            "cpuSlowdownMultiplier": 1
+          },
+          "throttlingMethod": "simulate",
+          "screenEmulation": {
+            "mobile": false,
+            "width": 1350,
+            "height": 940,
+            "deviceScaleFactor": 1,
+            "disabled": false
+          },
+          "emulatedUserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36",
+          "auditMode": false,
+          "gatherMode": false,
+          "clearStorageTypes": [
+            "file_systems",
+            "shader_cache",
+            "service_workers",
+            "cache_storage"
+          ],
+          "disableStorageReset": false,
+          "debugNavigation": false,
+          "channel": "cli",
+          "usePassiveGathering": false,
+          "disableFullPageScreenshot": false,
+          "skipAboutBlank": false,
+          "blankPage": "about:blank",
+          "ignoreStatusCode": false,
+          "locale": "en-US",
+          "blockedUrlPatterns": null,
+          "additionalTraceCategories": null,
+          "extraHeaders": null,
+          "precomputedLanternData": null,
+          "onlyAudits": null,
+          "onlyCategories": [
+            "performance"
+          ],
+          "skipAudits": null
+        },
+        "serverResponseMs": 1
+      },
+      {
+        "page": "projects",
+        "route": "/projects/",
+        "mode": "mobile",
+        "run": 1,
+        "score": 88,
+        "lcpMs": 3388.7916999999998,
+        "fcpMs": 2488.7916999999998,
+        "tbtMs": 0,
+        "cls": 0.003796788203785093,
+        "speedIndexMs": 2488.7916999999998,
+        "ttfbMs": 457,
+        "transferBytes": 402498,
+        "requests": 24,
+        "jsExecutionMs": 74.50799999999998,
+        "mainThreadMs": 1248.5920000000006,
+        "warnings": [],
+        "fetchTime": "2026-10-16T22:18:10.693Z",
+        "version": "13.5.0",
+        "settings": {
+          "output": [
+            "json"
+          ],
+          "maxWaitForFcp": 30000,
+          "maxWaitForLoad": 45000,
+          "pauseAfterFcpMs": 1000,
+          "pauseAfterLoadMs": 1000,
+          "networkQuietThresholdMs": 1000,
+          "cpuQuietThresholdMs": 1000,
+          "formFactor": "mobile",
+          "throttling": {
+            "rttMs": 150,
+            "throughputKbps": 1638.4,
+            "requestLatencyMs": 562.5,
+            "downloadThroughputKbps": 1474.5600000000002,
+            "uploadThroughputKbps": 675,
+            "cpuSlowdownMultiplier": 4
+          },
+          "throttlingMethod": "simulate",
+          "screenEmulation": {
+            "mobile": true,
+            "width": 412,
+            "height": 823,
+            "deviceScaleFactor": 1.75,
+            "disabled": false
+          },
+          "emulatedUserAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Mobile Safari/537.36",
+          "auditMode": false,
+          "gatherMode": false,
+          "clearStorageTypes": [
+            "file_systems",
+            "shader_cache",
+            "service_workers",
+            "cache_storage"
+          ],
+          "disableStorageReset": false,
+          "debugNavigation": false,
+          "channel": "cli",
+          "usePassiveGathering": false,
+          "disableFullPageScreenshot": false,
+          "skipAboutBlank": false,
+          "blankPage": "about:blank",
+          "ignoreStatusCode": false,
+          "locale": "en-US",
+          "blockedUrlPatterns": null,
+          "additionalTraceCategories": null,
+          "extraHeaders": null,
+          "precomputedLanternData": null,
+          "onlyAudits": null,
+          "onlyCategories": [
+            "performance"
+          ],
+          "skipAudits": null
+        },
+        "serverResponseMs": 2
+      },
+      {
+        "page": "projects",
+        "route": "/projects/",
+        "mode": "desktop",
+        "run": 1,
+        "score": 99,
+        "lcpMs": 749.0237999999999,
+        "fcpMs": 554.5119,
+        "tbtMs": 0,
+        "cls": 0.004397619309833543,
+        "speedIndexMs": 700.2900480899691,
+        "ttfbMs": 127,
+        "transferBytes": 506738,
+        "requests": 27,
+        "jsExecutionMs": 16.976999999999997,
+        "mainThreadMs": 355.60699999999997,
+        "warnings": [],
+        "fetchTime": "2026-10-16T22:18:32.340Z",
+        "version": "13.5.0",
+        "settings": {
+          "output": [
+            "json"
+          ],
+          "maxWaitForFcp": 30000,
+          "maxWaitForLoad": 45000,
+          "pauseAfterFcpMs": 1000,
+          "pauseAfterLoadMs": 1000,
+          "networkQuietThresholdMs": 1000,
+          "cpuQuietThresholdMs": 1000,
+          "formFactor": "desktop",
+          "throttling": {
+            "rttMs": 40,
+            "throughputKbps": 10240,
+            "requestLatencyMs": 0,
+            "downloadThroughputKbps": 0,
+            "uploadThroughputKbps": 0,
+            "cpuSlowdownMultiplier": 1
+          },
+          "throttlingMethod": "simulate",
+          "screenEmulation": {
+            "mobile": false,
+            "width": 1350,
+            "height": 940,
+            "deviceScaleFactor": 1,
+            "disabled": false
+          },
+          "emulatedUserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36",
+          "auditMode": false,
+          "gatherMode": false,
+          "clearStorageTypes": [
+            "file_systems",
+            "shader_cache",
+            "service_workers",
+            "cache_storage"
+          ],
+          "disableStorageReset": false,
+          "debugNavigation": false,
+          "channel": "cli",
+          "usePassiveGathering": false,
+          "disableFullPageScreenshot": false,
+          "skipAboutBlank": false,
+          "blankPage": "about:blank",
+          "ignoreStatusCode": false,
+          "locale": "en-US",
+          "blockedUrlPatterns": null,
+          "additionalTraceCategories": null,
+          "extraHeaders": null,
+          "precomputedLanternData": null,
+          "onlyAudits": null,
+          "onlyCategories": [
+            "performance"
+          ],
+          "skipAudits": null
+        },
+        "serverResponseMs": 2
+      },
+      {
+        "page": "project",
+        "route": "/projects/fcg-cloud/",
+        "mode": "mobile",
+        "run": 1,
+        "score": 87,
+        "lcpMs": 3629.8860000000004,
+        "fcpMs": 2489.943,
+        "tbtMs": 0,
+        "cls": 0.0006420851796119156,
+        "speedIndexMs": 2489.943,
+        "ttfbMs": 457,
+        "transferBytes": 442346,
+        "requests": 24,
+        "jsExecutionMs": 66.55199999999999,
+        "mainThreadMs": 1355.448000000001,
+        "warnings": [],
+        "fetchTime": "2026-10-16T22:18:52.495Z",
+        "version": "13.5.0",
+        "settings": {
+          "output": [
+            "json"
+          ],
+          "maxWaitForFcp": 30000,
+          "maxWaitForLoad": 45000,
+          "pauseAfterFcpMs": 1000,
+          "pauseAfterLoadMs": 1000,
+          "networkQuietThresholdMs": 1000,
+          "cpuQuietThresholdMs": 1000,
+          "formFactor": "mobile",
+          "throttling": {
+            "rttMs": 150,
+            "throughputKbps": 1638.4,
+            "requestLatencyMs": 562.5,
+            "downloadThroughputKbps": 1474.5600000000002,
+            "uploadThroughputKbps": 675,
+            "cpuSlowdownMultiplier": 4
+          },
+          "throttlingMethod": "simulate",
+          "screenEmulation": {
+            "mobile": true,
+            "width": 412,
+            "height": 823,
+            "deviceScaleFactor": 1.75,
+            "disabled": false
+          },
+          "emulatedUserAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Mobile Safari/537.36",
+          "auditMode": false,
+          "gatherMode": false,
+          "clearStorageTypes": [
+            "file_systems",
+            "shader_cache",
+            "service_workers",
+            "cache_storage"
+          ],
+          "disableStorageReset": false,
+          "debugNavigation": false,
+          "channel": "cli",
+          "usePassiveGathering": false,
+          "disableFullPageScreenshot": false,
+          "skipAboutBlank": false,
+          "blankPage": "about:blank",
+          "ignoreStatusCode": false,
+          "locale": "en-US",
+          "blockedUrlPatterns": null,
+          "additionalTraceCategories": null,
+          "extraHeaders": null,
+          "precomputedLanternData": null,
+          "onlyAudits": null,
+          "onlyCategories": [
+            "performance"
+          ],
+          "skipAudits": null
+        },
+        "serverResponseMs": 2
+      },
+      {
+        "page": "project",
+        "route": "/projects/fcg-cloud/",
+        "mode": "desktop",
+        "run": 1,
+        "score": 99,
+        "lcpMs": 791.8599999999999,
+        "fcpMs": 610.93,
+        "tbtMs": 30,
+        "cls": 2.28139401411635e-06,
+        "speedIndexMs": 773.5389889170477,
+        "ttfbMs": 125,
+        "transferBytes": 430694,
+        "requests": 24,
+        "jsExecutionMs": 16.118,
+        "mainThreadMs": 377.1570000000001,
+        "warnings": [],
+        "fetchTime": "2026-10-16T22:19:12.729Z",
+        "version": "13.5.0",
+        "settings": {
+          "output": [
+            "json"
+          ],
+          "maxWaitForFcp": 30000,
+          "maxWaitForLoad": 45000,
+          "pauseAfterFcpMs": 1000,
+          "pauseAfterLoadMs": 1000,
+          "networkQuietThresholdMs": 1000,
+          "cpuQuietThresholdMs": 1000,
+          "formFactor": "desktop",
+          "throttling": {
+            "rttMs": 40,
+            "throughputKbps": 10240,
+            "requestLatencyMs": 0,
+            "downloadThroughputKbps": 0,
+            "uploadThroughputKbps": 0,
+            "cpuSlowdownMultiplier": 1
+          },
+          "throttlingMethod": "simulate",
+          "screenEmulation": {
+            "mobile": false,
+            "width": 1350,
+            "height": 940,
+            "deviceScaleFactor": 1,
+            "disabled": false
+          },
+          "emulatedUserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36",
+          "auditMode": false,
+          "gatherMode": false,
+          "clearStorageTypes": [
+            "file_systems",
+            "shader_cache",
+            "service_workers",
+            "cache_storage"
+          ],
+          "disableStorageReset": false,
+          "debugNavigation": false,
+          "channel": "cli",
+          "usePassiveGathering": false,
+          "disableFullPageScreenshot": false,
+          "skipAboutBlank": false,
+          "blankPage": "about:blank",
+          "ignoreStatusCode": false,
+          "locale": "en-US",
+          "blockedUrlPatterns": null,
+          "additionalTraceCategories": null,
+          "extraHeaders": null,
+          "precomputedLanternData": null,
+          "onlyAudits": null,
+          "onlyCategories": [
+            "performance"
+          ],
+          "skipAudits": null
+        },
+        "serverResponseMs": 1
+      },
+      {
+        "page": "contact",
+        "route": "/contact/",
+        "mode": "mobile",
+        "run": 1,
+        "score": 90,
+        "lcpMs": 2957.325999999999,
+        "fcpMs": 2882.0406999999996,
+        "tbtMs": 0,
+        "cls": 0.0001960871806471929,
+        "speedIndexMs": 2882.0406999999996,
+        "ttfbMs": 454,
+        "transferBytes": 258040,
+        "requests": 18,
+        "jsExecutionMs": 66.29999999999997,
+        "mainThreadMs": 1135.4040000000007,
+        "warnings": [],
+        "fetchTime": "2026-10-16T22:19:33.719Z",
+        "version": "13.5.0",
+        "settings": {
+          "output": [
+            "json"
+          ],
+          "maxWaitForFcp": 30000,
+          "maxWaitForLoad": 45000,
+          "pauseAfterFcpMs": 1000,
+          "pauseAfterLoadMs": 1000,
+          "networkQuietThresholdMs": 1000,
+          "cpuQuietThresholdMs": 1000,
+          "formFactor": "mobile",
+          "throttling": {
+            "rttMs": 150,
+            "throughputKbps": 1638.4,
+            "requestLatencyMs": 562.5,
+            "downloadThroughputKbps": 1474.5600000000002,
+            "uploadThroughputKbps": 675,
+            "cpuSlowdownMultiplier": 4
+          },
+          "throttlingMethod": "simulate",
+          "screenEmulation": {
+            "mobile": true,
+            "width": 412,
+            "height": 823,
+            "deviceScaleFactor": 1.75,
+            "disabled": false
+          },
+          "emulatedUserAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Mobile Safari/537.36",
+          "auditMode": false,
+          "gatherMode": false,
+          "clearStorageTypes": [
+            "file_systems",
+            "shader_cache",
+            "service_workers",
+            "cache_storage"
+          ],
+          "disableStorageReset": false,
+          "debugNavigation": false,
+          "channel": "cli",
+          "usePassiveGathering": false,
+          "disableFullPageScreenshot": false,
+          "skipAboutBlank": false,
+          "blankPage": "about:blank",
+          "ignoreStatusCode": false,
+          "locale": "en-US",
+          "blockedUrlPatterns": null,
+          "additionalTraceCategories": null,
+          "extraHeaders": null,
+          "precomputedLanternData": null,
+          "onlyAudits": null,
+          "onlyCategories": [
+            "performance"
+          ],
+          "skipAudits": null
+        },
+        "serverResponseMs": 2
+      },
+      {
+        "page": "contact",
+        "route": "/contact/",
+        "mode": "desktop",
+        "run": 1,
+        "score": 97,
+        "lcpMs": 958.01259,
+        "fcpMs": 958.01259,
+        "tbtMs": 0,
+        "cls": 0.002305488048647056,
+        "speedIndexMs": 1150.6418987492953,
+        "ttfbMs": 124,
+        "transferBytes": 257940,
+        "requests": 18,
+        "jsExecutionMs": 15.117000000000003,
+        "mainThreadMs": 300.7420000000001,
+        "warnings": [],
+        "fetchTime": "2026-10-16T22:19:53.877Z",
+        "version": "13.5.0",
+        "settings": {
+          "output": [
+            "json"
+          ],
+          "maxWaitForFcp": 30000,
+          "maxWaitForLoad": 45000,
+          "pauseAfterFcpMs": 1000,
+          "pauseAfterLoadMs": 1000,
+          "networkQuietThresholdMs": 1000,
+          "cpuQuietThresholdMs": 1000,
+          "formFactor": "desktop",
+          "throttling": {
+            "rttMs": 40,
+            "throughputKbps": 10240,
+            "requestLatencyMs": 0,
+            "downloadThroughputKbps": 0,
+            "uploadThroughputKbps": 0,
+            "cpuSlowdownMultiplier": 1
+          },
+          "throttlingMethod": "simulate",
+          "screenEmulation": {
+            "mobile": false,
+            "width": 1350,
+            "height": 940,
+            "deviceScaleFactor": 1,
+            "disabled": false
+          },
+          "emulatedUserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36",
+          "auditMode": false,
+          "gatherMode": false,
+          "clearStorageTypes": [
+            "file_systems",
+            "shader_cache",
+            "service_workers",
+            "cache_storage"
+          ],
+          "disableStorageReset": false,
+          "debugNavigation": false,
+          "channel": "cli",
+          "usePassiveGathering": false,
+          "disableFullPageScreenshot": false,
+          "skipAboutBlank": false,
+          "blankPage": "about:blank",
+          "ignoreStatusCode": false,
+          "locale": "en-US",
+          "blockedUrlPatterns": null,
+          "additionalTraceCategories": null,
+          "extraHeaders": null,
+          "precomputedLanternData": null,
+          "onlyAudits": null,
+          "onlyCategories": [
+            "performance"
+          ],
+          "skipAudits": null
+        },
+        "serverResponseMs": 1
+      },
+      {
+        "page": "booking",
+        "route": "/book-consultation/",
+        "mode": "mobile",
+        "run": 1,
+        "score": 87,
+        "lcpMs": 3165.5582,
+        "fcpMs": 2385.6164,
+        "tbtMs": 201.61044999999967,
+        "cls": 0,
+        "speedIndexMs": 2385.6164,
+        "ttfbMs": 458,
+        "transferBytes": 328035,
+        "requests": 25,
+        "jsExecutionMs": 137.54000000000002,
+        "mainThreadMs": 1543.8920000000005,
+        "warnings": [],
+        "fetchTime": "2026-10-16T22:20:15.458Z",
+        "version": "13.5.0",
+        "settings": {
+          "output": [
+            "json"
+          ],
+          "maxWaitForFcp": 30000,
+          "maxWaitForLoad": 45000,
+          "pauseAfterFcpMs": 1000,
+          "pauseAfterLoadMs": 1000,
+          "networkQuietThresholdMs": 1000,
+          "cpuQuietThresholdMs": 1000,
+          "formFactor": "mobile",
+          "throttling": {
+            "rttMs": 150,
+            "throughputKbps": 1638.4,
+            "requestLatencyMs": 562.5,
+            "downloadThroughputKbps": 1474.5600000000002,
+            "uploadThroughputKbps": 675,
+            "cpuSlowdownMultiplier": 4
+          },
+          "throttlingMethod": "simulate",
+          "screenEmulation": {
+            "mobile": true,
+            "width": 412,
+            "height": 823,
+            "deviceScaleFactor": 1.75,
+            "disabled": false
+          },
+          "emulatedUserAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Mobile Safari/537.36",
+          "auditMode": false,
+          "gatherMode": false,
+          "clearStorageTypes": [
+            "file_systems",
+            "shader_cache",
+            "service_workers",
+            "cache_storage"
+          ],
+          "disableStorageReset": false,
+          "debugNavigation": false,
+          "channel": "cli",
+          "usePassiveGathering": false,
+          "disableFullPageScreenshot": false,
+          "skipAboutBlank": false,
+          "blankPage": "about:blank",
+          "ignoreStatusCode": false,
+          "locale": "en-US",
+          "blockedUrlPatterns": null,
+          "additionalTraceCategories": null,
+          "extraHeaders": null,
+          "precomputedLanternData": null,
+          "onlyAudits": null,
+          "onlyCategories": [
+            "performance"
+          ],
+          "skipAudits": null
+        },
+        "serverResponseMs": 2
+      },
+      {
+        "page": "booking",
+        "route": "/book-consultation/",
+        "mode": "desktop",
+        "run": 1,
+        "score": 99,
+        "lcpMs": 749.6047000000001,
+        "fcpMs": 570.1860749999998,
+        "tbtMs": 25,
+        "cls": 0,
+        "speedIndexMs": 816.3867117398704,
+        "ttfbMs": 126,
+        "transferBytes": 342719,
+        "requests": 26,
+        "jsExecutionMs": 32.031,
+        "mainThreadMs": 423.84900000000016,
+        "warnings": [],
+        "fetchTime": "2026-10-16T22:20:35.799Z",
+        "version": "13.5.0",
+        "settings": {
+          "output": [
+            "json"
+          ],
+          "maxWaitForFcp": 30000,
+          "maxWaitForLoad": 45000,
+          "pauseAfterFcpMs": 1000,
+          "pauseAfterLoadMs": 1000,
+          "networkQuietThresholdMs": 1000,
+          "cpuQuietThresholdMs": 1000,
+          "formFactor": "desktop",
+          "throttling": {
+            "rttMs": 40,
+            "throughputKbps": 10240,
+            "requestLatencyMs": 0,
+            "downloadThroughputKbps": 0,
+            "uploadThroughputKbps": 0,
+            "cpuSlowdownMultiplier": 1
+          },
+          "throttlingMethod": "simulate",
+          "screenEmulation": {
+            "mobile": false,
+            "width": 1350,
+            "height": 940,
+            "deviceScaleFactor": 1,
+            "disabled": false
+          },
+          "emulatedUserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36",
+          "auditMode": false,
+          "gatherMode": false,
+          "clearStorageTypes": [
+            "file_systems",
+            "shader_cache",
+            "service_workers",
+            "cache_storage"
+          ],
+          "disableStorageReset": false,
+          "debugNavigation": false,
+          "channel": "cli",
+          "usePassiveGathering": false,
+          "disableFullPageScreenshot": false,
+          "skipAboutBlank": false,
+          "blankPage": "about:blank",
+          "ignoreStatusCode": false,
+          "locale": "en-US",
+          "blockedUrlPatterns": null,
+          "additionalTraceCategories": null,
+          "extraHeaders": null,
+          "precomputedLanternData": null,
+          "onlyAudits": null,
+          "onlyCategories": [
+            "performance"
+          ],
+          "skipAudits": null
+        },
+        "serverResponseMs": 2
+      },
+      {
+        "page": "catalogue",
+        "route": "/phone-catalogue/",
+        "mode": "mobile",
+        "run": 1,
+        "score": 80,
+        "lcpMs": 3759.0010499999994,
+        "fcpMs": 3489.7027999999996,
+        "tbtMs": 0,
+        "cls": 0.003852690250899424,
+        "speedIndexMs": 4094.535261994953,
+        "ttfbMs": 453,
+        "transferBytes": 435924,
+        "requests": 17,
+        "jsExecutionMs": 94.916,
+        "mainThreadMs": 2343.092000000001,
+        "warnings": [],
+        "fetchTime": "2026-10-16T22:20:57.000Z",
+        "version": "13.5.0",
+        "settings": {
+          "output": [
+            "json"
+          ],
+          "maxWaitForFcp": 30000,
+          "maxWaitForLoad": 45000,
+          "pauseAfterFcpMs": 1000,
+          "pauseAfterLoadMs": 1000,
+          "networkQuietThresholdMs": 1000,
+          "cpuQuietThresholdMs": 1000,
+          "formFactor": "mobile",
+          "throttling": {
+            "rttMs": 150,
+            "throughputKbps": 1638.4,
+            "requestLatencyMs": 562.5,
+            "downloadThroughputKbps": 1474.5600000000002,
+            "uploadThroughputKbps": 675,
+            "cpuSlowdownMultiplier": 4
+          },
+          "throttlingMethod": "simulate",
+          "screenEmulation": {
+            "mobile": true,
+            "width": 412,
+            "height": 823,
+            "deviceScaleFactor": 1.75,
+            "disabled": false
+          },
+          "emulatedUserAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Mobile Safari/537.36",
+          "auditMode": false,
+          "gatherMode": false,
+          "clearStorageTypes": [
+            "file_systems",
+            "shader_cache",
+            "service_workers",
+            "cache_storage"
+          ],
+          "disableStorageReset": false,
+          "debugNavigation": false,
+          "channel": "cli",
+          "usePassiveGathering": false,
+          "disableFullPageScreenshot": false,
+          "skipAboutBlank": false,
+          "blankPage": "about:blank",
+          "ignoreStatusCode": false,
+          "locale": "en-US",
+          "blockedUrlPatterns": null,
+          "additionalTraceCategories": null,
+          "extraHeaders": null,
+          "precomputedLanternData": null,
+          "onlyAudits": null,
+          "onlyCategories": [
+            "performance"
+          ],
+          "skipAudits": null
+        },
+        "serverResponseMs": 1
+      },
+      {
+        "page": "catalogue",
+        "route": "/phone-catalogue/",
+        "mode": "desktop",
+        "run": 1,
+        "score": 90,
+        "lcpMs": 1095.4618364796202,
+        "fcpMs": 1095.4618364796202,
+        "tbtMs": 0,
+        "cls": 0.1213968257777861,
+        "speedIndexMs": 1695.2813731027409,
+        "ttfbMs": 128,
+        "transferBytes": 518459,
+        "requests": 20,
+        "jsExecutionMs": 27.940000000000005,
+        "mainThreadMs": 556.8280000000001,
+        "warnings": [],
+        "fetchTime": "2026-10-16T22:21:19.393Z",
+        "version": "13.5.0",
+        "settings": {
+          "output": [
+            "json"
+          ],
+          "maxWaitForFcp": 30000,
+          "maxWaitForLoad": 45000,
+          "pauseAfterFcpMs": 1000,
+          "pauseAfterLoadMs": 1000,
+          "networkQuietThresholdMs": 1000,
+          "cpuQuietThresholdMs": 1000,
+          "formFactor": "desktop",
+          "throttling": {
+            "rttMs": 40,
+            "throughputKbps": 10240,
+            "requestLatencyMs": 0,
+            "downloadThroughputKbps": 0,
+            "uploadThroughputKbps": 0,
+            "cpuSlowdownMultiplier": 1
+          },
+          "throttlingMethod": "simulate",
+          "screenEmulation": {
+            "mobile": false,
+            "width": 1350,
+            "height": 940,
+            "deviceScaleFactor": 1,
+            "disabled": false
+          },
+          "emulatedUserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36",
+          "auditMode": false,
+          "gatherMode": false,
+          "clearStorageTypes": [
+            "file_systems",
+            "shader_cache",
+            "service_workers",
+            "cache_storage"
+          ],
+          "disableStorageReset": false,
+          "debugNavigation": false,
+          "channel": "cli",
+          "usePassiveGathering": false,
+          "disableFullPageScreenshot": false,
+          "skipAboutBlank": false,
+          "blankPage": "about:blank",
+          "ignoreStatusCode": false,
+          "locale": "en-US",
+          "blockedUrlPatterns": null,
+          "additionalTraceCategories": null,
+          "extraHeaders": null,
+          "precomputedLanternData": null,
+          "onlyAudits": null,
+          "onlyCategories": [
+            "performance"
+          ],
+          "skipAudits": null
+        },
+        "serverResponseMs": 1
+      }
+    ],
+    "after": [
+      {
+        "page": "home",
+        "route": "/",
+        "mode": "mobile",
+        "run": 1,
+        "score": 73,
+        "lcpMs": 3011.74395,
+        "fcpMs": 2258.2866250000006,
+        "tbtMs": 785.9573249999999,
+        "cls": 6.090098017359363e-06,
+        "speedIndexMs": 2443.2006957891854,
+        "ttfbMs": 454,
+        "serverResponseMs": 1,
+        "transferBytes": 293819,
+        "requests": 21,
+        "jsExecutionMs": 174.8920000000001,
+        "mainThreadMs": 2713.5160000000005,
+        "warnings": [],
+        "fetchTime": "2026-10-16T22:34:25.510Z",
+        "version": "13.5.0",
+        "settings": {
+          "output": [
+            "json"
+          ],
+          "maxWaitForFcp": 30000,
+          "maxWaitForLoad": 45000,
+          "pauseAfterFcpMs": 1000,
+          "pauseAfterLoadMs": 1000,
+          "networkQuietThresholdMs": 1000,
+          "cpuQuietThresholdMs": 1000,
+          "formFactor": "mobile",
+          "throttling": {
+            "rttMs": 150,
+            "throughputKbps": 1638.4,
+            "requestLatencyMs": 562.5,
+            "downloadThroughputKbps": 1474.5600000000002,
+            "uploadThroughputKbps": 675,
+            "cpuSlowdownMultiplier": 4
+          },
+          "throttlingMethod": "simulate",
+          "screenEmulation": {
+            "mobile": true,
+            "width": 412,
+            "height": 823,
+            "deviceScaleFactor": 1.75,
+            "disabled": false
+          },
+          "emulatedUserAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Mobile Safari/537.36",
+          "auditMode": false,
+          "gatherMode": false,
+          "clearStorageTypes": [
+            "file_systems",
+            "shader_cache",
+            "service_workers",
+            "cache_storage"
+          ],
+          "disableStorageReset": false,
+          "debugNavigation": false,
+          "channel": "cli",
+          "usePassiveGathering": false,
+          "disableFullPageScreenshot": false,
+          "skipAboutBlank": false,
+          "blankPage": "about:blank",
+          "ignoreStatusCode": false,
+          "locale": "en-US",
+          "blockedUrlPatterns": null,
+          "additionalTraceCategories": null,
+          "extraHeaders": null,
+          "precomputedLanternData": null,
+          "onlyAudits": null,
+          "onlyCategories": [
+            "performance"
+          ],
+          "skipAudits": null
+        }
+      },
+      {
+        "page": "home",
+        "route": "/",
+        "mode": "mobile",
+        "run": 2,
+        "score": 90,
+        "lcpMs": 3008.0980500000005,
+        "fcpMs": 1883.09805,
+        "tbtMs": 193,
+        "cls": 6.090098017359363e-06,
+        "speedIndexMs": 1883.09805,
+        "ttfbMs": 453,
+        "serverResponseMs": 1,
+        "transferBytes": 293801,
+        "requests": 21,
+        "jsExecutionMs": 92.0479999999999,
+        "mainThreadMs": 1071.3600000000001,
+        "warnings": [],
+        "fetchTime": "2026-10-16T22:34:46.027Z",
+        "version": "13.5.0",
+        "settings": {
+          "output": [
+            "json"
+          ],
+          "maxWaitForFcp": 30000,
+          "maxWaitForLoad": 45000,
+          "pauseAfterFcpMs": 1000,
+          "pauseAfterLoadMs": 1000,
+          "networkQuietThresholdMs": 1000,
+          "cpuQuietThresholdMs": 1000,
+          "formFactor": "mobile",
+          "throttling": {
+            "rttMs": 150,
+            "throughputKbps": 1638.4,
+            "requestLatencyMs": 562.5,
+            "downloadThroughputKbps": 1474.5600000000002,
+            "uploadThroughputKbps": 675,
+            "cpuSlowdownMultiplier": 4
+          },
+          "throttlingMethod": "simulate",
+          "screenEmulation": {
+            "mobile": true,
+            "width": 412,
+            "height": 823,
+            "deviceScaleFactor": 1.75,
+            "disabled": false
+          },
+          "emulatedUserAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Mobile Safari/537.36",
+          "auditMode": false,
+          "gatherMode": false,
+          "clearStorageTypes": [
+            "file_systems",
+            "shader_cache",
+            "service_workers",
+            "cache_storage"
+          ],
+          "disableStorageReset": false,
+          "debugNavigation": false,
+          "channel": "cli",
+          "usePassiveGathering": false,
+          "disableFullPageScreenshot": false,
+          "skipAboutBlank": false,
+          "blankPage": "about:blank",
+          "ignoreStatusCode": false,
+          "locale": "en-US",
+          "blockedUrlPatterns": null,
+          "additionalTraceCategories": null,
+          "extraHeaders": null,
+          "precomputedLanternData": null,
+          "onlyAudits": null,
+          "onlyCategories": [
+            "performance"
+          ],
+          "skipAudits": null
+        }
+      },
+      {
+        "page": "home",
+        "route": "/",
+        "mode": "mobile",
+        "run": 3,
+        "score": 89,
+        "lcpMs": 3010.49565,
+        "fcpMs": 2185.49565,
+        "tbtMs": 192,
+        "cls": 6.090098017359363e-06,
+        "speedIndexMs": 2185.49565,
+        "ttfbMs": 453,
+        "serverResponseMs": 1,
+        "transferBytes": 293901,
+        "requests": 21,
+        "jsExecutionMs": 116.29200000000003,
+        "mainThreadMs": 1126.168,
+        "warnings": [],
+        "fetchTime": "2026-10-16T22:35:06.449Z",
+        "version": "13.5.0",
+        "settings": {
+          "output": [
+            "json"
+          ],
+          "maxWaitForFcp": 30000,
+          "maxWaitForLoad": 45000,
+          "pauseAfterFcpMs": 1000,
+          "pauseAfterLoadMs": 1000,
+          "networkQuietThresholdMs": 1000,
+          "cpuQuietThresholdMs": 1000,
+          "formFactor": "mobile",
+          "throttling": {
+            "rttMs": 150,
+            "throughputKbps": 1638.4,
+            "requestLatencyMs": 562.5,
+            "downloadThroughputKbps": 1474.5600000000002,
+            "uploadThroughputKbps": 675,
+            "cpuSlowdownMultiplier": 4
+          },
+          "throttlingMethod": "simulate",
+          "screenEmulation": {
+            "mobile": true,
+            "width": 412,
+            "height": 823,
+            "deviceScaleFactor": 1.75,
+            "disabled": false
+          },
+          "emulatedUserAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Mobile Safari/537.36",
+          "auditMode": false,
+          "gatherMode": false,
+          "clearStorageTypes": [
+            "file_systems",
+            "shader_cache",
+            "service_workers",
+            "cache_storage"
+          ],
+          "disableStorageReset": false,
+          "debugNavigation": false,
+          "channel": "cli",
+          "usePassiveGathering": false,
+          "disableFullPageScreenshot": false,
+          "skipAboutBlank": false,
+          "blankPage": "about:blank",
+          "ignoreStatusCode": false,
+          "locale": "en-US",
+          "blockedUrlPatterns": null,
+          "additionalTraceCategories": null,
+          "extraHeaders": null,
+          "precomputedLanternData": null,
+          "onlyAudits": null,
+          "onlyCategories": [
+            "performance"
+          ],
+          "skipAudits": null
+        }
+      },
+      {
+        "page": "home",
+        "route": "/",
+        "mode": "desktop",
+        "run": 1,
+        "score": 100,
+        "lcpMs": 689.3207,
+        "fcpMs": 489.3207,
+        "tbtMs": 9,
+        "cls": 1.428417457499188e-06,
+        "speedIndexMs": 581.0134507316751,
+        "ttfbMs": 123,
+        "serverResponseMs": 1,
+        "transferBytes": 418074,
+        "requests": 25,
+        "jsExecutionMs": 21.508,
+        "mainThreadMs": 306.00600000000003,
+        "warnings": [],
+        "fetchTime": "2026-10-16T22:35:26.641Z",
+        "version": "13.5.0",
+        "settings": {
+          "output": [
+            "json"
+          ],
+          "maxWaitForFcp": 30000,
+          "maxWaitForLoad": 45000,
+          "pauseAfterFcpMs": 1000,
+          "pauseAfterLoadMs": 1000,
+          "networkQuietThresholdMs": 1000,
+          "cpuQuietThresholdMs": 1000,
+          "formFactor": "desktop",
+          "throttling": {
+            "rttMs": 40,
+            "throughputKbps": 10240,
+            "requestLatencyMs": 0,
+            "downloadThroughputKbps": 0,
+            "uploadThroughputKbps": 0,
+            "cpuSlowdownMultiplier": 1
+          },
+          "throttlingMethod": "simulate",
+          "screenEmulation": {
+            "mobile": false,
+            "width": 1350,
+            "height": 940,
+            "deviceScaleFactor": 1,
+            "disabled": false
+          },
+          "emulatedUserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36",
+          "auditMode": false,
+          "gatherMode": false,
+          "clearStorageTypes": [
+            "file_systems",
+            "shader_cache",
+            "service_workers",
+            "cache_storage"
+          ],
+          "disableStorageReset": false,
+          "debugNavigation": false,
+          "channel": "cli",
+          "usePassiveGathering": false,
+          "disableFullPageScreenshot": false,
+          "skipAboutBlank": false,
+          "blankPage": "about:blank",
+          "ignoreStatusCode": false,
+          "locale": "en-US",
+          "blockedUrlPatterns": null,
+          "additionalTraceCategories": null,
+          "extraHeaders": null,
+          "precomputedLanternData": null,
+          "onlyAudits": null,
+          "onlyCategories": [
+            "performance"
+          ],
+          "skipAudits": null
+        }
+      },
+      {
+        "page": "home",
+        "route": "/",
+        "mode": "desktop",
+        "run": 2,
+        "score": 100,
+        "lcpMs": 731.1958499999998,
+        "fcpMs": 491.19584999999995,
+        "tbtMs": 13.00000000000017,
+        "cls": 1.428417457499188e-06,
+        "speedIndexMs": 571.2401253586239,
+        "ttfbMs": 124,
+        "serverResponseMs": 2,
+        "transferBytes": 418067,
+        "requests": 25,
+        "jsExecutionMs": 21.793,
+        "mainThreadMs": 306.884,
+        "warnings": [],
+        "fetchTime": "2026-10-16T22:35:47.031Z",
+        "version": "13.5.0",
+        "settings": {
+          "output": [
+            "json"
+          ],
+          "maxWaitForFcp": 30000,
+          "maxWaitForLoad": 45000,
+          "pauseAfterFcpMs": 1000,
+          "pauseAfterLoadMs": 1000,
+          "networkQuietThresholdMs": 1000,
+          "cpuQuietThresholdMs": 1000,
+          "formFactor": "desktop",
+          "throttling": {
+            "rttMs": 40,
+            "throughputKbps": 10240,
+            "requestLatencyMs": 0,
+            "downloadThroughputKbps": 0,
+            "uploadThroughputKbps": 0,
+            "cpuSlowdownMultiplier": 1
+          },
+          "throttlingMethod": "simulate",
+          "screenEmulation": {
+            "mobile": false,
+            "width": 1350,
+            "height": 940,
+            "deviceScaleFactor": 1,
+            "disabled": false
+          },
+          "emulatedUserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36",
+          "auditMode": false,
+          "gatherMode": false,
+          "clearStorageTypes": [
+            "file_systems",
+            "shader_cache",
+            "service_workers",
+            "cache_storage"
+          ],
+          "disableStorageReset": false,
+          "debugNavigation": false,
+          "channel": "cli",
+          "usePassiveGathering": false,
+          "disableFullPageScreenshot": false,
+          "skipAboutBlank": false,
+          "blankPage": "about:blank",
+          "ignoreStatusCode": false,
+          "locale": "en-US",
+          "blockedUrlPatterns": null,
+          "additionalTraceCategories": null,
+          "extraHeaders": null,
+          "precomputedLanternData": null,
+          "onlyAudits": null,
+          "onlyCategories": [
+            "performance"
+          ],
+          "skipAudits": null
+        }
+      },
+      {
+        "page": "home",
+        "route": "/",
+        "mode": "desktop",
+        "run": 3,
+        "score": 100,
+        "lcpMs": 734.03625,
+        "fcpMs": 474.0362500000001,
+        "tbtMs": 24.00000000000003,
+        "cls": 1.428417457499188e-06,
+        "speedIndexMs": 577.4272385489364,
+        "ttfbMs": 125,
+        "serverResponseMs": 1,
+        "transferBytes": 418060,
+        "requests": 25,
+        "jsExecutionMs": 23.304999999999993,
+        "mainThreadMs": 320.75500000000005,
+        "warnings": [],
+        "fetchTime": "2026-10-16T22:36:07.274Z",
+        "version": "13.5.0",
+        "settings": {
+          "output": [
+            "json"
+          ],
+          "maxWaitForFcp": 30000,
+          "maxWaitForLoad": 45000,
+          "pauseAfterFcpMs": 1000,
+          "pauseAfterLoadMs": 1000,
+          "networkQuietThresholdMs": 1000,
+          "cpuQuietThresholdMs": 1000,
+          "formFactor": "desktop",
+          "throttling": {
+            "rttMs": 40,
+            "throughputKbps": 10240,
+            "requestLatencyMs": 0,
+            "downloadThroughputKbps": 0,
+            "uploadThroughputKbps": 0,
+            "cpuSlowdownMultiplier": 1
+          },
+          "throttlingMethod": "simulate",
+          "screenEmulation": {
+            "mobile": false,
+            "width": 1350,
+            "height": 940,
+            "deviceScaleFactor": 1,
+            "disabled": false
+          },
+          "emulatedUserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36",
+          "auditMode": false,
+          "gatherMode": false,
+          "clearStorageTypes": [
+            "file_systems",
+            "shader_cache",
+            "service_workers",
+            "cache_storage"
+          ],
+          "disableStorageReset": false,
+          "debugNavigation": false,
+          "channel": "cli",
+          "usePassiveGathering": false,
+          "disableFullPageScreenshot": false,
+          "skipAboutBlank": false,
+          "blankPage": "about:blank",
+          "ignoreStatusCode": false,
+          "locale": "en-US",
+          "blockedUrlPatterns": null,
+          "additionalTraceCategories": null,
+          "extraHeaders": null,
+          "precomputedLanternData": null,
+          "onlyAudits": null,
+          "onlyCategories": [
+            "performance"
+          ],
+          "skipAudits": null
+        }
+      },
+      {
+        "page": "service",
+        "route": "/services/it-support/",
+        "mode": "mobile",
+        "run": 1,
+        "score": 92,
+        "lcpMs": 3081.6129,
+        "fcpMs": 2256.6129,
+        "tbtMs": 0,
+        "cls": 0,
+        "speedIndexMs": 2256.6129,
+        "ttfbMs": 452,
+        "serverResponseMs": 2,
+        "transferBytes": 362552,
+        "requests": 14,
+        "jsExecutionMs": 54.28,
+        "mainThreadMs": 801.0160000000002,
+        "warnings": [],
+        "fetchTime": "2026-10-16T22:36:26.816Z",
+        "version": "13.5.0",
+        "settings": {
+          "output": [
+            "json"
+          ],
+          "maxWaitForFcp": 30000,
+          "maxWaitForLoad": 45000,
+          "pauseAfterFcpMs": 1000,
+          "pauseAfterLoadMs": 1000,
+          "networkQuietThresholdMs": 1000,
+          "cpuQuietThresholdMs": 1000,
+          "formFactor": "mobile",
+          "throttling": {
+            "rttMs": 150,
+            "throughputKbps": 1638.4,
+            "requestLatencyMs": 562.5,
+            "downloadThroughputKbps": 1474.5600000000002,
+            "uploadThroughputKbps": 675,
+            "cpuSlowdownMultiplier": 4
+          },
+          "throttlingMethod": "simulate",
+          "screenEmulation": {
+            "mobile": true,
+            "width": 412,
+            "height": 823,
+            "deviceScaleFactor": 1.75,
+            "disabled": false
+          },
+          "emulatedUserAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Mobile Safari/537.36",
+          "auditMode": false,
+          "gatherMode": false,
+          "clearStorageTypes": [
+            "file_systems",
+            "shader_cache",
+            "service_workers",
+            "cache_storage"
+          ],
+          "disableStorageReset": false,
+          "debugNavigation": false,
+          "channel": "cli",
+          "usePassiveGathering": false,
+          "disableFullPageScreenshot": false,
+          "skipAboutBlank": false,
+          "blankPage": "about:blank",
+          "ignoreStatusCode": false,
+          "locale": "en-US",
+          "blockedUrlPatterns": null,
+          "additionalTraceCategories": null,
+          "extraHeaders": null,
+          "precomputedLanternData": null,
+          "onlyAudits": null,
+          "onlyCategories": [
+            "performance"
+          ],
+          "skipAudits": null
+        }
+      },
+      {
+        "page": "service",
+        "route": "/services/it-support/",
+        "mode": "desktop",
+        "run": 1,
+        "score": 100,
+        "lcpMs": 687.25445,
+        "fcpMs": 507.25445,
+        "tbtMs": 0,
+        "cls": 0,
+        "speedIndexMs": 574.6250319157098,
+        "ttfbMs": 122,
+        "serverResponseMs": 2,
+        "transferBytes": 362552,
+        "requests": 14,
+        "jsExecutionMs": 15.275,
+        "mainThreadMs": 218.7720000000001,
+        "warnings": [],
+        "fetchTime": "2026-10-16T22:36:45.967Z",
+        "version": "13.5.0",
+        "settings": {
+          "output": [
+            "json"
+          ],
+          "maxWaitForFcp": 30000,
+          "maxWaitForLoad": 45000,
+          "pauseAfterFcpMs": 1000,
+          "pauseAfterLoadMs": 1000,
+          "networkQuietThresholdMs": 1000,
+          "cpuQuietThresholdMs": 1000,
+          "formFactor": "desktop",
+          "throttling": {
+            "rttMs": 40,
+            "throughputKbps": 10240,
+            "requestLatencyMs": 0,
+            "downloadThroughputKbps": 0,
+            "uploadThroughputKbps": 0,
+            "cpuSlowdownMultiplier": 1
+          },
+          "throttlingMethod": "simulate",
+          "screenEmulation": {
+            "mobile": false,
+            "width": 1350,
+            "height": 940,
+            "deviceScaleFactor": 1,
+            "disabled": false
+          },
+          "emulatedUserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36",
+          "auditMode": false,
+          "gatherMode": false,
+          "clearStorageTypes": [
+            "file_systems",
+            "shader_cache",
+            "service_workers",
+            "cache_storage"
+          ],
+          "disableStorageReset": false,
+          "debugNavigation": false,
+          "channel": "cli",
+          "usePassiveGathering": false,
+          "disableFullPageScreenshot": false,
+          "skipAboutBlank": false,
+          "blankPage": "about:blank",
+          "ignoreStatusCode": false,
+          "locale": "en-US",
+          "blockedUrlPatterns": null,
+          "additionalTraceCategories": null,
+          "extraHeaders": null,
+          "precomputedLanternData": null,
+          "onlyAudits": null,
+          "onlyCategories": [
+            "performance"
+          ],
+          "skipAudits": null
+        }
+      },
+      {
+        "page": "packages",
+        "route": "/packages.html",
+        "mode": "mobile",
+        "run": 1,
+        "score": 97,
+        "lcpMs": 2404.5618,
+        "fcpMs": 1579.5618,
+        "tbtMs": 93.5,
+        "cls": 0,
+        "speedIndexMs": 1579.5618,
+        "ttfbMs": 452,
+        "serverResponseMs": 1,
+        "transferBytes": 229777,
+        "requests": 11,
+        "jsExecutionMs": 52.84000000000001,
+        "mainThreadMs": 800.2440000000001,
+        "warnings": [],
+        "fetchTime": "2026-10-16T22:46:44.145Z",
+        "version": "13.5.0",
+        "settings": {
+          "output": [
+            "json"
+          ],
+          "maxWaitForFcp": 30000,
+          "maxWaitForLoad": 45000,
+          "pauseAfterFcpMs": 1000,
+          "pauseAfterLoadMs": 1000,
+          "networkQuietThresholdMs": 1000,
+          "cpuQuietThresholdMs": 1000,
+          "formFactor": "mobile",
+          "throttling": {
+            "rttMs": 150,
+            "throughputKbps": 1638.4,
+            "requestLatencyMs": 562.5,
+            "downloadThroughputKbps": 1474.5600000000002,
+            "uploadThroughputKbps": 675,
+            "cpuSlowdownMultiplier": 4
+          },
+          "throttlingMethod": "simulate",
+          "screenEmulation": {
+            "mobile": true,
+            "width": 412,
+            "height": 823,
+            "deviceScaleFactor": 1.75,
+            "disabled": false
+          },
+          "emulatedUserAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Mobile Safari/537.36",
+          "auditMode": false,
+          "gatherMode": false,
+          "clearStorageTypes": [
+            "file_systems",
+            "shader_cache",
+            "service_workers",
+            "cache_storage"
+          ],
+          "disableStorageReset": false,
+          "debugNavigation": false,
+          "channel": "cli",
+          "usePassiveGathering": false,
+          "disableFullPageScreenshot": false,
+          "skipAboutBlank": false,
+          "blankPage": "about:blank",
+          "ignoreStatusCode": false,
+          "locale": "en-US",
+          "blockedUrlPatterns": null,
+          "additionalTraceCategories": null,
+          "extraHeaders": null,
+          "precomputedLanternData": null,
+          "onlyAudits": null,
+          "onlyCategories": [
+            "performance"
+          ],
+          "skipAudits": null
+        }
+      },
+      {
+        "page": "packages",
+        "route": "/packages.html",
+        "mode": "desktop",
+        "run": 1,
+        "score": 100,
+        "lcpMs": 524.2810999999999,
+        "fcpMs": 384.2811,
+        "tbtMs": 6.500000000000028,
+        "cls": 0,
+        "speedIndexMs": 637.9290857482467,
+        "ttfbMs": 122,
+        "serverResponseMs": 1,
+        "transferBytes": 244461,
+        "requests": 12,
+        "jsExecutionMs": 12.852999999999996,
+        "mainThreadMs": 212.79500000000002,
+        "warnings": [],
+        "fetchTime": "2026-10-16T22:47:03.323Z",
+        "version": "13.5.0",
+        "settings": {
+          "output": [
+            "json"
+          ],
+          "maxWaitForFcp": 30000,
+          "maxWaitForLoad": 45000,
+          "pauseAfterFcpMs": 1000,
+          "pauseAfterLoadMs": 1000,
+          "networkQuietThresholdMs": 1000,
+          "cpuQuietThresholdMs": 1000,
+          "formFactor": "desktop",
+          "throttling": {
+            "rttMs": 40,
+            "throughputKbps": 10240,
+            "requestLatencyMs": 0,
+            "downloadThroughputKbps": 0,
+            "uploadThroughputKbps": 0,
+            "cpuSlowdownMultiplier": 1
+          },
+          "throttlingMethod": "simulate",
+          "screenEmulation": {
+            "mobile": false,
+            "width": 1350,
+            "height": 940,
+            "deviceScaleFactor": 1,
+            "disabled": false
+          },
+          "emulatedUserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36",
+          "auditMode": false,
+          "gatherMode": false,
+          "clearStorageTypes": [
+            "file_systems",
+            "shader_cache",
+            "service_workers",
+            "cache_storage"
+          ],
+          "disableStorageReset": false,
+          "debugNavigation": false,
+          "channel": "cli",
+          "usePassiveGathering": false,
+          "disableFullPageScreenshot": false,
+          "skipAboutBlank": false,
+          "blankPage": "about:blank",
+          "ignoreStatusCode": false,
+          "locale": "en-US",
+          "blockedUrlPatterns": null,
+          "additionalTraceCategories": null,
+          "extraHeaders": null,
+          "precomputedLanternData": null,
+          "onlyAudits": null,
+          "onlyCategories": [
+            "performance"
+          ],
+          "skipAudits": null
+        }
+      },
+      {
+        "page": "projects",
+        "route": "/projects/",
+        "mode": "mobile",
+        "run": 1,
+        "score": 90,
+        "lcpMs": 3236.5419,
+        "fcpMs": 2186.5419,
+        "tbtMs": 13,
+        "cls": 0.003796788203785093,
+        "speedIndexMs": 2186.5419,
+        "ttfbMs": 454,
+        "serverResponseMs": 1,
+        "transferBytes": 385238,
+        "requests": 18,
+        "jsExecutionMs": 77.32399999999997,
+        "mainThreadMs": 1522.6080000000004,
+        "warnings": [],
+        "fetchTime": "2026-10-16T22:37:42.697Z",
+        "version": "13.5.0",
+        "settings": {
+          "output": [
+            "json"
+          ],
+          "maxWaitForFcp": 30000,
+          "maxWaitForLoad": 45000,
+          "pauseAfterFcpMs": 1000,
+          "pauseAfterLoadMs": 1000,
+          "networkQuietThresholdMs": 1000,
+          "cpuQuietThresholdMs": 1000,
+          "formFactor": "mobile",
+          "throttling": {
+            "rttMs": 150,
+            "throughputKbps": 1638.4,
+            "requestLatencyMs": 562.5,
+            "downloadThroughputKbps": 1474.5600000000002,
+            "uploadThroughputKbps": 675,
+            "cpuSlowdownMultiplier": 4
+          },
+          "throttlingMethod": "simulate",
+          "screenEmulation": {
+            "mobile": true,
+            "width": 412,
+            "height": 823,
+            "deviceScaleFactor": 1.75,
+            "disabled": false
+          },
+          "emulatedUserAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Mobile Safari/537.36",
+          "auditMode": false,
+          "gatherMode": false,
+          "clearStorageTypes": [
+            "file_systems",
+            "shader_cache",
+            "service_workers",
+            "cache_storage"
+          ],
+          "disableStorageReset": false,
+          "debugNavigation": false,
+          "channel": "cli",
+          "usePassiveGathering": false,
+          "disableFullPageScreenshot": false,
+          "skipAboutBlank": false,
+          "blankPage": "about:blank",
+          "ignoreStatusCode": false,
+          "locale": "en-US",
+          "blockedUrlPatterns": null,
+          "additionalTraceCategories": null,
+          "extraHeaders": null,
+          "precomputedLanternData": null,
+          "onlyAudits": null,
+          "onlyCategories": [
+            "performance"
+          ],
+          "skipAudits": null
+        }
+      },
+      {
+        "page": "projects",
+        "route": "/projects/",
+        "mode": "desktop",
+        "run": 1,
+        "score": 100,
+        "lcpMs": 770.3075499999999,
+        "fcpMs": 510.30755,
+        "tbtMs": 3.499999999999943,
+        "cls": 0.004397619309833543,
+        "speedIndexMs": 565.2515377830573,
+        "ttfbMs": 123,
+        "serverResponseMs": 1,
+        "transferBytes": 489478,
+        "requests": 21,
+        "jsExecutionMs": 14.297000000000002,
+        "mainThreadMs": 269.1380000000001,
+        "warnings": [],
+        "fetchTime": "2026-10-16T22:38:02.527Z",
+        "version": "13.5.0",
+        "settings": {
+          "output": [
+            "json"
+          ],
+          "maxWaitForFcp": 30000,
+          "maxWaitForLoad": 45000,
+          "pauseAfterFcpMs": 1000,
+          "pauseAfterLoadMs": 1000,
+          "networkQuietThresholdMs": 1000,
+          "cpuQuietThresholdMs": 1000,
+          "formFactor": "desktop",
+          "throttling": {
+            "rttMs": 40,
+            "throughputKbps": 10240,
+            "requestLatencyMs": 0,
+            "downloadThroughputKbps": 0,
+            "uploadThroughputKbps": 0,
+            "cpuSlowdownMultiplier": 1
+          },
+          "throttlingMethod": "simulate",
+          "screenEmulation": {
+            "mobile": false,
+            "width": 1350,
+            "height": 940,
+            "deviceScaleFactor": 1,
+            "disabled": false
+          },
+          "emulatedUserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36",
+          "auditMode": false,
+          "gatherMode": false,
+          "clearStorageTypes": [
+            "file_systems",
+            "shader_cache",
+            "service_workers",
+            "cache_storage"
+          ],
+          "disableStorageReset": false,
+          "debugNavigation": false,
+          "channel": "cli",
+          "usePassiveGathering": false,
+          "disableFullPageScreenshot": false,
+          "skipAboutBlank": false,
+          "blankPage": "about:blank",
+          "ignoreStatusCode": false,
+          "locale": "en-US",
+          "blockedUrlPatterns": null,
+          "additionalTraceCategories": null,
+          "extraHeaders": null,
+          "precomputedLanternData": null,
+          "onlyAudits": null,
+          "onlyCategories": [
+            "performance"
+          ],
+          "skipAudits": null
+        }
+      },
+      {
+        "page": "project",
+        "route": "/projects/fcg-cloud/",
+        "mode": "mobile",
+        "run": 1,
+        "score": 87,
+        "lcpMs": 3683.1904499999996,
+        "fcpMs": 2333.19045,
+        "tbtMs": 12.5,
+        "cls": 0.0006420851796119156,
+        "speedIndexMs": 2333.19045,
+        "ttfbMs": 453,
+        "serverResponseMs": 1,
+        "transferBytes": 425086,
+        "requests": 18,
+        "jsExecutionMs": 60.08399999999998,
+        "mainThreadMs": 1108.204,
+        "warnings": [],
+        "fetchTime": "2026-10-16T22:38:22.098Z",
+        "version": "13.5.0",
+        "settings": {
+          "output": [
+            "json"
+          ],
+          "maxWaitForFcp": 30000,
+          "maxWaitForLoad": 45000,
+          "pauseAfterFcpMs": 1000,
+          "pauseAfterLoadMs": 1000,
+          "networkQuietThresholdMs": 1000,
+          "cpuQuietThresholdMs": 1000,
+          "formFactor": "mobile",
+          "throttling": {
+            "rttMs": 150,
+            "throughputKbps": 1638.4,
+            "requestLatencyMs": 562.5,
+            "downloadThroughputKbps": 1474.5600000000002,
+            "uploadThroughputKbps": 675,
+            "cpuSlowdownMultiplier": 4
+          },
+          "throttlingMethod": "simulate",
+          "screenEmulation": {
+            "mobile": true,
+            "width": 412,
+            "height": 823,
+            "deviceScaleFactor": 1.75,
+            "disabled": false
+          },
+          "emulatedUserAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Mobile Safari/537.36",
+          "auditMode": false,
+          "gatherMode": false,
+          "clearStorageTypes": [
+            "file_systems",
+            "shader_cache",
+            "service_workers",
+            "cache_storage"
+          ],
+          "disableStorageReset": false,
+          "debugNavigation": false,
+          "channel": "cli",
+          "usePassiveGathering": false,
+          "disableFullPageScreenshot": false,
+          "skipAboutBlank": false,
+          "blankPage": "about:blank",
+          "ignoreStatusCode": false,
+          "locale": "en-US",
+          "blockedUrlPatterns": null,
+          "additionalTraceCategories": null,
+          "extraHeaders": null,
+          "precomputedLanternData": null,
+          "onlyAudits": null,
+          "onlyCategories": [
+            "performance"
+          ],
+          "skipAudits": null
+        }
+      },
+      {
+        "page": "project",
+        "route": "/projects/fcg-cloud/",
+        "mode": "desktop",
+        "run": 1,
+        "score": 100,
+        "lcpMs": 730.7249999999999,
+        "fcpMs": 510.7249999999999,
+        "tbtMs": 0,
+        "cls": 2.28139401411635e-06,
+        "speedIndexMs": 569.3672214176269,
+        "ttfbMs": 124,
+        "serverResponseMs": 2,
+        "transferBytes": 413434,
+        "requests": 18,
+        "jsExecutionMs": 14.893,
+        "mainThreadMs": 280.548,
+        "warnings": [],
+        "fetchTime": "2026-10-16T22:38:40.981Z",
+        "version": "13.5.0",
+        "settings": {
+          "output": [
+            "json"
+          ],
+          "maxWaitForFcp": 30000,
+          "maxWaitForLoad": 45000,
+          "pauseAfterFcpMs": 1000,
+          "pauseAfterLoadMs": 1000,
+          "networkQuietThresholdMs": 1000,
+          "cpuQuietThresholdMs": 1000,
+          "formFactor": "desktop",
+          "throttling": {
+            "rttMs": 40,
+            "throughputKbps": 10240,
+            "requestLatencyMs": 0,
+            "downloadThroughputKbps": 0,
+            "uploadThroughputKbps": 0,
+            "cpuSlowdownMultiplier": 1
+          },
+          "throttlingMethod": "simulate",
+          "screenEmulation": {
+            "mobile": false,
+            "width": 1350,
+            "height": 940,
+            "deviceScaleFactor": 1,
+            "disabled": false
+          },
+          "emulatedUserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36",
+          "auditMode": false,
+          "gatherMode": false,
+          "clearStorageTypes": [
+            "file_systems",
+            "shader_cache",
+            "service_workers",
+            "cache_storage"
+          ],
+          "disableStorageReset": false,
+          "debugNavigation": false,
+          "channel": "cli",
+          "usePassiveGathering": false,
+          "disableFullPageScreenshot": false,
+          "skipAboutBlank": false,
+          "blankPage": "about:blank",
+          "ignoreStatusCode": false,
+          "locale": "en-US",
+          "blockedUrlPatterns": null,
+          "additionalTraceCategories": null,
+          "extraHeaders": null,
+          "precomputedLanternData": null,
+          "onlyAudits": null,
+          "onlyCategories": [
+            "performance"
+          ],
+          "skipAudits": null
+        }
+      },
+      {
+        "page": "contact",
+        "route": "/contact/",
+        "mode": "mobile",
+        "run": 1,
+        "score": 97,
+        "lcpMs": 2479.269,
+        "fcpMs": 1579.269,
+        "tbtMs": 66,
+        "cls": 0,
+        "speedIndexMs": 1579.269,
+        "ttfbMs": 452,
+        "serverResponseMs": 2,
+        "transferBytes": 241975,
+        "requests": 12,
+        "jsExecutionMs": 53.35999999999998,
+        "mainThreadMs": 571.028,
+        "warnings": [],
+        "fetchTime": "2026-10-16T22:47:22.305Z",
+        "version": "13.5.0",
+        "settings": {
+          "output": [
+            "json"
+          ],
+          "maxWaitForFcp": 30000,
+          "maxWaitForLoad": 45000,
+          "pauseAfterFcpMs": 1000,
+          "pauseAfterLoadMs": 1000,
+          "networkQuietThresholdMs": 1000,
+          "cpuQuietThresholdMs": 1000,
+          "formFactor": "mobile",
+          "throttling": {
+            "rttMs": 150,
+            "throughputKbps": 1638.4,
+            "requestLatencyMs": 562.5,
+            "downloadThroughputKbps": 1474.5600000000002,
+            "uploadThroughputKbps": 675,
+            "cpuSlowdownMultiplier": 4
+          },
+          "throttlingMethod": "simulate",
+          "screenEmulation": {
+            "mobile": true,
+            "width": 412,
+            "height": 823,
+            "deviceScaleFactor": 1.75,
+            "disabled": false
+          },
+          "emulatedUserAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Mobile Safari/537.36",
+          "auditMode": false,
+          "gatherMode": false,
+          "clearStorageTypes": [
+            "file_systems",
+            "shader_cache",
+            "service_workers",
+            "cache_storage"
+          ],
+          "disableStorageReset": false,
+          "debugNavigation": false,
+          "channel": "cli",
+          "usePassiveGathering": false,
+          "disableFullPageScreenshot": false,
+          "skipAboutBlank": false,
+          "blankPage": "about:blank",
+          "ignoreStatusCode": false,
+          "locale": "en-US",
+          "blockedUrlPatterns": null,
+          "additionalTraceCategories": null,
+          "extraHeaders": null,
+          "precomputedLanternData": null,
+          "onlyAudits": null,
+          "onlyCategories": [
+            "performance"
+          ],
+          "skipAudits": null
+        }
+      },
+      {
+        "page": "contact",
+        "route": "/contact/",
+        "mode": "desktop",
+        "run": 1,
+        "score": 100,
+        "lcpMs": 544.0704,
+        "fcpMs": 384.0704,
+        "tbtMs": 0,
+        "cls": 0,
+        "speedIndexMs": 546.5331716669066,
+        "ttfbMs": 122,
+        "serverResponseMs": 1,
+        "transferBytes": 241975,
+        "requests": 12,
+        "jsExecutionMs": 14.472999999999994,
+        "mainThreadMs": 163.10000000000005,
+        "warnings": [],
+        "fetchTime": "2026-10-16T22:47:41.600Z",
+        "version": "13.5.0",
+        "settings": {
+          "output": [
+            "json"
+          ],
+          "maxWaitForFcp": 30000,
+          "maxWaitForLoad": 45000,
+          "pauseAfterFcpMs": 1000,
+          "pauseAfterLoadMs": 1000,
+          "networkQuietThresholdMs": 1000,
+          "cpuQuietThresholdMs": 1000,
+          "formFactor": "desktop",
+          "throttling": {
+            "rttMs": 40,
+            "throughputKbps": 10240,
+            "requestLatencyMs": 0,
+            "downloadThroughputKbps": 0,
+            "uploadThroughputKbps": 0,
+            "cpuSlowdownMultiplier": 1
+          },
+          "throttlingMethod": "simulate",
+          "screenEmulation": {
+            "mobile": false,
+            "width": 1350,
+            "height": 940,
+            "deviceScaleFactor": 1,
+            "disabled": false
+          },
+          "emulatedUserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36",
+          "auditMode": false,
+          "gatherMode": false,
+          "clearStorageTypes": [
+            "file_systems",
+            "shader_cache",
+            "service_workers",
+            "cache_storage"
+          ],
+          "disableStorageReset": false,
+          "debugNavigation": false,
+          "channel": "cli",
+          "usePassiveGathering": false,
+          "disableFullPageScreenshot": false,
+          "skipAboutBlank": false,
+          "blankPage": "about:blank",
+          "ignoreStatusCode": false,
+          "locale": "en-US",
+          "blockedUrlPatterns": null,
+          "additionalTraceCategories": null,
+          "extraHeaders": null,
+          "precomputedLanternData": null,
+          "onlyAudits": null,
+          "onlyCategories": [
+            "performance"
+          ],
+          "skipAudits": null
+        }
+      },
+      {
+        "page": "booking",
+        "route": "/book-consultation/",
+        "mode": "mobile",
+        "run": 1,
+        "score": 93,
+        "lcpMs": 2931.55695,
+        "fcpMs": 2106.55695,
+        "tbtMs": 0,
+        "cls": 0,
+        "speedIndexMs": 2106.55695,
+        "ttfbMs": 452,
+        "serverResponseMs": 1,
+        "transferBytes": 310801,
+        "requests": 19,
+        "jsExecutionMs": 98.48399999999998,
+        "mainThreadMs": 774.2920000000001,
+        "warnings": [],
+        "fetchTime": "2026-10-16T22:39:38.037Z",
+        "version": "13.5.0",
+        "settings": {
+          "output": [
+            "json"
+          ],
+          "maxWaitForFcp": 30000,
+          "maxWaitForLoad": 45000,
+          "pauseAfterFcpMs": 1000,
+          "pauseAfterLoadMs": 1000,
+          "networkQuietThresholdMs": 1000,
+          "cpuQuietThresholdMs": 1000,
+          "formFactor": "mobile",
+          "throttling": {
+            "rttMs": 150,
+            "throughputKbps": 1638.4,
+            "requestLatencyMs": 562.5,
+            "downloadThroughputKbps": 1474.5600000000002,
+            "uploadThroughputKbps": 675,
+            "cpuSlowdownMultiplier": 4
+          },
+          "throttlingMethod": "simulate",
+          "screenEmulation": {
+            "mobile": true,
+            "width": 412,
+            "height": 823,
+            "deviceScaleFactor": 1.75,
+            "disabled": false
+          },
+          "emulatedUserAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Mobile Safari/537.36",
+          "auditMode": false,
+          "gatherMode": false,
+          "clearStorageTypes": [
+            "file_systems",
+            "shader_cache",
+            "service_workers",
+            "cache_storage"
+          ],
+          "disableStorageReset": false,
+          "debugNavigation": false,
+          "channel": "cli",
+          "usePassiveGathering": false,
+          "disableFullPageScreenshot": false,
+          "skipAboutBlank": false,
+          "blankPage": "about:blank",
+          "ignoreStatusCode": false,
+          "locale": "en-US",
+          "blockedUrlPatterns": null,
+          "additionalTraceCategories": null,
+          "extraHeaders": null,
+          "precomputedLanternData": null,
+          "onlyAudits": null,
+          "onlyCategories": [
+            "performance"
+          ],
+          "skipAudits": null
+        }
+      },
+      {
+        "page": "booking",
+        "route": "/book-consultation/",
+        "mode": "desktop",
+        "run": 1,
+        "score": 100,
+        "lcpMs": 687.3869,
+        "fcpMs": 507.38689999999997,
+        "tbtMs": 3.5000000000000284,
+        "cls": 0,
+        "speedIndexMs": 590.7467278088009,
+        "ttfbMs": 122,
+        "serverResponseMs": 1,
+        "transferBytes": 325485,
+        "requests": 20,
+        "jsExecutionMs": 23.737999999999992,
+        "mainThreadMs": 220.233,
+        "warnings": [],
+        "fetchTime": "2026-10-16T22:39:57.036Z",
+        "version": "13.5.0",
+        "settings": {
+          "output": [
+            "json"
+          ],
+          "maxWaitForFcp": 30000,
+          "maxWaitForLoad": 45000,
+          "pauseAfterFcpMs": 1000,
+          "pauseAfterLoadMs": 1000,
+          "networkQuietThresholdMs": 1000,
+          "cpuQuietThresholdMs": 1000,
+          "formFactor": "desktop",
+          "throttling": {
+            "rttMs": 40,
+            "throughputKbps": 10240,
+            "requestLatencyMs": 0,
+            "downloadThroughputKbps": 0,
+            "uploadThroughputKbps": 0,
+            "cpuSlowdownMultiplier": 1
+          },
+          "throttlingMethod": "simulate",
+          "screenEmulation": {
+            "mobile": false,
+            "width": 1350,
+            "height": 940,
+            "deviceScaleFactor": 1,
+            "disabled": false
+          },
+          "emulatedUserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36",
+          "auditMode": false,
+          "gatherMode": false,
+          "clearStorageTypes": [
+            "file_systems",
+            "shader_cache",
+            "service_workers",
+            "cache_storage"
+          ],
+          "disableStorageReset": false,
+          "debugNavigation": false,
+          "channel": "cli",
+          "usePassiveGathering": false,
+          "disableFullPageScreenshot": false,
+          "skipAboutBlank": false,
+          "blankPage": "about:blank",
+          "ignoreStatusCode": false,
+          "locale": "en-US",
+          "blockedUrlPatterns": null,
+          "additionalTraceCategories": null,
+          "extraHeaders": null,
+          "precomputedLanternData": null,
+          "onlyAudits": null,
+          "onlyCategories": [
+            "performance"
+          ],
+          "skipAudits": null
+        }
+      },
+      {
+        "page": "catalogue",
+        "route": "/phone-catalogue/",
+        "mode": "mobile",
+        "run": 1,
+        "score": 84,
+        "lcpMs": 3605.9519,
+        "fcpMs": 2330.9519,
+        "tbtMs": 205,
+        "cls": 0,
+        "speedIndexMs": 2628.8799779946994,
+        "ttfbMs": 453,
+        "serverResponseMs": 2,
+        "transferBytes": 426216,
+        "requests": 15,
+        "jsExecutionMs": 104.84799999999998,
+        "mainThreadMs": 1008.7680000000003,
+        "warnings": [],
+        "fetchTime": "2026-10-16T22:48:00.888Z",
+        "version": "13.5.0",
+        "settings": {
+          "output": [
+            "json"
+          ],
+          "maxWaitForFcp": 30000,
+          "maxWaitForLoad": 45000,
+          "pauseAfterFcpMs": 1000,
+          "pauseAfterLoadMs": 1000,
+          "networkQuietThresholdMs": 1000,
+          "cpuQuietThresholdMs": 1000,
+          "formFactor": "mobile",
+          "throttling": {
+            "rttMs": 150,
+            "throughputKbps": 1638.4,
+            "requestLatencyMs": 562.5,
+            "downloadThroughputKbps": 1474.5600000000002,
+            "uploadThroughputKbps": 675,
+            "cpuSlowdownMultiplier": 4
+          },
+          "throttlingMethod": "simulate",
+          "screenEmulation": {
+            "mobile": true,
+            "width": 412,
+            "height": 823,
+            "deviceScaleFactor": 1.75,
+            "disabled": false
+          },
+          "emulatedUserAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Mobile Safari/537.36",
+          "auditMode": false,
+          "gatherMode": false,
+          "clearStorageTypes": [
+            "file_systems",
+            "shader_cache",
+            "service_workers",
+            "cache_storage"
+          ],
+          "disableStorageReset": false,
+          "debugNavigation": false,
+          "channel": "cli",
+          "usePassiveGathering": false,
+          "disableFullPageScreenshot": false,
+          "skipAboutBlank": false,
+          "blankPage": "about:blank",
+          "ignoreStatusCode": false,
+          "locale": "en-US",
+          "blockedUrlPatterns": null,
+          "additionalTraceCategories": null,
+          "extraHeaders": null,
+          "precomputedLanternData": null,
+          "onlyAudits": null,
+          "onlyCategories": [
+            "performance"
+          ],
+          "skipAudits": null
+        }
+      },
+      {
+        "page": "catalogue",
+        "route": "/phone-catalogue/",
+        "mode": "desktop",
+        "run": 1,
+        "score": 99,
+        "lcpMs": 765.1861999999999,
+        "fcpMs": 507.6862,
+        "tbtMs": 21,
+        "cls": 0,
+        "speedIndexMs": 986.5528296915991,
+        "ttfbMs": 123,
+        "serverResponseMs": 1,
+        "transferBytes": 508134,
+        "requests": 18,
+        "jsExecutionMs": 23.534000000000006,
+        "mainThreadMs": 266.547,
+        "warnings": [],
+        "fetchTime": "2026-10-16T22:48:21.149Z",
+        "version": "13.5.0",
+        "settings": {
+          "output": [
+            "json"
+          ],
+          "maxWaitForFcp": 30000,
+          "maxWaitForLoad": 45000,
+          "pauseAfterFcpMs": 1000,
+          "pauseAfterLoadMs": 1000,
+          "networkQuietThresholdMs": 1000,
+          "cpuQuietThresholdMs": 1000,
+          "formFactor": "desktop",
+          "throttling": {
+            "rttMs": 40,
+            "throughputKbps": 10240,
+            "requestLatencyMs": 0,
+            "downloadThroughputKbps": 0,
+            "uploadThroughputKbps": 0,
+            "cpuSlowdownMultiplier": 1
+          },
+          "throttlingMethod": "simulate",
+          "screenEmulation": {
+            "mobile": false,
+            "width": 1350,
+            "height": 940,
+            "deviceScaleFactor": 1,
+            "disabled": false
+          },
+          "emulatedUserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36",
+          "auditMode": false,
+          "gatherMode": false,
+          "clearStorageTypes": [
+            "file_systems",
+            "shader_cache",
+            "service_workers",
+            "cache_storage"
+          ],
+          "disableStorageReset": false,
+          "debugNavigation": false,
+          "channel": "cli",
+          "usePassiveGathering": false,
+          "disableFullPageScreenshot": false,
+          "skipAboutBlank": false,
+          "blankPage": "about:blank",
+          "ignoreStatusCode": false,
+          "locale": "en-US",
+          "blockedUrlPatterns": null,
+          "additionalTraceCategories": null,
+          "extraHeaders": null,
+          "precomputedLanternData": null,
+          "onlyAudits": null,
+          "onlyCategories": [
+            "performance"
+          ],
+          "skipAudits": null
+        }
+      }
+    ]
+  }
+}

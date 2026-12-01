@@ -1,0 +1,125 @@
+{
+  "checkedAt": "2026-10-19T00:50:14.711854+00:00",
+  "requests": [
+    {
+      "helper": "server",
+      "method": "GET",
+      "http": 403
+    },
+    {
+      "helper": "server",
+      "method": "HEAD",
+      "http": 403
+    },
+    {
+      "helper": "server",
+      "method": "POST",
+      "http": 403
+    },
+    {
+      "helper": "quotation-server",
+      "method": "GET",
+      "http": 403
+    },
+    {
+      "helper": "quotation-server",
+      "method": "HEAD",
+      "http": 403
+    },
+    {
+      "helper": "quotation-server",
+      "method": "POST",
+      "http": 403
+    },
+    {
+      "helper": "booking-server",
+      "method": "GET",
+      "http": 403
+    },
+    {
+      "helper": "booking-server",
+      "method": "HEAD",
+      "http": 403
+    },
+    {
+      "helper": "booking-server",
+      "method": "POST",
+      "http": 403
+    },
+    {
+      "helper": "estimator-server",
+      "method": "GET",
+      "http": 403
+    },
+    {
+      "helper": "estimator-server",
+      "method": "HEAD",
+      "http": 403
+    },
+    {
+      "helper": "estimator-server",
+      "method": "POST",
+      "http": 403
+    },
+    {
+      "helper": "support-server",
+      "method": "GET",
+      "http": 403
+    },
+    {
+      "helper": "support-server",
+      "method": "HEAD",
+      "http": 403
+    },
+    {
+      "helper": "support-server",
+      "method": "POST",
+      "http": 403
+    },
+    {
+      "helper": "support-cleanup",
+      "method": "GET",
+      "http": 403
+    },
+    {
+      "helper": "support-cleanup",
+      "method": "HEAD",
+      "http": 403
+    },
+    {
+      "helper": "support-cleanup",
+      "method": "POST",
+      "http": 403
+    },
+    {
+      "helper": "order-server",
+      "method": "GET",
+      "http": 403
+    },
+    {
+      "helper": "order-server",
+      "method": "HEAD",
+      "http": 403
+    },
+    {
+      "helper": "order-server",
+      "method": "POST",
+      "http": 403
+    },
+    {
+      "helper": "order-cleanup",
+      "method": "GET",
+      "http": 403
+    },
+    {
+      "helper": "order-cleanup",
+      "method": "HEAD",
+      "http": 403
+    },
+    {
+      "helper": "order-cleanup",
+      "method": "POST",
+      "http": 403
+    }
+  ]
+}

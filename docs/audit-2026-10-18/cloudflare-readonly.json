@@ -1,0 +1,74 @@
+{
+  "settings": {
+    "success": true,
+    "status": 200,
+    "result": [
+      {
+        "id": "always_use_https",
+        "value": "on"
+      },
+      {
+        "id": "brotli",
+        "value": "on"
+      },
+      {
+        "id": "browser_cache_ttl",
+        "value": 14400
+      },
+      {
+        "id": "cache_level",
+        "value": "aggressive"
+      },
+      {
+        "id": "development_mode",
+        "value": "off"
+      },
+      {
+        "id": "http2",
+        "value": "on"
+      },
+      {
+        "id": "http3",
+        "value": "on"
+      },
+      {
+        "id": "rocket_loader",
+        "value": "off"
+      },
+      {
+        "id": "security_level",
+        "value": "medium"
+      },
+      {
+        "id": "ssl",
+        "value": "full"
+      }
+    ]
+  },
+  "pageRules": {
+    "success": true,
+    "status": 200,
+    "result": []
+  },
+  "rulesets": {
+    "success": true,
+    "status": 200,
+    "result": [
+      {
+        "name": "Cloudflare Normalization Ruleset",
+        "kind": "managed",
+        "phase": "http_request_sanitize"
+      },
+      {
+        "name": "Cloudflare Managed Free Ruleset",
+        "kind": "managed",
+        "phase": "http_request_firewall_managed"
+      },
+      {
+        "name": "DDoS L7 ruleset",
+        "kind": "managed",
+        "phase": "ddos_l7"
+      }
+    ]
+  }
+}

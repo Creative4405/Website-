@@ -1,0 +1,41 @@
+[
+  {
+    "title": "Starter Website Package",
+    "price": "From R2,999",
+    "term": "once-off",
+    "label": "Establish your presence",
+    "url": "/packages/website-design.html",
+    "benefits": [
+      "Up to 5 custom pages",
+      "Mobile-responsive design",
+      "Basic SEO setup",
+      "Contact form integration"
+    ]
+  },
+  {
+    "title": "4CH Starter CCTV Package",
+    "price": "From R4,999",
+    "term": "once-off",
+    "label": "Protect your premises",
+    "url": "/packages/cctv-packages.html",
+    "benefits": [
+      "4 Channel DVR/NVR system",
+      "Up to 4 CCTV cameras",
+      "Mobile phone remote viewing setup",
+      "Standard cabling and installation"
+    ]
+  },
+  {
+    "title": "Small Business IT Care",
+    "price": "From R1,499",
+    "term": "per month",
+    "label": "Support your team",
+    "url": "/packages/it-support.html",
+    "benefits": [
+      "Support for up to 5 computers/devices",
+      "Remote support",
+      "Monthly device health checks",
+      "Priority support during business hours"
+    ]
+  }
+]

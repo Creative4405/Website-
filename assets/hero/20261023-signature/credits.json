@@ -1,0 +1,555 @@
+{
+  "version": "20261023-signature1",
+  "photos": [
+    {
+      "id": "corporate",
+      "author": "imgix",
+      "source": "https://unsplash.com/photos/black-imgix-server-system-pgdaAwf6IJg",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "verifiedOn": "2026-10-23",
+      "use": "Illustrative technology photography; not FCG premises, installations, customers or portfolio work",
+      "processing": "Documented source crops, separate portrait/desktop crops, restrained colour grading and AVIF/WebP encoding; source crops exclude branding where specified",
+      "sourceCrop": [
+        0.52,
+        0,
+        1,
+        1
+      ],
+      "focal": [
+        0.65,
+        0.4
+      ],
+      "mobileFocal": [
+        0.65,
+        0.4
+      ],
+      "grade": {
+        "saturation": 0.35,
+        "contrast": 1.04,
+        "brightness": 0.94,
+        "blueTint": 0.035
+      },
+      "variants": [
+        {
+          "file": "assets/hero/20261023-signature/corporate-desktop-960.avif",
+          "width": 960,
+          "height": 540,
+          "format": "avif",
+          "bytes": 10091,
+          "sha256": "d26d385ce055f5b9f0fae80902179ff305a34b7d274bb9a95592d687a1668037"
+        },
+        {
+          "file": "assets/hero/20261023-signature/corporate-desktop-960.webp",
+          "width": 960,
+          "height": 540,
+          "format": "webp",
+          "bytes": 24110,
+          "sha256": "15a03a265c58a9ccb92cf53c7a22df605b36d1a83ddfa664c9ca9088ea933c57"
+        },
+        {
+          "file": "assets/hero/20261023-signature/corporate-desktop-1440.avif",
+          "width": 1440,
+          "height": 810,
+          "format": "avif",
+          "bytes": 18169,
+          "sha256": "4bc9386b94bc652bf1233983ea7a5ef395f9228f75b83752958f8909d3ff97a1"
+        },
+        {
+          "file": "assets/hero/20261023-signature/corporate-desktop-1440.webp",
+          "width": 1440,
+          "height": 810,
+          "format": "webp",
+          "bytes": 48486,
+          "sha256": "523eea57af0092dee08a6155ab8d268754a7e1c72c8ad7334522c8f4a9883fa3"
+        },
+        {
+          "file": "assets/hero/20261023-signature/corporate-desktop-1920.avif",
+          "width": 1920,
+          "height": 1080,
+          "format": "avif",
+          "bytes": 28800,
+          "sha256": "c9677883d97a48521501a93e9b63b18857fc54d030cada804b8f677c01bf32e0"
+        },
+        {
+          "file": "assets/hero/20261023-signature/corporate-desktop-1920.webp",
+          "width": 1920,
+          "height": 1080,
+          "format": "webp",
+          "bytes": 85120,
+          "sha256": "cdf6d33a9ee73f9eb28c535b55fa6d12b11a833c88bedaa174e6b0457f5cbe21"
+        },
+        {
+          "file": "assets/hero/20261023-signature/corporate-mobile-480.avif",
+          "width": 480,
+          "height": 640,
+          "format": "avif",
+          "bytes": 8572,
+          "sha256": "84dd628d4bc16a920a62ea0ef207cdef89e69fc94f3e03a1902ccde70b3326ff"
+        },
+        {
+          "file": "assets/hero/20261023-signature/corporate-mobile-480.webp",
+          "width": 480,
+          "height": 640,
+          "format": "webp",
+          "bytes": 20330,
+          "sha256": "07c242c89874eeacdedf990c16ab0cd4d1769c97c12e407f66acbcd19128c5b3"
+        },
+        {
+          "file": "assets/hero/20261023-signature/corporate-mobile-720.avif",
+          "width": 720,
+          "height": 960,
+          "format": "avif",
+          "bytes": 14955,
+          "sha256": "d681111cfa189bad40f09cc6c2542bcabafad8cb9c817ef08b20b12f4bb0e995"
+        },
+        {
+          "file": "assets/hero/20261023-signature/corporate-mobile-720.webp",
+          "width": 720,
+          "height": 960,
+          "format": "webp",
+          "bytes": 37452,
+          "sha256": "3ca54e911c28b4d577f73fe76146d38f8c32b13578f5e60e208ced554e42361a"
+        }
+      ]
+    },
+    {
+      "id": "website",
+      "author": "Luca Bravo",
+      "source": "https://unsplash.com/photos/turned-on-gray-laptop-computer-XJXWbfSo2f0",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "verifiedOn": "2026-10-23",
+      "use": "Illustrative technology photography; not FCG premises, installations, customers or portfolio work",
+      "processing": "Documented source crops, separate portrait/desktop crops, restrained colour grading and AVIF/WebP encoding; source crops exclude branding where specified",
+      "sourceCrop": [
+        0.08,
+        0.06,
+        1,
+        0.98
+      ],
+      "focal": [
+        0.63,
+        0.48
+      ],
+      "mobileFocal": [
+        0.63,
+        0.48
+      ],
+      "grade": {
+        "saturation": 0.55,
+        "contrast": 1.04,
+        "brightness": 0.94,
+        "blueTint": 0.035
+      },
+      "variants": [
+        {
+          "file": "assets/hero/20261023-signature/website-desktop-960.avif",
+          "width": 960,
+          "height": 540,
+          "format": "avif",
+          "bytes": 14944,
+          "sha256": "8b6192bf7833f916c239c2991d843514ff99c1a7a1404b078af431f3936e6d39"
+        },
+        {
+          "file": "assets/hero/20261023-signature/website-desktop-960.webp",
+          "width": 960,
+          "height": 540,
+          "format": "webp",
+          "bytes": 31366,
+          "sha256": "6f4a37927f90b72495e91ae88ad18fc2661202f179bfa8db5ea93c9e1f22b07e"
+        },
+        {
+          "file": "assets/hero/20261023-signature/website-desktop-1440.avif",
+          "width": 1440,
+          "height": 810,
+          "format": "avif",
+          "bytes": 27008,
+          "sha256": "5c45d9039a5a59e70d43c3ab818327b824d1bbe1d908e5e2af7b5a92316327a9"
+        },
+        {
+          "file": "assets/hero/20261023-signature/website-desktop-1440.webp",
+          "width": 1440,
+          "height": 810,
+          "format": "webp",
+          "bytes": 55308,
+          "sha256": "8f3121c837dac35e6f8cfd53db4404d07b9162df79d682d2b84d95c83e363636"
+        },
+        {
+          "file": "assets/hero/20261023-signature/website-desktop-1920.avif",
+          "width": 1920,
+          "height": 1080,
+          "format": "avif",
+          "bytes": 40272,
+          "sha256": "0ff6230745f2ca65b918072ff1c6fc1eb52ba7f08a9f4983110a42745bd91381"
+        },
+        {
+          "file": "assets/hero/20261023-signature/website-desktop-1920.webp",
+          "width": 1920,
+          "height": 1080,
+          "format": "webp",
+          "bytes": 81050,
+          "sha256": "7a16122a00d9d4d480c6dbb0de9699f1d3aa572bb102c9c40fe92d5fb1f75ba8"
+        },
+        {
+          "file": "assets/hero/20261023-signature/website-mobile-480.avif",
+          "width": 480,
+          "height": 640,
+          "format": "avif",
+          "bytes": 10311,
+          "sha256": "0cf272fa9560bde70f1a07b56e8d2eb4e4b0c0accaa8077dcf93d4861fb2c3e8"
+        },
+        {
+          "file": "assets/hero/20261023-signature/website-mobile-480.webp",
+          "width": 480,
+          "height": 640,
+          "format": "webp",
+          "bytes": 21530,
+          "sha256": "e7499642a0b05dc6eb40bc3650d0f15331b0a26d95e4fc86e2167d3655e9867b"
+        },
+        {
+          "file": "assets/hero/20261023-signature/website-mobile-720.avif",
+          "width": 720,
+          "height": 960,
+          "format": "avif",
+          "bytes": 18697,
+          "sha256": "a7500b7801ae14e35e0acafa36bc48e5ada8c3ac245fb72a32fe66c694eb749c"
+        },
+        {
+          "file": "assets/hero/20261023-signature/website-mobile-720.webp",
+          "width": 720,
+          "height": 960,
+          "format": "webp",
+          "bytes": 39232,
+          "sha256": "51e999f526da90ed6d59330edf7f0b9387cef05f819beeff852f70f0b55edc1d"
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "author": "odalv",
+      "source": "https://unsplash.com/photos/a-security-camera-attached-to-the-side-of-a-building-UN6FJNMYCzo",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "verifiedOn": "2026-10-23",
+      "use": "Illustrative technology photography; not FCG premises, installations, customers or portfolio work",
+      "processing": "Documented source crops, separate portrait/desktop crops, restrained colour grading and AVIF/WebP encoding; source crops exclude branding where specified",
+      "sourceCrop": null,
+      "focal": [
+        0.55,
+        0.38
+      ],
+      "mobileFocal": [
+        0.55,
+        0.38
+      ],
+      "grade": {
+        "saturation": 0.55,
+        "contrast": 1.04,
+        "brightness": 0.94,
+        "blueTint": 0.035
+      },
+      "variants": [
+        {
+          "file": "assets/hero/20261023-signature/security-desktop-960.avif",
+          "width": 960,
+          "height": 540,
+          "format": "avif",
+          "bytes": 24112,
+          "sha256": "e6f868b143409000ad68e45a6759fe3af8c9c3ae840efd323962f0523b093b0f"
+        },
+        {
+          "file": "assets/hero/20261023-signature/security-desktop-960.webp",
+          "width": 960,
+          "height": 540,
+          "format": "webp",
+          "bytes": 74092,
+          "sha256": "0da9a20b8a3af4129ad24ff14f100b2317ecce32c3f194dd2d68a54c3132164e"
+        },
+        {
+          "file": "assets/hero/20261023-signature/security-desktop-1440.avif",
+          "width": 1440,
+          "height": 810,
+          "format": "avif",
+          "bytes": 61959,
+          "sha256": "1b0b375d321570c53c43b70dcee2755cc92e330df2320cfc1a8501ec7f084f8b"
+        },
+        {
+          "file": "assets/hero/20261023-signature/security-desktop-1440.webp",
+          "width": 1440,
+          "height": 810,
+          "format": "webp",
+          "bytes": 194534,
+          "sha256": "b82c98a926536b13b604f82dbe4bf8fa54071d9412010d379f4ec870b4ece102"
+        },
+        {
+          "file": "assets/hero/20261023-signature/security-desktop-1920.avif",
+          "width": 1920,
+          "height": 1080,
+          "format": "avif",
+          "bytes": 117533,
+          "sha256": "6341979ccbb374cf90afe0f5d7d6ac7fcc252f2d88fd00949f3c88c784daad5e"
+        },
+        {
+          "file": "assets/hero/20261023-signature/security-desktop-1920.webp",
+          "width": 1920,
+          "height": 1080,
+          "format": "webp",
+          "bytes": 360148,
+          "sha256": "df6e41d32a08ff55694f0c2853f8e4cb9346f047bc2348d3713a7d471404c276"
+        },
+        {
+          "file": "assets/hero/20261023-signature/security-mobile-480.avif",
+          "width": 480,
+          "height": 640,
+          "format": "avif",
+          "bytes": 13886,
+          "sha256": "71384e4a827dc0060c5519a3d066114be9d21d904e07c731f4ed1ea69ad0403a"
+        },
+        {
+          "file": "assets/hero/20261023-signature/security-mobile-480.webp",
+          "width": 480,
+          "height": 640,
+          "format": "webp",
+          "bytes": 42700,
+          "sha256": "ae65d2f4e6ba89feca93931824974d23668dd1022e17a5fbf1a5ad07787b46cc"
+        },
+        {
+          "file": "assets/hero/20261023-signature/security-mobile-720.avif",
+          "width": 720,
+          "height": 960,
+          "format": "avif",
+          "bytes": 35734,
+          "sha256": "351e68cfcf703b42a8958047ebfea4287ac1f236c829f1f81fbcf901316ff8f3"
+        },
+        {
+          "file": "assets/hero/20261023-signature/security-mobile-720.webp",
+          "width": 720,
+          "height": 960,
+          "format": "webp",
+          "bytes": 111966,
+          "sha256": "f28548f4a69106c101562cf692d985594de139c996ae1b62c6449b441ed85509"
+        }
+      ]
+    },
+    {
+      "id": "network",
+      "author": "Albert Stoynov",
+      "source": "https://unsplash.com/photos/a-close-up-of-a-network-with-wires-connected-to-it-dyUp7WPu5q4",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "verifiedOn": "2026-10-23",
+      "use": "Illustrative technology photography; not FCG premises, installations, customers or portfolio work",
+      "processing": "Documented source crops, separate portrait/desktop crops, restrained colour grading and AVIF/WebP encoding; source crops exclude branding where specified",
+      "sourceCrop": [
+        0,
+        0.1,
+        0.55,
+        0.85
+      ],
+      "focal": [
+        0.55,
+        0.46
+      ],
+      "mobileFocal": [
+        0.55,
+        0.46
+      ],
+      "grade": {
+        "saturation": 0.3,
+        "contrast": 1.04,
+        "brightness": 0.94,
+        "blueTint": 0.035
+      },
+      "variants": [
+        {
+          "file": "assets/hero/20261023-signature/network-desktop-960.avif",
+          "width": 960,
+          "height": 540,
+          "format": "avif",
+          "bytes": 8192,
+          "sha256": "b2e9d2625528d3f2078966837f31f3d6f096aded12553da48abbf59339297b05"
+        },
+        {
+          "file": "assets/hero/20261023-signature/network-desktop-960.webp",
+          "width": 960,
+          "height": 540,
+          "format": "webp",
+          "bytes": 17308,
+          "sha256": "0bd4a71a3da9a965090b702cbdb69a669f0684c74fe8d1f10f330e81f212e761"
+        },
+        {
+          "file": "assets/hero/20261023-signature/network-desktop-1440.avif",
+          "width": 1440,
+          "height": 810,
+          "format": "avif",
+          "bytes": 15836,
+          "sha256": "3d5681956a2c46e2036c574cd344179b6339fd39e76fde7ebe9d0d46040a60ad"
+        },
+        {
+          "file": "assets/hero/20261023-signature/network-desktop-1440.webp",
+          "width": 1440,
+          "height": 810,
+          "format": "webp",
+          "bytes": 33144,
+          "sha256": "122577fe90c0c5fdf445c73eb5a78f5aa9321ccdca30b03716cdea978ebfc08c"
+        },
+        {
+          "file": "assets/hero/20261023-signature/network-desktop-1920.avif",
+          "width": 1920,
+          "height": 1080,
+          "format": "avif",
+          "bytes": 30658,
+          "sha256": "9fdb94939a2a0f88638b75f59c1c5204941ccca99af3c510e3dee911e4bcf6f6"
+        },
+        {
+          "file": "assets/hero/20261023-signature/network-desktop-1920.webp",
+          "width": 1920,
+          "height": 1080,
+          "format": "webp",
+          "bytes": 55752,
+          "sha256": "f42bb307a2392b5403702a762606af60fbda12d34ccd22c342798ece7cafa0ae"
+        },
+        {
+          "file": "assets/hero/20261023-signature/network-mobile-480.avif",
+          "width": 480,
+          "height": 640,
+          "format": "avif",
+          "bytes": 5060,
+          "sha256": "18b99f5665d6adce9c00aeacdb3987ff0cb8cfeb504a1376dfe0543c7b1ef763"
+        },
+        {
+          "file": "assets/hero/20261023-signature/network-mobile-480.webp",
+          "width": 480,
+          "height": 640,
+          "format": "webp",
+          "bytes": 10196,
+          "sha256": "e478341024c258c330cc8a6fff2b65b0c87fb8395e7210e7e4a2fc62f01e274d"
+        },
+        {
+          "file": "assets/hero/20261023-signature/network-mobile-720.avif",
+          "width": 720,
+          "height": 960,
+          "format": "avif",
+          "bytes": 8680,
+          "sha256": "ba3b6c899c32ec62d6265d88d55ae1af56160d373406cd3613a9527235311dd3"
+        },
+        {
+          "file": "assets/hero/20261023-signature/network-mobile-720.webp",
+          "width": 720,
+          "height": 960,
+          "format": "webp",
+          "bytes": 18368,
+          "sha256": "82d53de5b6dc83df006125f287cd1e7d6589621642e956d82e402b55baa03ff5"
+        }
+      ]
+    },
+    {
+      "id": "cloud",
+      "author": "Taylor Vick",
+      "source": "https://unsplash.com/photos/cable-network-M5tzZtFCOfs",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "verifiedOn": "2026-10-23",
+      "use": "Illustrative technology photography; not FCG premises, installations, customers or portfolio work",
+      "processing": "Documented source crops, separate portrait/desktop crops, restrained colour grading and AVIF/WebP encoding; source crops exclude branding where specified",
+      "sourceCrop": null,
+      "focal": [
+        0.65,
+        0.5
+      ],
+      "mobileFocal": [
+        0.65,
+        0.5
+      ],
+      "grade": {
+        "saturation": 0.55,
+        "contrast": 1.04,
+        "brightness": 0.94,
+        "blueTint": 0.035
+      },
+      "variants": [
+        {
+          "file": "assets/hero/20261023-signature/cloud-desktop-960.avif",
+          "width": 960,
+          "height": 540,
+          "format": "avif",
+          "bytes": 27244,
+          "sha256": "1968761ea4f5182428543d878bd964e6ac88938fe0cdca46d1016962cb729aec"
+        },
+        {
+          "file": "assets/hero/20261023-signature/cloud-desktop-960.webp",
+          "width": 960,
+          "height": 540,
+          "format": "webp",
+          "bytes": 67112,
+          "sha256": "d94786dbc16b718c4daeeefd0b37c87616c16de86c5723115671456487a825fb"
+        },
+        {
+          "file": "assets/hero/20261023-signature/cloud-desktop-1440.avif",
+          "width": 1440,
+          "height": 810,
+          "format": "avif",
+          "bytes": 58145,
+          "sha256": "af67a7d24dae87e74865d538391e7157b4e0af235c436980433bdda48706c8e4"
+        },
+        {
+          "file": "assets/hero/20261023-signature/cloud-desktop-1440.webp",
+          "width": 1440,
+          "height": 810,
+          "format": "webp",
+          "bytes": 146120,
+          "sha256": "2150efecd13970cabdd1017cd89cef979a81ead97386d2f7cfcb62cce0e28bbc"
+        },
+        {
+          "file": "assets/hero/20261023-signature/cloud-desktop-1920.avif",
+          "width": 1920,
+          "height": 1080,
+          "format": "avif",
+          "bytes": 99803,
+          "sha256": "a3e4f395f812ca295029907ab708035efc7ff8118bcc6a80faff323327fc2b05"
+        },
+        {
+          "file": "assets/hero/20261023-signature/cloud-desktop-1920.webp",
+          "width": 1920,
+          "height": 1080,
+          "format": "webp",
+          "bytes": 237006,
+          "sha256": "f2280ff3cf7b1d2994016fd999c35fe8cae0a29fcbf075f54b007e0811da8b2b"
+        },
+        {
+          "file": "assets/hero/20261023-signature/cloud-mobile-480.avif",
+          "width": 480,
+          "height": 640,
+          "format": "avif",
+          "bytes": 20219,
+          "sha256": "78adc4bff91efa5400b0740fde6e532714eceac40078dd8a8edc51791a0705fa"
+        },
+        {
+          "file": "assets/hero/20261023-signature/cloud-mobile-480.webp",
+          "width": 480,
+          "height": 640,
+          "format": "webp",
+          "bytes": 49842,
+          "sha256": "c0bbcb418de2837d76329f4ebe824cfc35821c7a097951951fa9e820fe132347"
+        },
+        {
+          "file": "assets/hero/20261023-signature/cloud-mobile-720.avif",
+          "width": 720,
+          "height": 960,
+          "format": "avif",
+          "bytes": 41317,
+          "sha256": "238a97442c6b4d1f00c9153a807eb18085ae59c7f9aca46e8e33347f98e6de55"
+        },
+        {
+          "file": "assets/hero/20261023-signature/cloud-mobile-720.webp",
+          "width": 720,
+          "height": 960,
+          "format": "webp",
+          "bytes": 103794,
+          "sha256": "ba61a501dfcfe47381d956589bf415cb0b8b65324f8982cc67b9c814b2d0741d"
+        }
+      ]
+    }
+  ]
+}

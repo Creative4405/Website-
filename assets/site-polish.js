@@ -1,3 +1,15 @@
+// Load the sales assistant on public pages. Knowledge and UI code load on first open.
+(() => {
+  if (/^\/(?:portal|fcgportal|auth)(?:\/|$)/i.test(location.pathname)) return;
+  const script = document.createElement('script');
+  script.src = '/chatbot/loader.js?v=20261020-managed1';
+  script.defer = true;
+  document.head.append(script);
+  if (new URLSearchParams(location.search).get('fcg-perf') === '1') {
+    import('/assets/performance-monitor.mjs?v=20261019-reviews1').catch(() => {});
+  }
+})();
+
 (function(){
   const dropdowns = Array.from(document.querySelectorAll('.pkg-nav'));
   if (!dropdowns.length) return;
@@ -80,7 +92,10 @@
 (function(){
   const root = document.documentElement;
   const syncThemeAttribute = () => {
-    root.setAttribute('data-theme', root.classList.contains('light') ? 'light' : 'dark');
+    const theme = root.classList.contains('light') ? 'light' : 'dark';
+    // The head already sets this. Avoid invalidating theme styles for an
+    // unchanged value, including unrelated root class changes such as dialogs.
+    if (root.getAttribute('data-theme') !== theme) root.setAttribute('data-theme', theme);
   };
 
   syncThemeAttribute();
@@ -186,10 +201,10 @@
 
   let focusTimer;
   const setMenuState = (isOpen, focusItem) => {
+    if (widget.classList.contains('is-open') === isOpen && !focusItem) return;
     clearTimeout(focusTimer);
     widget.classList.toggle('is-open', isOpen);
-    main.setAttribute('aria-expanded','false');
-    if (isOpen) main.setAttribute('aria-expanded', 'true');
+    main.setAttribute('aria-expanded', String(isOpen));
     menu.setAttribute('aria-hidden', isOpen ? 'false' : 'true');
     items.forEach((item) => item.setAttribute('tabindex', isOpen ? '0' : '-1'));
     if (isOpen && focusItem) {
@@ -288,6 +303,10 @@
     });
   });
 
-  syncBackToTop();
+  // Reading scrollY immediately after appending the widget forced a full-page
+  // synchronous layout. Read in the next frame, after normal startup batching.
+  // pageshow also handles restored scroll positions and the back/forward cache.
+  window.addEventListener('pageshow', onScroll);
+  onScroll();
 })();
 /* end FCG widget JS */

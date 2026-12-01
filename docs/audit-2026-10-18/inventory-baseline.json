@@ -1,0 +1,437 @@
+{
+  "pages": [
+    {
+      "route": "/about/coverage/",
+      "anchors": 79,
+      "buttons": 2,
+      "forms": []
+    },
+    {
+      "route": "/about/",
+      "anchors": 89,
+      "buttons": 9,
+      "forms": []
+    },
+    {
+      "route": "/book-consultation/",
+      "anchors": 81,
+      "buttons": 5,
+      "forms": [
+        {
+          "id": "booking-form",
+          "class": "bk-form",
+          "action": "/chatbot/api.php",
+          "method": "post",
+          "novalidate": null
+        }
+      ]
+    },
+    {
+      "route": "/contact/",
+      "anchors": 87,
+      "buttons": 2,
+      "forms": []
+    },
+    {
+      "route": "/cookie-policy/",
+      "anchors": 83,
+      "buttons": 2,
+      "forms": []
+    },
+    {
+      "route": "/faq/",
+      "anchors": 77,
+      "buttons": 2,
+      "forms": []
+    },
+    {
+      "route": "/",
+      "anchors": 111,
+      "buttons": 3,
+      "forms": [
+        {
+          "class": "cf",
+          "id": "cf",
+          "action": "https://formsubmit.co/info@futurecreativegroup.co.za",
+          "method": "POST"
+        }
+      ]
+    },
+    {
+      "route": "/packages/access-control-intercom.html",
+      "anchors": 97,
+      "buttons": 2,
+      "forms": []
+    },
+    {
+      "route": "/packages/cctv-packages.html",
+      "anchors": 110,
+      "buttons": 2,
+      "forms": []
+    },
+    {
+      "route": "/packages/digital-marketing.html",
+      "anchors": 93,
+      "buttons": 2,
+      "forms": []
+    },
+    {
+      "route": "/packages/email-hosting.html",
+      "anchors": 88,
+      "buttons": 2,
+      "forms": []
+    },
+    {
+      "route": "/packages/fanvil-voip-devices.html",
+      "anchors": 84,
+      "buttons": 2,
+      "forms": []
+    },
+    {
+      "route": "/packages/graphic-design.html",
+      "anchors": 97,
+      "buttons": 2,
+      "forms": []
+    },
+    {
+      "route": "/packages/it-support.html",
+      "anchors": 97,
+      "buttons": 2,
+      "forms": []
+    },
+    {
+      "route": "/packages/networking-wifi.html",
+      "anchors": 97,
+      "buttons": 2,
+      "forms": []
+    },
+    {
+      "route": "/packages/voip-packages.html",
+      "anchors": 106,
+      "buttons": 2,
+      "forms": []
+    },
+    {
+      "route": "/packages/website-design.html",
+      "anchors": 98,
+      "buttons": 2,
+      "forms": []
+    },
+    {
+      "route": "/packages/website-hosting.html",
+      "anchors": 88,
+      "buttons": 2,
+      "forms": []
+    },
+    {
+      "route": "/packages/website-redesign.html",
+      "anchors": 98,
+      "buttons": 2,
+      "forms": []
+    },
+    {
+      "route": "/packages.html",
+      "anchors": 93,
+      "buttons": 2,
+      "forms": []
+    },
+    {
+      "route": "/paia/",
+      "anchors": 95,
+      "buttons": 2,
+      "forms": []
+    },
+    {
+      "route": "/phone-catalogue/",
+      "anchors": 90,
+      "buttons": 17,
+      "forms": [
+        {
+          "class": "quote-form",
+          "id": "quote-form",
+          "novalidate": null
+        }
+      ]
+    },
+    {
+      "route": "/portal-acceptable-use/",
+      "anchors": 85,
+      "buttons": 2,
+      "forms": []
+    },
+    {
+      "route": "/price-estimator/",
+      "anchors": 80,
+      "buttons": 10,
+      "forms": []
+    },
+    {
+      "route": "/pricing/",
+      "anchors": 92,
+      "buttons": 2,
+      "forms": []
+    },
+    {
+      "route": "/privacy/",
+      "anchors": 95,
+      "buttons": 2,
+      "forms": []
+    },
+    {
+      "route": "/projects/cm-alarm-security/",
+      "anchors": 94,
+      "buttons": 5,
+      "forms": []
+    },
+    {
+      "route": "/projects/fcg-cloud/",
+      "anchors": 93,
+      "buttons": 5,
+      "forms": []
+    },
+    {
+      "route": "/projects/",
+      "anchors": 111,
+      "buttons": 8,
+      "forms": []
+    },
+    {
+      "route": "/projects/muhluri-bee-holdings/",
+      "anchors": 94,
+      "buttons": 5,
+      "forms": []
+    },
+    {
+      "route": "/projects/ntsako-innovative/",
+      "anchors": 94,
+      "buttons": 5,
+      "forms": []
+    },
+    {
+      "route": "/projects/sk-view-supplier/",
+      "anchors": 93,
+      "buttons": 5,
+      "forms": []
+    },
+    {
+      "route": "/projects/xikalichani-brands/",
+      "anchors": 93,
+      "buttons": 5,
+      "forms": []
+    },
+    {
+      "route": "/remote-support/",
+      "anchors": 88,
+      "buttons": 3,
+      "forms": [
+        {
+          "id": "support-form",
+          "class": "rs-form",
+          "action": "/chatbot/api.php",
+          "method": "post",
+          "novalidate": null
+        }
+      ]
+    },
+    {
+      "route": "/service-terms/",
+      "anchors": 91,
+      "buttons": 2,
+      "forms": []
+    },
+    {
+      "route": "/services/branding-digital/",
+      "anchors": 95,
+      "buttons": 2,
+      "forms": []
+    },
+    {
+      "route": "/services/cloud-hosting/",
+      "anchors": 93,
+      "buttons": 2,
+      "forms": []
+    },
+    {
+      "route": "/services/",
+      "anchors": 87,
+      "buttons": 2,
+      "forms": []
+    },
+    {
+      "route": "/services/it-support/",
+      "anchors": 89,
+      "buttons": 2,
+      "forms": []
+    },
+    {
+      "route": "/services/networking/",
+      "anchors": 87,
+      "buttons": 2,
+      "forms": []
+    },
+    {
+      "route": "/services/security/",
+      "anchors": 89,
+      "buttons": 2,
+      "forms": []
+    },
+    {
+      "route": "/services/voip/",
+      "anchors": 102,
+      "buttons": 2,
+      "forms": []
+    },
+    {
+      "route": "/services/website-development/",
+      "anchors": 95,
+      "buttons": 2,
+      "forms": []
+    },
+    {
+      "route": "/thankyou.html",
+      "anchors": 15,
+      "buttons": 0,
+      "forms": []
+    },
+    {
+      "route": "/voip-signup.html",
+      "anchors": 80,
+      "buttons": 14,
+      "forms": [
+        {
+          "id": "voipSubmitForm",
+          "action": "https://formsubmit.co/sales@futurecreativegroup.co.za",
+          "method": "POST",
+          "enctype": "multipart/form-data",
+          "style": "display:none"
+        }
+      ]
+    },
+    {
+      "route": "/warranty-returns/",
+      "anchors": 85,
+      "buttons": 2,
+      "forms": []
+    },
+    {
+      "route": "/website-terms/",
+      "anchors": 85,
+      "buttons": 2,
+      "forms": []
+    }
+  ],
+  "issues": [
+    {
+      "route": "/thankyou.html",
+      "issue": "missing file",
+      "target": "https://futurecreativegroup.co.za"
+    },
+    {
+      "route": "/voip-signup.html",
+      "issue": "missing file",
+      "target": "https://futurecreativegroup.co.za"
+    }
+  ],
+  "externalLinks": {
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20enquire%20about%20your%20services.": 13,
+    "https://www.facebook.com/CreativeeTech01": 46,
+    "https://www.instagram.com/future_creative_group": 46,
+    "https://x.com/creativee_intel": 46,
+    "https://www.tiktok.com/@future.creative.group": 46,
+    "https://fcgcloud.co.za/": 56,
+    "https://www.google.com/search?q=Future+Creative+Group+Pty+Ltd+Google+Reviews": 1,
+    "https://www.google.com/search?q=Future+Creative+Group+Pty+Ltd+leave+a+review": 1,
+    "https://wa.me/27638095519": 2,
+    "https://cmalarmsecurity.co.za/": 9,
+    "https://muhluribeeholdings.co.za/": 9,
+    "https://sk-viewsupplier.co.za/": 3,
+    "https://www.xikalichanibrands.co.za/": 4,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20Basic%20Intercom%20Installation.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20a%20Video%20Intercom%20Solution.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20Biometric%20Access%20Control%20Setup.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20RFID/Card%20Access%20Control.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20a%20Business%20Access%20Control%20System.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20an%20Estate%20or%20Commercial%20Entry%20Solution.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20Access%20Control%20and%20Intercom%20Systems.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20enquire%20about%20your%20business%20technology%20packages.": 13,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%204CH%20Starter%20CCTV%20Package.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%208CH%20Business%20CCTV%20Package.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%2016CH%20Advanced%20CCTV%20Package.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%2032CH%20Enterprise%20CCTV%20Package.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20CCTV%20Once-Off%20Maintenance.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20CCTV%20Monthly%20Maintenance%20Plan.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20Hikvision%204MP%20Solar%204G%20PT%20Security%20Camera.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20Optional%20CCTV%20Monitor%20Add-Ons.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20CCTV%20Installation%20Packages.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20the%20Starter%20Marketing%20Package.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20the%20Business%20Marketing%20Package.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20the%20Professional%20Marketing%20Package.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20the%20Premium%20Marketing%20Package.": 1,
+    "https://fcgcloud.co.za/email-hosting": 11,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20Digital%20Marketing%20Packages.": 1,
+    "https://fcgcloud.co.za/domains": 4,
+    "https://fcgcloud.co.za/client-login": 2,
+    "https://fcgcloud.co.za/hosting": 9,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20Fanvil%20VoIP%20devices.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20a%20Logo%20Design%20Package.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20a%20Starter%20Brand%20Kit.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20Company%20Profile%20Design.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20a%20Social%20Media%20Design%20Pack.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20a%20Business%20Stationery%20Package.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20Monthly%20Design%20Support.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20Graphic%20Design%20Services.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20Once-Off%20IT%20Support.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20the%20Remote%20IT%20Support%20Package.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20Small%20Business%20IT%20Care.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20Business%20IT%20Maintenance.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20Professional%20Managed%20IT%20Support.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20Enterprise%20IT%20Support.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20IT%20Support%20and%20Maintenance%20Packages.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20a%20Basic%20Network%20Call-Out.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20a%20Starter%20Wi-Fi%20Setup.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20Business%20Office%20Network%20Setup.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20Structured%20Cabling%20Installation.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20a%20Business%20Wi-Fi%20Coverage%20Package.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20an%20Enterprise%20Network%20Solution.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20Networking%20and%20Wi-Fi%20Installation.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20VoIP%20Line%20Usage%20Based.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20Unlimited%20VoIP%20Line%20Lite.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20Unlimited%20VoIP%20Line%20Premium.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20VoIP%20SIP%20Trunk%20Usage%20Based.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20Unlimited%20VoIP%20SIP%20Trunk%204%20Channel.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20Unlimited%20VoIP%20SIP%20Trunk%208%20Channels.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20Unlimited%20VoIP%20SIP%20Trunk%2016%20Channels.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20Hosted%20Switchboard%20/%20Cloud%20PBX.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20a%20Toll-Free%20Number.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20Number%20Porting.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20VoIP%20and%20Landline%20Packages.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20Starter%20Website%20Package.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20Business%20Website%20Package.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20Advanced%20Website%20Package.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20E-Commerce%20Website%20Package.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20Website%20Design%20Packages.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20a%20Basic%20Website%20Refresh.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20a%20Professional%20Website%20Redesign.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20an%20Advanced%20Website%20Upgrade.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20Website%20Rescue%20and%20Fix%20support.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20Website%20Redesign%20Packages.": 1,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20business%20technology%20packages.": 1,
+    "https://inforegulator.org.za/paia-forms/": 2,
+    "https://inforegulator.org.za/wp-content/uploads/2020/07/InfoRegSA-PAIA-Form02-Reg7.pdf": 1,
+    "https://www.justice.gov.za/paia/paia.htm": 1,
+    "https://inforegulator.org.za/": 2,
+    "https://eservices.inforegulator.org.za/": 2,
+    "https://wa.me/27638095519?text=Hi%20Future%20Creative%20Group%2C%20I%20would%20like%20to%20request%20a%20quotation%20for%20Fanvil%20VoIP%20phones.": 1,
+    "https://ntsakoinnovative.co.za/": 3,
+    "https://www.ultraviewer.net/en/download.html": 1,
+    "https://www.ultraviewer.net/en/faq.html": 1,
+    "https://support.anydesk.com/docs/how-does-the-anydesk-licensing-model-work": 1,
+    "https://portal.fcgcloud.co.za/": 1,
+    "https://wa.me/message/H6WAVI5AGCTGO1": 1
+  },
+  "counts": {
+    "protected_link": 140,
+    "tel": 51,
+    "mailto": 176
+  }
+}

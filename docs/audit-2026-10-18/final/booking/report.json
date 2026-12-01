@@ -1,0 +1,11 @@
+{
+  "checks": [
+    "All five booking types; website consultation, telephone contact, CCTV address and networking survey; shared quote/booking endpoint and independent review tokens; two emails per opted-in request; reference stability and duplicate suppression",
+    "Today accepted and past/impossible dates rejected in Johannesburg time; address and dynamic field validation; acknowledgement opt-out and acknowledgement failure independent of sales; safe SMTP retry and uncertain-send suppression; CSRF, spam, injection and hash-only state",
+    "Browser: multi-service review/edit/cancel/submit, references, SMTP retry UI, request cards after success, type-specific fields, invalid email, assistant CCTV/location prefill and editing, 320/390/768/1440 layouts, Android/iPhone emulation and dark/light/review accessibility",
+    "Rate limits and clean PHP diagnostics"
+  ],
+  "smtpFixtureMessages": 22,
+  "productionDeployed": false,
+  "hardwarePhonesTested": false
+}

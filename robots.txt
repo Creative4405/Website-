@@ -1,4 +1,11 @@
 User-agent: *
 Allow: /
+Disallow: /src/
+Disallow: /scripts/
+Disallow: /docs/
+Disallow: /chatbot/api.php
+
+# Public CSS, JavaScript, images and assistant knowledge remain crawlable.
+# Portal/auth responses use noindex headers; authentication protects private data.
 
 Sitemap: https://www.futurecreativegroup.co.za/sitemap.xml

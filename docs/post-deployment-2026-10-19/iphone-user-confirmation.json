@@ -1,0 +1,20 @@
+{
+  "recordedAtSAST": "2026-10-19T06:51:29.353603+02:00",
+  "status": "PASS - user-confirmed",
+  "source": "Owner response to the requested physical iPhone Safari checklist",
+  "response": "all working",
+  "checksReportedWorking": [
+    "Mobile menu",
+    "Theme toggle",
+    "Basket add, edit and remove",
+    "Order checkout through review",
+    "Consultation date input",
+    "Support attachment picker"
+  ],
+  "requestedSubmissionBoundary": "Review/picker checks only; no new submissions requested",
+  "iphoneModel": null,
+  "iosVersion": null,
+  "failures": "None reported",
+  "limitations": "User-reported functional check; model and iOS version not supplied. No independent device capture.",
+  "androidStatus": "NOT TESTED - hardware unavailable"
+}

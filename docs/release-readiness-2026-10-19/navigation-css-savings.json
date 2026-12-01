@@ -1,0 +1,144 @@
+{
+  "changedPages": 23,
+  "perPageCssSavings": [
+    {
+      "file": "contact/index.html",
+      "beforeCssBytes": 120999,
+      "candidateCssBytes": 108127,
+      "savedBytes": 12872
+    },
+    {
+      "file": "cookie-policy/index.html",
+      "beforeCssBytes": 121918,
+      "candidateCssBytes": 109046,
+      "savedBytes": 12872
+    },
+    {
+      "file": "packages/access-control-intercom.html",
+      "beforeCssBytes": 118017,
+      "candidateCssBytes": 105145,
+      "savedBytes": 12872
+    },
+    {
+      "file": "packages/cctv-packages.html",
+      "beforeCssBytes": 118017,
+      "candidateCssBytes": 105145,
+      "savedBytes": 12872
+    },
+    {
+      "file": "packages/digital-marketing.html",
+      "beforeCssBytes": 118017,
+      "candidateCssBytes": 105145,
+      "savedBytes": 12872
+    },
+    {
+      "file": "packages/email-hosting.html",
+      "beforeCssBytes": 118017,
+      "candidateCssBytes": 105145,
+      "savedBytes": 12872
+    },
+    {
+      "file": "packages/fanvil-voip-devices.html",
+      "beforeCssBytes": 118017,
+      "candidateCssBytes": 105145,
+      "savedBytes": 12872
+    },
+    {
+      "file": "packages/graphic-design.html",
+      "beforeCssBytes": 118017,
+      "candidateCssBytes": 105145,
+      "savedBytes": 12872
+    },
+    {
+      "file": "packages/it-support.html",
+      "beforeCssBytes": 118017,
+      "candidateCssBytes": 105145,
+      "savedBytes": 12872
+    },
+    {
+      "file": "packages/networking-wifi.html",
+      "beforeCssBytes": 118017,
+      "candidateCssBytes": 105145,
+      "savedBytes": 12872
+    },
+    {
+      "file": "packages/voip-packages.html",
+      "beforeCssBytes": 118017,
+      "candidateCssBytes": 105145,
+      "savedBytes": 12872
+    },
+    {
+      "file": "packages/website-design.html",
+      "beforeCssBytes": 118017,
+      "candidateCssBytes": 105145,
+      "savedBytes": 12872
+    },
+    {
+      "file": "packages/website-hosting.html",
+      "beforeCssBytes": 118017,
+      "candidateCssBytes": 105145,
+      "savedBytes": 12872
+    },
+    {
+      "file": "packages/website-redesign.html",
+      "beforeCssBytes": 118017,
+      "candidateCssBytes": 105145,
+      "savedBytes": 12872
+    },
+    {
+      "file": "packages.html",
+      "beforeCssBytes": 118017,
+      "candidateCssBytes": 105145,
+      "savedBytes": 12872
+    },
+    {
+      "file": "paia/index.html",
+      "beforeCssBytes": 121918,
+      "candidateCssBytes": 109046,
+      "savedBytes": 12872
+    },
+    {
+      "file": "phone-catalogue/index.html",
+      "beforeCssBytes": 99781,
+      "candidateCssBytes": 86909,
+      "savedBytes": 12872
+    },
+    {
+      "file": "portal-acceptable-use/index.html",
+      "beforeCssBytes": 121918,
+      "candidateCssBytes": 109046,
+      "savedBytes": 12872
+    },
+    {
+      "file": "privacy/index.html",
+      "beforeCssBytes": 121918,
+      "candidateCssBytes": 109046,
+      "savedBytes": 12872
+    },
+    {
+      "file": "service-terms/index.html",
+      "beforeCssBytes": 121918,
+      "candidateCssBytes": 109046,
+      "savedBytes": 12872
+    },
+    {
+      "file": "voip-signup.html",
+      "beforeCssBytes": 101414,
+      "candidateCssBytes": 88542,
+      "savedBytes": 12872
+    },
+    {
+      "file": "warranty-returns/index.html",
+      "beforeCssBytes": 121918,
+      "candidateCssBytes": 109046,
+      "savedBytes": 12872
+    },
+    {
+      "file": "website-terms/index.html",
+      "beforeCssBytes": 121918,
+      "candidateCssBytes": 109046,
+      "savedBytes": 12872
+    }
+  ],
+  "notes": "CSS byte counts; does not establish production timing or LCP changes. Homepage CSS bytes are unchanged and its loading strategy is recorded separately."
+}

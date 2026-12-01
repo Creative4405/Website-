@@ -1,0 +1,24 @@
+{
+  "checkedAt": "2026-10-18T23:08:41.846494+00:00",
+  "method": "Public DNS resolution only; no changes",
+  "results": [
+    {
+      "hostname": "fcgcloud.co.za",
+      "resolvedIPv4": [
+        "102.208.231.35"
+      ]
+    },
+    {
+      "hostname": "portal.fcgcloud.co.za",
+      "resolvedIPv4": [
+        "102.208.231.35"
+      ]
+    },
+    {
+      "hostname": "mail.futurecreativegroup.co.za",
+      "resolvedIPv4": [
+        "102.208.231.58"
+      ]
+    }
+  ]
+}

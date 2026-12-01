@@ -1,0 +1,461 @@
+[
+  {
+    "route": "/about/coverage/",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/about/coverage/",
+    "cache": null,
+    "cfCache": "DYNAMIC",
+    "securityHeaders": {},
+    "matchesLocal": false
+  },
+  {
+    "route": "/about/",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/about/",
+    "cache": null,
+    "cfCache": "DYNAMIC",
+    "securityHeaders": {},
+    "matchesLocal": false
+  },
+  {
+    "route": "/book-consultation/",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/book-consultation/",
+    "cache": null,
+    "cfCache": "DYNAMIC",
+    "securityHeaders": {},
+    "matchesLocal": false
+  },
+  {
+    "route": "/contact/",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/contact/",
+    "cache": null,
+    "cfCache": "DYNAMIC",
+    "securityHeaders": {},
+    "matchesLocal": false
+  },
+  {
+    "route": "/cookie-policy/",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/cookie-policy/",
+    "cache": null,
+    "cfCache": "DYNAMIC",
+    "securityHeaders": {},
+    "matchesLocal": false
+  },
+  {
+    "route": "/faq/",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/faq/",
+    "cache": null,
+    "cfCache": "DYNAMIC",
+    "securityHeaders": {},
+    "matchesLocal": false
+  },
+  {
+    "route": "/",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/",
+    "cache": null,
+    "cfCache": "DYNAMIC",
+    "securityHeaders": {},
+    "matchesLocal": false
+  },
+  {
+    "route": "/packages/access-control-intercom.html",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/packages/access-control-intercom.html",
+    "cache": null,
+    "cfCache": "DYNAMIC",
+    "securityHeaders": {},
+    "matchesLocal": false
+  },
+  {
+    "route": "/packages/cctv-packages.html",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/packages/cctv-packages.html",
+    "cache": null,
+    "cfCache": "DYNAMIC",
+    "securityHeaders": {},
+    "matchesLocal": false
+  },
+  {
+    "route": "/packages/digital-marketing.html",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/packages/digital-marketing.html",
+    "cache": null,
+    "cfCache": "DYNAMIC",
+    "securityHeaders": {},
+    "matchesLocal": false
+  },
+  {
+    "route": "/packages/email-hosting.html",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/packages/email-hosting.html",
+    "cache": null,
+    "cfCache": "DYNAMIC",
+    "securityHeaders": {},
+    "matchesLocal": false
+  },
+  {
+    "route": "/packages/fanvil-voip-devices.html",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/packages/fanvil-voip-devices.html",
+    "cache": null,
+    "cfCache": "DYNAMIC",
+    "securityHeaders": {},
+    "matchesLocal": false
+  },
+  {
+    "route": "/packages/graphic-design.html",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/packages/graphic-design.html",
+    "cache": null,
+    "cfCache": "DYNAMIC",
+    "securityHeaders": {},
+    "matchesLocal": false
+  },
+  {
+    "route": "/packages/it-support.html",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/packages/it-support.html",
+    "cache": null,
+    "cfCache": "DYNAMIC",
+    "securityHeaders": {},
+    "matchesLocal": false
+  },
+  {
+    "route": "/packages/networking-wifi.html",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/packages/networking-wifi.html",
+    "cache": null,
+    "cfCache": "DYNAMIC",
+    "securityHeaders": {},
+    "matchesLocal": false
+  },
+  {
+    "route": "/packages/voip-packages.html",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/packages/voip-packages.html",
+    "cache": null,
+    "cfCache": "DYNAMIC",
+    "securityHeaders": {},
+    "matchesLocal": false
+  },
+  {
+    "route": "/packages/website-design.html",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/packages/website-design.html",
+    "cache": null,
+    "cfCache": "DYNAMIC",
+    "securityHeaders": {},
+    "matchesLocal": false
+  },
+  {
+    "route": "/packages/website-hosting.html",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/packages/website-hosting.html",
+    "cache": null,
+    "cfCache": "DYNAMIC",
+    "securityHeaders": {},
+    "matchesLocal": false
+  },
+  {
+    "route": "/packages/website-redesign.html",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/packages/website-redesign.html",
+    "cache": null,
+    "cfCache": "DYNAMIC",
+    "securityHeaders": {},
+    "matchesLocal": false
+  },
+  {
+    "route": "/packages.html",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/packages.html",
+    "cache": null,
+    "cfCache": "DYNAMIC",
+    "securityHeaders": {},
+    "matchesLocal": false
+  },
+  {
+    "route": "/paia/",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/paia/",
+    "cache": null,
+    "cfCache": "DYNAMIC",
+    "securityHeaders": {},
+    "matchesLocal": false
+  },
+  {
+    "route": "/phone-catalogue/",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/phone-catalogue/",
+    "cache": null,
+    "cfCache": "DYNAMIC",
+    "securityHeaders": {},
+    "matchesLocal": false
+  },
+  {
+    "route": "/portal-acceptable-use/",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/portal-acceptable-use/",
+    "cache": null,
+    "cfCache": "DYNAMIC",
+    "securityHeaders": {},
+    "matchesLocal": false
+  },
+  {
+    "route": "/price-estimator/",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/price-estimator/",
+    "cache": null,
+    "cfCache": "DYNAMIC",
+    "securityHeaders": {},
+    "matchesLocal": false
+  },
+  {
+    "route": "/pricing/",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/pricing/",
+    "cache": null,
+    "cfCache": "DYNAMIC",
+    "securityHeaders": {},
+    "matchesLocal": false
+  },
+  {
+    "route": "/privacy/",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/privacy/",
+    "cache": null,
+    "cfCache": "DYNAMIC",
+    "securityHeaders": {},
+    "matchesLocal": false
+  },
+  {
+    "route": "/projects/cm-alarm-security/",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/projects/cm-alarm-security/",
+    "cache": null,
+    "cfCache": "DYNAMIC",
+    "securityHeaders": {},
+    "matchesLocal": false
+  },
+  {
+    "route": "/projects/fcg-cloud/",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/projects/fcg-cloud/",
+    "cache": null,
+    "cfCache": "DYNAMIC",
+    "securityHeaders": {},
+    "matchesLocal": false
+  },
+  {
+    "route": "/projects/",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/projects/",
+    "cache": null,
+    "cfCache": "DYNAMIC",
+    "securityHeaders": {},
+    "matchesLocal": false
+  },
+  {
+    "route": "/projects/muhluri-bee-holdings/",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/projects/muhluri-bee-holdings/",
+    "cache": null,
+    "cfCache": "DYNAMIC",
+    "securityHeaders": {},
+    "matchesLocal": false
+  },
+  {
+    "route": "/projects/ntsako-innovative/",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/projects/ntsako-innovative/",
+    "cache": null,
+    "cfCache": "DYNAMIC",
+    "securityHeaders": {},
+    "matchesLocal": false
+  },
+  {
+    "route": "/projects/sk-view-supplier/",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/projects/sk-view-supplier/",
+    "cache": null,
+    "cfCache": "DYNAMIC",
+    "securityHeaders": {},
+    "matchesLocal": false
+  },
+  {
+    "route": "/projects/xikalichani-brands/",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/projects/xikalichani-brands/",
+    "cache": null,
+    "cfCache": "DYNAMIC",
+    "securityHeaders": {},
+    "matchesLocal": false
+  },
+  {
+    "route": "/remote-support/",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/remote-support/",
+    "cache": null,
+    "cfCache": "DYNAMIC",
+    "securityHeaders": {},
+    "matchesLocal": false
+  },
+  {
+    "route": "/service-terms/",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/service-terms/",
+    "cache": null,
+    "cfCache": "DYNAMIC",
+    "securityHeaders": {},
+    "matchesLocal": false
+  },
+  {
+    "route": "/services/branding-digital/",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/services/branding-digital/",
+    "cache": null,
+    "cfCache": "DYNAMIC",
+    "securityHeaders": {},
+    "matchesLocal": false
+  },
+  {
+    "route": "/services/cloud-hosting/",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/services/cloud-hosting/",
+    "cache": null,
+    "cfCache": "DYNAMIC",
+    "securityHeaders": {},
+    "matchesLocal": false
+  },
+  {
+    "route": "/services/",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/services/",
+    "cache": null,
+    "cfCache": "DYNAMIC",
+    "securityHeaders": {},
+    "matchesLocal": false
+  },
+  {
+    "route": "/services/it-support/",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/services/it-support/",
+    "cache": null,
+    "cfCache": "DYNAMIC",
+    "securityHeaders": {},
+    "matchesLocal": false
+  },
+  {
+    "route": "/services/networking/",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/services/networking/",
+    "cache": null,
+    "cfCache": "DYNAMIC",
+    "securityHeaders": {},
+    "matchesLocal": false
+  },
+  {
+    "route": "/services/security/",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/services/security/",
+    "cache": null,
+    "cfCache": "DYNAMIC",
+    "securityHeaders": {},
+    "matchesLocal": false
+  },
+  {
+    "route": "/services/voip/",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/services/voip/",
+    "cache": null,
+    "cfCache": "DYNAMIC",
+    "securityHeaders": {},
+    "matchesLocal": false
+  },
+  {
+    "route": "/services/website-development/",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/services/website-development/",
+    "cache": null,
+    "cfCache": "DYNAMIC",
+    "securityHeaders": {},
+    "matchesLocal": false
+  },
+  {
+    "route": "/thankyou.html",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/thankyou.html",
+    "cache": null,
+    "cfCache": "DYNAMIC",
+    "securityHeaders": {},
+    "matchesLocal": false
+  },
+  {
+    "route": "/voip-signup.html",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/voip-signup.html",
+    "cache": null,
+    "cfCache": "DYNAMIC",
+    "securityHeaders": {},
+    "matchesLocal": false
+  },
+  {
+    "route": "/warranty-returns/",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/warranty-returns/",
+    "cache": null,
+    "cfCache": "DYNAMIC",
+    "securityHeaders": {},
+    "matchesLocal": false
+  },
+  {
+    "route": "/website-terms/",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/website-terms/",
+    "cache": null,
+    "cfCache": "DYNAMIC",
+    "securityHeaders": {},
+    "matchesLocal": false
+  },
+  {
+    "route": "/chatbot/server.php",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/chatbot/server.php",
+    "cache": null,
+    "cfCache": "DYNAMIC",
+    "securityHeaders": {}
+  },
+  {
+    "route": "/chatbot/support-cleanup.php",
+    "status": 403
+  },
+  {
+    "route": "/package.json",
+    "status": 404
+  },
+  {
+    "route": "/src/seo.json",
+    "status": 403
+  },
+  {
+    "route": "/assets/remote-support.mjs?v=20261017-rs1",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/assets/remote-support.mjs?v=20261017-rs1",
+    "cache": null,
+    "cfCache": "DYNAMIC",
+    "securityHeaders": {}
+  },
+  {
+    "route": "/chatbot/estimator-pricing.json",
+    "status": 200,
+    "finalUrl": "https://www.futurecreativegroup.co.za/chatbot/estimator-pricing.json",
+    "cache": null,
+    "cfCache": "DYNAMIC",
+    "securityHeaders": {}
+  }
+]

@@ -1,0 +1,135 @@
+{
+  "version": 1,
+  "categories": [
+    "Computer or Laptop Problems",
+    "Software Installation",
+    "Email & Outlook Support",
+    "Microsoft 365 Support",
+    "Wi-Fi & Internet Troubleshooting",
+    "Network Problems",
+    "Printer & Peripheral Support",
+    "Website Technical Support",
+    "Website Hosting Support",
+    "Business Email Hosting Support",
+    "VoIP & Telephone Support",
+    "Server & Business IT Support",
+    "Other IT Problems"
+  ],
+  "fields": {
+    "name": {
+      "label": "Full name",
+      "required": true,
+      "maxLength": 100
+    },
+    "company": {
+      "label": "Company name",
+      "maxLength": 150
+    },
+    "email": {
+      "label": "Email address",
+      "required": true,
+      "maxLength": 150
+    },
+    "phone": {
+      "label": "Phone / WhatsApp",
+      "required": true,
+      "maxLength": 30
+    },
+    "location": {
+      "label": "City or province",
+      "maxLength": 200
+    },
+    "existing": {
+      "label": "Existing FCG customer?",
+      "required": true,
+      "maxLength": 3,
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    "category": {
+      "label": "Support category",
+      "required": true,
+      "maxLength": 80
+    },
+    "device": {
+      "label": "Device type",
+      "required": true,
+      "maxLength": 30,
+      "options": [
+        "Windows Computer",
+        "Windows Laptop",
+        "Mac",
+        "Other Device",
+        "Not Sure"
+      ]
+    },
+    "os": {
+      "label": "Operating system, if known",
+      "maxLength": 100
+    },
+    "description": {
+      "label": "Describe the problem",
+      "required": true,
+      "minLength": 15,
+      "maxLength": 4000
+    },
+    "started": {
+      "label": "When did the problem start?",
+      "required": true,
+      "maxLength": 200
+    },
+    "error": {
+      "label": "Error message, if applicable",
+      "maxLength": 1500
+    },
+    "devices": {
+      "label": "Number of affected devices",
+      "required": true,
+      "maxLength": 5
+    },
+    "urgency": {
+      "label": "Urgency",
+      "required": true,
+      "maxLength": 60,
+      "options": [
+        "Low — General assistance",
+        "Medium — Work affected",
+        "High — Important service unavailable",
+        "Critical — Major business disruption"
+      ]
+    },
+    "contact": {
+      "label": "Preferred contact method",
+      "required": true,
+      "maxLength": 20,
+      "options": [
+        "Email",
+        "WhatsApp",
+        "Phone"
+      ]
+    },
+    "time": {
+      "label": "Preferred support time",
+      "maxLength": 200
+    }
+  },
+  "privacy": "We use your details and supporting files to assess this support request and contact you. Do not include account passwords, banking details, OTPs or remote-session credentials. Submission does not authorise remote access or add you to marketing.",
+  "notice": "Urgency and preferred times do not guarantee an immediate response or an appointment. Some issues require an on-site assessment. Scope and any charges are confirmed before work begins.",
+  "categoryKeys": [
+    "computer",
+    "software",
+    "email-outlook",
+    "microsoft365",
+    "wifi",
+    "network",
+    "printer",
+    "website",
+    "hosting",
+    "email-hosting",
+    "voip",
+    "server",
+    "other"
+  ]
+}

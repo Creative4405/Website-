@@ -1,0 +1,107 @@
+[
+  {
+    "name": "check",
+    "status": "PASS",
+    "exitCode": 0,
+    "seconds": 17.2,
+    "evidence": "C:\\Users\\admin\\.codex\\tmp\\fcg-release-20261019\\regression-final\\check\\command.log"
+  },
+  {
+    "name": "helper-access",
+    "status": "PASS",
+    "exitCode": 0,
+    "seconds": 0.3,
+    "evidence": "C:\\Users\\admin\\.codex\\tmp\\fcg-release-20261019\\regression\\helper-access\\command.log"
+  },
+  {
+    "name": "homepage-css",
+    "status": "PASS",
+    "exitCode": 0,
+    "seconds": 35.2,
+    "evidence": "C:\\Users\\admin\\.codex\\tmp\\fcg-release-20261019\\regression-final\\homepage-css\\command.log"
+  },
+  {
+    "name": "chatbot-quotation",
+    "status": "PASS",
+    "exitCode": 0,
+    "seconds": 31.7,
+    "evidence": "C:\\Users\\admin\\.codex\\tmp\\fcg-release-20261019\\regression-final\\chatbot-quotation\\command.log"
+  },
+  {
+    "name": "booking",
+    "status": "PASS",
+    "exitCode": 0,
+    "seconds": 25.5,
+    "evidence": "C:\\Users\\admin\\.codex\\tmp\\fcg-release-20261019\\regression-final\\booking\\command.log"
+  },
+  {
+    "name": "estimator-api",
+    "status": "PASS",
+    "exitCode": 0,
+    "seconds": 3.4,
+    "evidence": "C:\\Users\\admin\\.codex\\tmp\\fcg-release-20261019\\regression\\estimator-api\\command.log"
+  },
+  {
+    "name": "support-api",
+    "status": "PASS",
+    "exitCode": 0,
+    "seconds": 5.7,
+    "evidence": "C:\\Users\\admin\\.codex\\tmp\\fcg-release-20261019\\regression\\support-api\\command.log"
+  },
+  {
+    "name": "support-browser",
+    "status": "PASS",
+    "exitCode": 0,
+    "seconds": 22.5,
+    "evidence": "C:\\Users\\admin\\.codex\\tmp\\fcg-release-20261019\\regression-final\\support-browser\\command.log"
+  },
+  {
+    "name": "estimator-browser",
+    "status": "PASS",
+    "exitCode": 0,
+    "seconds": 42.9,
+    "evidence": "C:\\Users\\admin\\.codex\\tmp\\fcg-release-20261019\\regression-final\\estimator-browser\\command.log"
+  },
+  {
+    "name": "homepage",
+    "status": "PASS",
+    "exitCode": 0,
+    "seconds": 73.0,
+    "evidence": "C:\\Users\\admin\\.codex\\tmp\\fcg-release-20261019\\regression-final\\homepage\\command.log"
+  },
+  {
+    "name": "portfolio",
+    "status": "PASS",
+    "exitCode": 0,
+    "seconds": 54.2,
+    "evidence": "C:\\Users\\admin\\.codex\\tmp\\fcg-release-20261019\\regression-final\\portfolio\\command.log"
+  },
+  {
+    "name": "performance",
+    "status": "PASS",
+    "exitCode": 0,
+    "seconds": 14.6,
+    "evidence": "C:\\Users\\admin\\.codex\\tmp\\fcg-release-20261019\\regression-final\\performance\\command.log"
+  },
+  {
+    "name": "public-smoke",
+    "status": "PASS",
+    "exitCode": 0,
+    "seconds": 72.1,
+    "evidence": "C:\\Users\\admin\\.codex\\tmp\\fcg-release-20261019\\regression-final\\public-smoke\\command.log"
+  },
+  {
+    "name": "audit-reliability",
+    "status": "PASS",
+    "exitCode": 0,
+    "seconds": 13.6,
+    "evidence": "C:\\Users\\admin\\.codex\\tmp\\fcg-release-20261019\\regression-final\\audit-reliability\\command.log"
+  },
+  {
+    "name": "public-actions",
+    "status": "PASS",
+    "exitCode": 0,
+    "seconds": 64.0,
+    "evidence": "C:\\Users\\admin\\.codex\\tmp\\fcg-release-20261019\\regression-final\\public-actions\\command.log"
+  }
+]
